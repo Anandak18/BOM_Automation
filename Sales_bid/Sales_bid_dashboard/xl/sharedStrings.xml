@@ -1,0 +1,1738 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" count="83733" uniqueCount="4521"><si><t>Offer_no</t></si><si><t>Project</t></si><si><t>Customer</t></si><si><t>Date_of_offer</t></si><si><t>No_of_Testbeds</t></si><si><t>Revision</t></si><si><t>Status</t></si><si><t>Result</t></si><si><t>4 x PCD (B#15)</t></si><si><t>MSIL, Rohtak</t></si><si><t>19-05-2022</t></si><si><t>04 (01 in phase I and rest in phase II)</t></si><si><t>Submitted</t></si><si><t>Win</t></si><si><t>Facility Name</t></si><si><t>UOM</t></si><si><t>QTY</t></si><si><t>Optimized Cost</t></si><si><t>%_contributor</t></si><si><t>Optimization Remarks</t></si><si><t>Cooling fluid system for Test Bed Utilities</t></si><si><t>Treated water distribution system for Test Bed Utilities</t></si><si><t>Compressed air distribution system for Test Bed Utilities</t></si><si><t>HVAC system for Test Bed Utilities</t></si><si><t>Purging system for Test Bed Utilities</t></si><si><t>Gas handling system for Test Bed Utilities</t></si><si><t>Condensate + Pit drainage system for Test Bed Utilities</t></si><si><t>Scavenging system (Analyzer gas extraction) for Test Bed Utilities</t></si><si><t>Exhaust Extraction System for Test Bed Utilities</t></si><si><t>Thermal control (Doors, Windows, Lining, shutter, etc.) for Test Bed Utilities</t></si><si><t>Sliding rail system for Test Bed Utilities</t></si><si><t>Sealing for Test Bed Utilities</t></si><si><t>Misc. for Test Bed Utilities</t></si><si><t>Building Management System for Test Bed Utilities</t></si><si><t>Engineering, Installation Supervision for Services, Commissioning for Services, Project management for Services</t></si><si><t>Preventive maintenance during warranty for Services</t></si><si><t>1 year extended warranty for Services</t></si><si><t>Material Handling at Site for Services</t></si><si><t>Installation &amp; Commissioning Utilities for Services</t></si><si><t>Transit insurance and Site insurance for Services</t></si><si><t>Site Project Office for Services</t></si><si><t>Total Services</t></si><si><t>Total Supply+Services</t></si><si><t>NOS</t></si><si><t>a</t></si><si><t>Total material service cost</t></si><si><t>Total services cost</t></si><si><t>Total Supply and Service cost</t></si><si><t>SN</t></si><si><t>TypeofFacility</t></si><si><t>Area</t></si><si><t>Testcell</t></si><si><t>Package</t></si><si><t>Application</t></si><si><t>Item_Selection</t></si><si><t>Optional</t></si><si><t>Item_Name</t></si><si><t>Specification</t></si><si><t>Size_</t></si><si><t>Category</t></si><si><t>Make</t></si><si><t>Model</t></si><si><t>Qty</t></si><si><t>TotalSetofQty</t></si><si><t>TotalQty</t></si><si><t>UnitRateSupply</t></si><si><t>Discount</t></si><si><t>UnitRateInst</t></si><si><t>PurchaseFrom</t></si><si><t>P_F_perc</t></si><si><t>Freight_perc</t></si><si><t>DiscountedAmount</t></si><si><t>Custom</t></si><si><t>Total_tax</t></si><si><t>Packing_F_w</t></si><si><t>Freight</t></si><si><t>TotalLogistics</t></si><si><t>UnitLandedCost</t></si><si><t>TotalCostPrice</t></si><si><t>Remarks_Pre_sales</t></si><si><t>CommentsbySP</t></si><si><t>Comments_2021_07_25</t></si><si><t>Flange_Qty</t></si><si><t>Totalflangeqty</t></si><si><t>Unitcost</t></si><si><t>Total</t></si><si><t>GasketQty</t></si><si><t>Unitcost_1</t></si><si><t>TotalCost</t></si><si><t>Nutboltqty</t></si><si><t>Totalqty</t></si><si><t>Unitcost_2</t></si><si><t>Total_Cost_1</t></si><si><t>Total_1</t></si><si><t>Pipesurfacearea</t></si><si><t>Paintpricepersqmtr</t></si><si><t>Totalpaintprice</t></si><si><t>ElbowQty</t></si><si><t>UnitCost_</t></si><si><t>TotalCost_</t></si><si><t>Unitrateinstallation</t></si><si><t>Totalinstallationcost</t></si><si><t>G</t></si><si><t>T</t></si><si><t>General</t></si><si><t>General Area</t></si><si><t>Technical Floor</t></si><si><t>TF TO TC</t></si><si><t>PCD-1&amp;2</t></si><si><t>TC- 1 fuel conditioner connections</t></si><si><t>TC- 1 intercooler connections</t></si><si><t>TC- 1 CCU/OCU connections</t></si><si><t>TC- 2 ACS connections</t></si><si><t>TC- 1 ACS connections</t></si><si><t>PCD RAHU connections</t></si><si><t>TC- 1 spare Connections</t></si><si><t>TC- 2 fuel conditioner connections</t></si><si><t>TC- 2 intercooler connections</t></si><si><t>TC- 2 CCU/OCU connections</t></si><si><t>PCD FAHU &amp; SR AHU</t></si><si><t>TC- 2 AHU/ Fan coil connections</t></si><si><t>TC- 2 spare Connections</t></si><si><t>TC- 3 fuel conditioner connections</t></si><si><t>TC- 3 intercooler connections</t></si><si><t>TC- 3 CCU/OCU connections</t></si><si><t>TC- 3 ACS connections</t></si><si><t>TC- 3 AHU/ Fan coil connections</t></si><si><t>TC- 3 spare Connections</t></si><si><t>TC- 4 fuel conditioner connections</t></si><si><t>TC- 4 intercooler connections</t></si><si><t>TC- 4 CCU/OCU connections</t></si><si><t>TC- 4 ACS connections</t></si><si><t>TC- 4 AHU/ Fan coil connections</t></si><si><t>TC- 4 spare Connections</t></si><si><t>TC- 4</t></si><si><t>WC Chiller connections</t></si><si><t>TC- 1 EEU connections</t></si><si><t>TC- 2 EC dyno connections</t></si><si><t>TC- 2 EEU connections</t></si><si><t>TC- 3 EC dyno connections</t></si><si><t>TC- 3 EEU connections</t></si><si><t>TC- 4 EC dyno connections</t></si><si><t>TC- 4 EEU connections</t></si><si><t>Outside Building</t></si><si><t>Roof</t></si><si><t>Soak Room-1&amp;2</t></si><si><t>Technical floor</t></si><si><t>TC- 1</t></si><si><t>Analyzer Room</t></si><si><t>TC- 2</t></si><si><t>TC- 3</t></si><si><t>Control Room</t></si><si><t>Soak Room</t></si><si><t>Gas rooms</t></si><si><t>SR-1&amp;2</t></si><si><t>Test cells</t></si><si><t>Overall</t></si><si><t>ETB</t></si><si><t>Chamber</t></si><si><t>Soak rooms</t></si><si><t>Terrace</t></si><si><t>Fuel conditioner connections</t></si><si><t>AHU connections</t></si><si><t>TC- 1 AHU/ Fan coil connections</t></si><si><t>Gas room</t></si><si><t>area1</t></si><si><t xml:space="preserve">General </t></si><si><t>A</t></si><si><t>Chilled Water (Minus)</t></si><si><t>Compressed air</t></si><si><t>HVAC</t></si><si><t>Cooling Water</t></si><si><t>Compressed Air</t></si><si><t>Purging System</t></si><si><t>Engine Exhaust System</t></si><si><t>Pit Drain</t></si><si><t>Treated Water</t></si><si><t>Acoustics</t></si><si><t>Grating</t></si><si><t>Sliding rail</t></si><si><t>False Ceiling</t></si><si><t>Glycol filling system</t></si><si><t>Chilled Water (Positive)</t></si><si><t>Gas Handling System</t></si><si><t>Chiller Station</t></si><si><t>Buffer Station</t></si><si><t>Filling Station</t></si><si><t>Supply Pump Station</t></si><si><t>Main Header</t></si><si><t>Return Pump Station</t></si><si><t>Main Header Ring</t></si><si><t>Fresh AHU</t></si><si><t>TC- 5</t></si><si><t>PCD-1&amp;2 + SR-1&amp;2</t></si><si><t>Spares</t></si><si><t>Cooling Station</t></si><si><t>TC- 4 Equipment Connection</t></si><si><t>Compressed air connection</t></si><si><t>Up to Air Receiver Tank</t></si><si><t>Booster arrangement</t></si><si><t>From Tank to TF</t></si><si><t>Fuel Supply Pneumatic System &amp; Spares</t></si><si><t>Chilled &amp; Cooling Water Pneumatic System</t></si><si><t>Exhaust High Temperature Valve</t></si><si><t>Pneumatic Valves Supply</t></si><si><t>SR Equipment Connection</t></si><si><t>Technical floor ventilation</t></si><si><t>TC- 1 Equipment Connection</t></si><si><t>AR Equipment Connection</t></si><si><t>TC Equipment Connection</t></si><si><t>TC- 2 Equipment Connection</t></si><si><t>TC- 3 Equipment Connection</t></si><si><t>CR Connection</t></si><si><t>Soak Room Purging</t></si><si><t>Soak Room Ventilation</t></si><si><t>Recirculation AHU</t></si><si><t>Gas rooms scavenging</t></si><si><t>Test cells purging</t></si><si><t>After dilution</t></si><si><t>Main Line</t></si><si><t>CVS blower</t></si><si><t>Humidifier make 
+up water</t></si><si><t>Chiller make-up water connections</t></si><si><t>Walls</t></si><si><t>Ceiling</t></si><si><t>Condensate drain</t></si><si><t>Before dilution</t></si><si><t>MR + ER</t></si><si><t>Chequer Plate</t></si><si><t>Humidifier + Chiller + CT make 
+up water</t></si><si><t>Chamber Humidifier + Chiller + CT make 
+up water</t></si><si><t>ACS</t></si><si><t>Spare</t></si><si><t>Air Washer connections</t></si><si><t>Vehicle movement</t></si><si><t>CR Ceiling</t></si><si><t>Glycol line</t></si><si><t>Glycol water solution</t></si><si><t>Glycol water solution line</t></si><si><t>Treated water line</t></si><si><t>Calibration gas supply</t></si><si><t>Fittings for Gas Panels, Purge, and Vent</t></si><si><t>Emergency shutdown system</t></si><si><t>By-pass arrangement</t></si><si><t>Gas Alarm System</t></si><si><t>Gas Management System</t></si><si><t>Installation</t></si><si><t>Y</t></si><si><t>N</t></si><si><t>AL Cladding</t></si><si><t>Syphon</t></si><si><t>Pipe Insulation</t></si><si><t>Thermowell</t></si><si><t>Flow Switch</t></si><si><t>Temperature Gauge</t></si><si><t>Pipe (Header)</t></si><si><t>Shut Off Valve</t></si><si><t>Butterfly Valve</t></si><si><t>Balancing Valve</t></si><si><t>Ball Valve</t></si><si><t>Bellow</t></si><si><t>Pipe</t></si><si><t>Gauge Cock</t></si><si><t>Pressure Gauge</t></si><si><t>Airvent</t></si><si><t>Pressure Transmitter</t></si><si><t>PRV</t></si><si><t>Expansion Tank</t></si><si><t>Filling Valve</t></si><si><t>Buffer Tank</t></si><si><t>Installation material</t></si><si><t>Temperature Transmitter</t></si><si><t>Y-Strainer</t></si><si><t>Pump- 1</t></si><si><t>Check Valve</t></si><si><t>Pump- 2</t></si><si><t xml:space="preserve">Diffrential Pressure Gauge </t></si><si><t>Miscellaneous</t></si><si><t>Support</t></si><si><t>Stand</t></si><si><t>Wire Mesh</t></si><si><t>3 way flow control valve</t></si><si><t>Balancing valve</t></si><si><t>Ball valve</t></si><si><t>Drain valve</t></si><si><t>Temperature gauge</t></si><si><t>Cooling tower- 1</t></si><si><t>Cooling tower- 2</t></si><si><t>Rubber Bellow</t></si><si><t>Compressor</t></si><si><t>Pressure Switch</t></si><si><t>Air Dryer</t></si><si><t>Main line filter</t></si><si><t>Flowmeter</t></si><si><t>Solenoid Valve</t></si><si><t>Pressure Booster</t></si><si><t>Air Receiver Tank</t></si><si><t>Pressure Safety Valve</t></si><si><t>Filter with Water Trap</t></si><si><t>Air pressure regulator</t></si><si><t>Quick drop</t></si><si><t>Filters</t></si><si><t>Tyre inflator</t></si><si><t>Spot cooler</t></si><si><t>Tube axial blower</t></si><si><t>Louvres</t></si><si><t>Grills</t></si><si><t>Housing</t></si><si><t>Fire Damper</t></si><si><t>Differential pressure switch</t></si><si><t>Flexible connector</t></si><si><t>Centrifugal Blower</t></si><si><t>Scavenging air pipe</t></si><si><t>Pipe insulation</t></si><si><t>Cowl</t></si><si><t>AHU</t></si><si><t>FLEXIBLE CONNECTOR</t></si><si><t>Temperature transmitter</t></si><si><t>Plenum</t></si><si><t>Diffusers</t></si><si><t>Supply Air Duct</t></si><si><t>Return Air Duct</t></si><si><t>Fresh air duct</t></si><si><t>Duct insulation</t></si><si><t>Dehumidifier</t></si><si><t>Dew Point sensor</t></si><si><t>T+H SENSOR</t></si><si><t>Al Cladding</t></si><si><t>Flow control damper</t></si><si><t>Pneumatic Pump</t></si><si><t>Suction Strainer</t></si><si><t>Level Transmitter</t></si><si><t xml:space="preserve">Pipe </t></si><si><t>Flexible  Hose</t></si><si><t>Fire Check Valve</t></si><si><t>Retractive type hose reel</t></si><si><t xml:space="preserve">Differential pressure switch </t></si><si><t>Hot Insulation</t></si><si><t>Exhaust Cowl</t></si><si><t>Funnel</t></si><si><t>High temperature hose</t></si><si><t>Manual &amp; Pneumatic High Temperature Valve</t></si><si><t>Thermal Expansion Joint</t></si><si><t>Pneumatic High Temperature Valve</t></si><si><t>Gauge cock</t></si><si><t xml:space="preserve">Pressure switch </t></si><si><t>Tank</t></si><si><t>Level switch</t></si><si><t>Float valve</t></si><si><t>Acoustic Lining</t></si><si><t>False ceiling</t></si><si><t>Thermal sealing</t></si><si><t>Single leaf door</t></si><si><t>Shutters</t></si><si><t>Acoustic window</t></si><si><t>Double leaf door</t></si><si><t>Shutoff valve</t></si><si><t>SS Cladding</t></si><si><t>Silencer</t></si><si><t>Temperature sensor&amp; transmitter</t></si><si><t>Motorised High Temperature Valve</t></si><si><t>Differential Pressure Transmitter</t></si><si><t>Manual Butterfly Valve</t></si><si><t>Pressure relief valve</t></si><si><t>Pump</t></si><si><t>Shifting</t></si><si><t>Breather valve</t></si><si><t>Y- strainer</t></si><si><t>Mixing valve</t></si><si><t>Pressure gauge</t></si><si><t>Pressure transmitter</t></si><si><t>Check valve</t></si><si><t>Flow switch</t></si><si><t>Al cladding</t></si><si><t>Flow totalizer</t></si><si><t>Level transmitter</t></si><si><t>Pressure safety valve</t></si><si><t>Expansion tank</t></si><si><t>Refractometer</t></si><si><t>Metallic bellow</t></si><si><t>Insulation</t></si><si><t>Pressure regulator</t></si><si><t>Pressure reducing valve</t></si><si><t>Chiller- 1</t></si><si><t>Chiller- 2</t></si><si><t>Single Cylinder  Regulator Panel</t></si><si><t xml:space="preserve">Automatic Switchover Board  </t></si><si><t>Point of Use Regulator</t></si><si><t>Flexible hose</t></si><si><t>EP tube</t></si><si><t>Non-EP tube</t></si><si><t>Tee</t></si><si><t>Cylinder belt</t></si><si><t>FBA</t></si><si><t>Fitting</t></si><si><t>Cylinder connector</t></si><si><t>Vent pipe</t></si><si><t>Central Emergency System</t></si><si><t>Solenoid valve</t></si><si><t>Cable</t></si><si><t>Casing</t></si><si><t>Diaphragm valve</t></si><si><t>Pressure switch</t></si><si><t>Installation for tubing</t></si><si><t>Installation for cabling</t></si><si><t>Installation for Management system</t></si><si><t>Trolley</t></si><si><t>Licensing</t></si><si><t>0.5 mm thickness cladding for the pipe</t></si><si><t>Siphon
+U-type 
+Body: SS 316
+Sch 80, Seamless
+Process connection: 1/2" BSP(M) with check nut
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe InsulationFM approved Class Armaflex tube   Elastomeric Foam based on Synthetic Rubber Pipe Size: Refer size column Thickness: 75 mm</t></si><si><t>Thermowell
+Type: Straight
+Hex Head Size: 28 mm
+Extension Length: 50 mm
+Bore Dia: 7 mm
+Major Dia: 14 mm
+Tip Thickness : 3 mm
+Insertion Length: 250 mm
+Material: Stainless Steel 304
+Instrument Connection: 1/2" BSP(F)
+Process Connecion: 1/2" BSPT(M)
+Max. Working Pressure: 10 kg/cm²</t></si><si><t>Flow sensor suiatble for Glycol solution
+Setting range: Refer size column
+Switch output accuracy: ± 2...± 10 [cm/s]
+Output: DC PNP/Analog 4-20mamp
+Operating voltage: 19-36 DC
+Protection: IP 67
+Materials (wetted parts): Stainless steel 316L / 1.4404
+Housing materials: stainless steel 304 / 1.4301
+Probe length: 200 mm
+Electrical Connection: M12 x 4  Pin
+Max. working pressure: 16 kg/ cm2
+Process connecion: 1/2" BSPT
+Process medium temperature: 0 to 40°C</t></si><si><t>Temperature Gauge
+Range: Refer size column
+Dial Size: 100 mm
+Accuracy: Class 1 as per EN 13190
+Case, Bezel &amp; Clamp: AISI 304 SS
+Stem &amp; Connection: AISI 316 SS
+Sensing Element: Bi - Metal Strip Coiled
+Protection: IP 65
+Dial &amp; Pointer: Aluminium (Black Graduation on White Background
+Dampening Liquid: Silicon Oil Filled
+Window: Plexi Glass
+Stem Dia: 6 mm
+Stem Length: 250 mm 
+Process connection: 1/2" BSP(M)
+Every Angle Back Entry
+Process connection type: Adjustable
+Max. Working Pressure: 10 kg/cm²</t></si><si><t>Pipe 
+CS, Seamless, Sch. 40
+Nominal Size: Refer size column</t></si><si><t>Pneumatic Actuated Butterfly Valve
+Size: Refer size column
+Body: Aluminium Die-Cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-Ring and Seat: EPDM
+Process Connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. Working Pressure: 10 kg/cm²
+Actuator
+Type: SA Double Rack and Pinion Type
+Body MOC: Extruded Aluminium Hard Anodised
+Shutoff Pressure: 10 kg/cm²
+Solenoid valve
+Type: 3/2
+Body: Aluminium
+Seal: NBR
+Voltage: 24 vdc 
+Enclosure: IP67
+Max. Working Pressure: 16 kg/cm²
+Port Connecion: 1/4" BSP(F)
+Limit Switch 
+Position Limit Switch:  2 Nos for Open &amp; Close
+Type: Weather Proof</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C
+Complaince Code: BS: 5155, IS 13095 and API 609</t></si><si><t>Balancing valve 
+Size: Refer size column
+MOC body: Cast iron
+MOC internal components: Stainless steel
+Disc seal: PTFE
+Stem seal: EPDM
+Process connection: Flanged end connection as per ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 bar
+Process medium:water
+Process medium temperature: 0 to 50°C</t></si><si><t>Ball Valve
+Full Bore, Long Neck, Single Piece
+Size: Refer size column
+MOC Body: Brass
+End Connection: ASTM A216 Gr. WCB 
+MOC Ball: ASTM A351 Gr CF8M 
+MOC Stem: ASTM A479 Type 316
+Seat and Seal: PTFE 
+Leakage Class: VI
+Process connecion: Flanged End Connection</t></si><si><t>METALLIC BELLOW
+Size: Refer size column, 
+Design code: EJMA latest
+Overall length: 150 mm
+Axial Movement: ± 10 mm
+Fixed flange: Stainless steel ANSI B 16.5 class# 150 RF
+MOC of bellow:  AISI 304 stainless
+Control rod unit: MOC SS304
+Max. working pressure: 10 kg/ cm2
+Process medium: 20% Glycol+water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe 
+GI, ERW, Class B
+Nominal Size: Refer size column</t></si><si><t>Pipe 
+MS, ERW, Class B
+Nominal Size: Refer size column</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube   
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column 
+Thickness: Refer remarks column</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 52 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube   
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column 
+Thickness: 75 mm</t></si><si><t>Gauge Cock
+MOC: Stainless steel 304
+Handle: Stainless steel 304 with Bakelite Cover
+Gasket seal: PTFE
+Process connection: 1/2" BSP(F)
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/cm²</t></si><si><t>Pressure Gauge
+Range: Refer size column
+DIAL SIZE : 100 MM
+DIAL COLOUR : White with Black Numerals
+ACCURACY : +1% of F.S.D.
+SENSING ELEMENT  : Bourdon SS -316
+MOVEMENT  : SS- 304
+BLOCK  : SS – 316
+CONNECTION : G ½ “
+CASE &amp; BEZEL :  SS 304 with Bayonet Type Bezel 
+Weatherproof Conforming to IP – 67.
+PROCESS TEMPERATURE UP TO
+WHICH GAUGE CAN WITHSTAND
+WITHOUT DAMAGING BOURDON   : 270° C
+MOUNTING : Direct with Bottom Entry
+WINDOW : Plain
+STANDARD FITMENT  : Micro adjuster pointer &amp; Blow out Disc
+OVER RANGE PROTECTION : 125 % of F.S.D.
+ACCESSORY : Glycerin Filled</t></si><si><t>Airvent
+Type: Float type with built in Check Valve
+Size: Refer size column
+MOC Body: Brass 
+MOC Float: Nylon 
+Max. Working Pressure: 10 kg/cm²
+Process Connecion: BSP(M) 
+Process Medium: Water
+Process Medium Temperature: 0 to 40°C</t></si><si><t>Gauge Cock
+MOC: Stainless steel 304
+Handle: Stainless steel 304 with Backelite Cover
+Gasket seal: PTFE
+Process connection: 1/2" BSP(F)
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/cm²</t></si><si><t>Pressure transmitter
+Range: Refer size column 
+Output : 4 – 20mA, 2 wire; Power Supply :
+8 – 30V DC; Accuracy : 0.5% of BFSL;
+Zero/span adjustment : None; Electrical
+connector : Valve connector, size A;
+Process conn. : 1/4” BSP (M); Body/wetted
+parts : SS 316; Case protection : IP 65;
+Medium temp. : 0 to (+)80deg. C
+Extra for adapter : ½” BSP (F) x ¼” BSP (M)</t></si><si><t>Pressure Relief Valve
+Type: Spring Loaded Proportional Relief Valve
+Range: Refer size column
+MOC Body: Bronze
+MOC Inner Parts: Brass/SS 
+Seal: NBR
+Max. Working Pressure: 10 kg/cm²
+Process Connecion: 1/2" BSP(F)
+Process medium: 20% Glycol+water
+Process medium temperature: 0 to 40°C</t></si><si><t>Expansion tank
+Type: Stand alone vertical
+MOC shell: Carbon steel
+MOC bladder: Interchangeable EPDM/ Butyl membrane
+Capacity: Refer size column
+Max. working pressure: 10 kg/ cm2
+Process connecion: 1-1/4" 
+Process medium: water + 30% Glycol
+Process medium temperature: 0 to 40°C</t></si><si><t>Automatic Filling Unit 
+With Pressure Gauge, complete with BA type Backflow Preventer series 574, Strainer and Shut off Valve
+Size: Refer size column
+Body: DZR Brass
+Seal: NBR
+Filter: Stainless Steel, 0.4 mm Mesh
+Max. Pressure Upstream: 10 kg/cm²
+Pressure Setiing Range: 1 to 6 10 kg/cm²
+Process connecion: BSPP(F)
+Max. working pressure: 10 kg/cm²
+Process medium: Water
+Process medium temperature: 0 to 40°C
+Process medium flow rate: 2 m³/h
+Complaince Code: Supplier to specify</t></si><si><t>Airvent
+Type: Float type with built in Check Valve
+Size: Refer size column
+MOC Body: Brass 
+MOC Float: Nylon 
+Max. Working Pressure: 10 kg/cm²
+Process Connecion: BSP(M) 
+Process Medium:  Water
+Process Medium Temperature: 0 to 40°C</t></si><si><t>Pipe 
+SS-304, ERW, Sch. 40
+Nominal Size: Refer size column</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 33 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Panel water storage tank
+Capacity: Refer size column
+Body: SS-304
+Process connecion: 4x 10" Flanged end connection ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: water + 30% Glycol
+Process medium temperature: 0 to 40°C</t></si><si><t>Material required for installation flange, gasket, elbow etc</t></si><si><t xml:space="preserve">Temperature sensor &amp; transmitter
+Sensor
+Element type: Pt- 100
+Range: Refer size column
+Accuracy: Class A
+Output signal: 4-20 mA
+Wire configuration: 2- wire
+Power supply: 24 VDC
+Sheat diameter: 6.0 mm
+Sheath material: SS 316
+Terminal head type: Screwed type, weatherproof, IP-65 in Die cast aluminium
+No. of conduit entry : One entry
+Cable gland: 1/2" NPT(F)
+Immersion length: To suit well
+Process connection: 1/2" BSP(M)
+Process connection type:  Adjustable
+Five Point Calibration Certificate
+Thermowell- Make Baumer 
+Material: Stainless steel 316
+Instrument connection: 1/2" BSP(F)
+Process connecion: 1/2" BSPT(M)
+Model : R01-1-P1-C-A-2-06-1-A-1-B-AC-4BM-PW+ Flex Top 2202 0001 + W1-S-LM-4BF-4TM-A28-K-H50-C-F14.5-E3-U170-GG
+Immersion Length : 170 mm
+</t></si><si><t>Y- Strainer
+Size: Refer Size Column
+MOC Body: ASTM A-216 Gr. WCB
+MOC cover: ASTM A-216 Gr. WCB
+MOC element: SS316
+Degree of filtration: 60 mesh (250 micron)
+Filtration area: &gt;= 4 times pipe inlet area
+Gasket: PTFE
+Drain: Ball valve
+Complaince code: Supplier to specify
+Process connecion: Flanged end connection ANSI B 16.5  class#150 RF
+Max. working pressure: 10 kg/ cm2
+Design Pressure :20 kg/ cm2
+Process medium: Water
+Process medium temperature: 0 to 60°C
+Design as per ASME Section VIII Div. 1.</t></si><si><t>Closed-coupled Centrifugal pump
+Capacity: Refer size column
+Type: Base frame mounted end suction top discharge
+Suitable for VFD: Required
+Housing: Cast Iron
+Impeller: Bronze
+Shaft: Stainless steel
+Process medium: Ethylene glycol+water (max. 30% concentration)
+Process medium temperature: 0 to 40°C
+Pump head: Refer size column
+Along with AV mounts, Coupling, Coupling guard, Matching flange &amp; Foundation Bolts
+Pressure Rating PN 10
+Motor efficicency: IE-3
+Antivibration pads: Required
+Coupling &amp; guard: Required
+Matching flanges: Required
+Foundation bolts: Required
+Installation type: Outdoor
+Complaince code: Supplier to specify</t></si><si><t>Check Valve (PN 16)
+Type: Wafer, Dual Plate
+Size: Refer size column
+Body: Cast Iron IS 210 Gr. FG 260
+Seat: EPDM
+Plate: ASTM A217 Gr. CA-15 (SS-410)
+Bracket: Stainless steel A 240 type 410, Hing + Stopper pin
+Bearing Washer: Stainless Steel A 276 type 410
+Spring: Stainless Steel SS316
+Spring Spacer: Stainless steel A 276 type 410
+Valve Design: API 594,Leak tightness: Class VI
+Process Connecion: Flange accommodation (ANSI B 16.5 Class# 150 RF)
+Max. Working Pressure: 10 kg/cm²</t></si><si><t>Centrifugal pump
+Capacity: Refer size column
+Type: Base frame mounted end suction top discharge
+Suitable for VFD: Required
+Housing: Cast Iron
+Impeller: Bronze
+Shaft: Stainless steel
+Process medium: Ethylene glycol+water (max. 20% concentration)
+Process medium temperature: 0 to 40°C
+Pump head: Refer size column
+Along with AV mounts, Coupling, Coupling guard, Matching flange &amp; Foundation Bolts
+Pressure Rating PN 10
+Motor efficicency: IE2
+Antivibration pads: Required
+Coupling &amp; guard: Required
+Matching flanges: Required
+Foundation bolts: Required
+Installation type: Outdoor
+Complaince code: Supplier to specify</t></si><si><t>Pipe 
+GI, ERW, Class B
+Nominal Size: DN 20</t></si><si><t>Erection charges by Sub suppliers.</t></si><si><t>Centrifugal pump
+Capacity: Refer size column
+Type: Base frame mounted end suction top discharge
+Suitable for VFD: Required
+Housing: Cast Iron
+Impeller: Bronze
+Shaft: Stainless steel
+Process medium: water
+Process medium temperature: 0 to 40°C
+Pump head: Refer size column
+Along with AV mounts, Coupling, Coupling guard, Matching flange &amp; Foundation Bolts
+Pressure Rating PN 10
+Motor efficicency: IE2
+Antivibration pads: Required
+Coupling &amp; guard: Required
+Matching flanges: Required
+Foundation bolts: Required
+Installation type: Outdoor
+Complaince code: Supplier to specify</t></si><si><t>Airvent
+Type: Float type with built in Check Valve
+Size: Refer size column
+MOC Body: Brass 
+MOC Float: Nylon 
+Max. Working Pressure: 10 kg/cm²
+Process Connecion: BSP(M) 
+Process Medium: 20% Glycol + Water
+Process Medium Temperature: 0 to 40°C</t></si><si><t>Siphon
+U-type 
+Body: SS 316
+Sch 80, Seamless
+Process connection: 1/2" BSP(M) with check nut
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/ cm2
+Process medium: 20% Glycol+water
+Process medium temperature: 0 to 40°C</t></si><si><t>Differential Pressure Gauge
+Stainless Steel Bourdon Tube Pressure Gauge
+Pressure Range:  Refer size column
+Accuracy: = +/-2.5% of FS
+Ambient temperature : (-) 25 Deg. C to (+) 65 Deg.C
+Process temperature : Maximum 100°C
+Case &amp; beze  : AISI 304 SS (Bayonet Type)
+Diaphragm  : SS316L
+Nuts &amp; bolts  : AlSI 304 SS
+Process connection : 1/4” NPT (F) x 2 Nos.
+Static Pressure  : 60 kg/cm2 
+Seal chamber  : AISI 304 SS
+Movement  : AISI 304 SS
+Protection  : IP 65
+Dial Size: 100 mm (Black Graduation on White Background)
+Dial MOC: Aluminium
+Pointer Aluminium
+Process Medium: Water</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 55 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-ring and seat: EPDM
+Process connecion: Flange accommodati</t></si><si><t>Fabrication items and various items which can not be estimated.</t></si><si><t>Support Structure</t></si><si><t>Electro- pneumatic butterfly valve
+Type: Wafer, long neck
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C
+Actuator
+Type: Pneumatic, single acting spring return, normally closed
+Shutoff pressure: 10 kg/ cm2
+Compliance code: Supplier to specify
+Solenoid valve
+Type: 3/2
+Body: Aluminium
+Seal: NBR
+Voltage: 24V DC
+Enclosure: IP65
+Max. working pressure: 16 kg/ cm2
+Port connecion: 1/4" BSP(F)
+Compressed air pressure: 4 bar
+Complaince code: Supplier to specify
+Limit switch 
+Position limit switch:  2 nos for open &amp; close.
+Type: Weather proof
+Protection: IP67
+No. of elements: 2
+Cable entry: 1/2" NPT(F)
+Indicator: Red &amp; green
+Make: Supplier to specify
+Compliance code: Supplier to specify
+
+Bracket: Stainless steel SS304</t></si><si><t xml:space="preserve">Check valve
+Type: Wafer, dual plate
+Size: Refer size column
+Body: Cast Iron
+Seat: EPDM
+Plate: Stainless steel ASTM A351 CF8M
+Internals &amp; Springs: SS316
+Valve design: API 594
+Leak tightness: Class VI
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 bar 
+Process medium: water
+Process medium temperature: 0 to 60°C
+</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 39 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>AHU fabricated stand</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 29 mm  
+Elastomeric Foam based on Synthetic Rubber
+Pipe Size: Refer size column</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: Water
+Process medium temperature: 0 to 40°C
+Complaince Code: BS: 5155, IS 13095 and API 609</t></si><si><t>3 way flow control valve
+Type: 3 way mixing
+Size: Refer size column
+MOC body: Cast iron
+MOC stem: Stainless steel
+O- rings: EPDM
+Rangeability: &gt;=100
+kvs value: 80
+Control signal: 4-20 mA, 2 wire
+Operating Voltage: 24V DC
+Process connecion: Flange accommodation EN1092 PN16
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C
+Complaince code: Supplier to specify</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: ASTM A276 Type 410
+Disc: A351 Gr. CF8M
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: 20% Glycol+water
+Process medium temperature: 0 to 40°C
+Complaince Code: BS: 5155, IS 13095 and API 609</t></si><si><t>Airvent
+Type: Float type with built in check valve
+Size: Refer size column
+MOC body: Brass 
+MOC floatl: Nylon 
+Max. working pressure: 10 kg/ cm2
+Process connecion: BSP(M) 
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 49 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Pipe
+Blue anodized aluminium pipe</t></si><si><t>1. First fill and topup during filter cleaning and filling of glycol tank.
+2. Risk due to insulation specifications.</t></si><si><t>Open type Cooling Tower 
+Capacity: Refer size column
+Inlet Temperature: 45 °C 
+Outlet Temperature: 35 °C 
+Wet Bulb Temp: 28.3°C 
+Ambient Temperature: 50 deg. C</t></si><si><t>Flow sensor
+Setting range: Refer size column
+Switch output accuracy: ± 2...± 10 [cm/s]
+Output: DC PNP/Analog 4-20mamp
+Operating voltage: 19-36 DC
+Protection: IP 67
+Materials (wetted parts): Stainless steel 316L / 1.4404
+Housing materials: stainless steel 304 / 1.4301
+Probe length: 200 mm
+Electrical Connection: M12 x 4  Pin
+Max. working pressure: 16 kg/ cm2
+Process connecion: 1/2" BSPT
+Process medium temperature: 0 to 40°C</t></si><si><t>RUBBER EXPANSION JOINTS
+Size: Refer size column, 
+Length- 150 mm
+Material : Neoprene Inner Tube &amp; Outer Cover
+Filler Rubber : Natural Rubber
+End Flanges : Integrated Rubber Flanges; Drilling Standard :
+ANSI B 16.5 CL 150, RF No. of Arch &amp; Type of Arch : one &amp; open
+Design Pressure : 10.0 Kg/sq.cm (g)
+MOVEMENTS AT DESIGN PRESSURE:
+Axial Expansion : 10mm; Axial Compression : 10mm;Lateral
+Deflection : 10mm</t></si><si><t>Ball valve
+Size: Refer size column
+MOC:Brass 
+Max. working pressure: 10 bar
+Process medium: Compressed Air 
+Process medium temperature: 0 to 40°C</t></si><si><t>Pressure Relief Valve
+Type: Spring Loaded Proportional Relief Valve
+Range: Refer size column
+MOC Body: Bronze
+MOC Inner Parts: Brass/SS 
+Seal: NBR
+Max. Working Pressure: 10 kg/cm²
+Process Connecion: 1/2" BSP(F)</t></si><si><t>Expansion tank
+Type: Stand alone vertical
+MOC shell: Carbon steel
+MOC bladder: Interchangeable EPDM/ Butyl membrane
+Capacity: Refer size column
+Max. working pressure: 10 kg/ cm2
+Process connecion: 1-1/4" 
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe 
+GI, ERW, Class B
+Nominal Size: DN 25</t></si><si><t>Hydro seperator
+Capacity: Refer size column
+Body: Epoxy resin painted steel
+Process connecion:4x 12" Flanged end connection ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe 
+MS, ERW, Class B (4 mm thk.)
+Nominal Size: Refer size column</t></si><si><t>Oil-free Air Compressor
+Flowrate:- Refer Size Column
+Pressure: 4 bar to 12.5 bar
+Cooling type: Air-cooled
+Motor efficiency: IE3
+Compressed Air Quality: 1.2.1</t></si><si><t>Pressure Safety Valve 
+Size: Refer size column
+Media: Gasoline,Diesel,Flex fuel
+Spring Opening Set Pressure: 4 bar
+Working Inlet Pressure : 10 Bar
+MOC Body: SS 316
+MOC Seal: PTFE
+Body Port Size d0: 12.5
+End connection: 1/2" Flanged ,ANSI B 16.5 Class 150
+TUV Certified</t></si><si><t>Digital Pressure Switch for Air
+-Connection Size: G 1/4"(F)</t></si><si><t>Gauge Cock
+MOC: Stainless steel 316
+Handle: Stainless steel 304 with Backelite Cover
+Gasket seal: PTFE
+Process connection: 1/2" BSP(F)
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/cm²</t></si><si><t>Pressure Gauge
+Range: Refer size column
+Dial size: 100mm
+Accuracy: ±1.0% of F.S.
+Case &amp; bezel: AISI 304 SS (bayonet type)
+Bourdon: AISI 316L SS
+Socket: AISI 316L SS (directly welded to case)
+Protection: IP 65
+Dial &amp; pointer: Aluminium, black graduation on white background
+Fillable dampening liquid: Glycerine
+Window: Plexi glass
+Process Connection: 1/2" BSPT(M), direct bottom entry
+Max. working pressure: 10 kg/ cm2
+Process medium: Air
+Process medium temperature: 0 to 40°C</t></si><si><t>Membrane Air Dryer 
+Outlet air Dew Point: (-20)°C,
+Outlet air flow rate - 20 CFM
+Min./Max. operating pressure- 4/6 bar,
+Inlet air Dew point: (-)1 to (+)5°C,
+Inlet air temperature : 45°C
+With filters to comply outlet air quality 1.3.1 as per ISO 8573-1,
+Connection size: Refer size column
+Electrical requirements- AC-85-265V 1ph 50/60 Hz.</t></si><si><t>Filter with water trap
+Filter
+Port size: Refer size column
+Body&amp; housing: Aluminium alloy
+Sight glass: Tempered glass
+Rated flow: 3000 lpm
+Filtration rating: 3 µm
+Auto drain: N.O. auto drain
+Process connecion: Rc 2" BSPT(F) thread connection
+Max. working pressure: 10 kg/ cm2
+Proof pressure: 15 kg/ cm2
+Process medium: Compressed air
+Process medium temperature: 0 to 45°C
+Process medium flow rate: 2000 lpm
+Water trap with auto drain
+Port size: Refer size column
+Body&amp; housing: Aluminium alloy
+Sight glass: Tempered glass
+Rated flow: 3000 lpm
+Water removal rate: 99%
+Auto drain: N.O. auto drain
+Process connecion: Rc 2" BSPT(F) thread connection
+Max. working pressure: 10 kg/ cm2
+Proof pressure: 15 kg/ cm2
+Process medium: Compressed air
+Process medium temperature: 0 to 45°C
+Process medium flow rate: 2000 lpm</t></si><si><t>Coriolis Flowmeter
+Range: 20-200 Am3/hr
+Max. Temp.= 90 Deg.C
+MOC Body: SS 316
+MOC Flanges: SS
+MOC Rotor: ANC 21
+Bearings: Ball Bearing,
+Power supply: 24 VDC,
+Output: 4 – 20 mA linear
+End connections: Flanged 2" ANSI 150# RF</t></si><si><t>Solenoid valve
+Type: Pilot operated 2 port diaphragm type, NC type
+Size: Refer size column
+Body: Brass C37
+Seal: NBR
+Enclosure: IP65
+Coil  insulation type: Class B
+Power supply: 24V DC
+Electrical entry: DIN terminal with light/ surge voltage suppressor
+Max. working pressure: 10 bar 
+Process connecion: G 1" BSPP(F) end connection 
+Process medium: Compressed air
+Process medium temperature: 0 to 40°C
+Complaince code: Supplier to specify</t></si><si><t>Pneumatic booster regulator
+Type: Handle operated with relief mechanism
+Port size: Refer size column
+Pressure increase ratio: 1.75 times
+Max. flow rate: 700 lpm
+Set pressure range: 2 to 10 kg/ cm2
+Supply pressure range: 1 to 10 kg/ cm2
+Proof pressure: 15 kg/ cm2
+Pressure gauge IN/ OUT: Required (Rc thread port)
+High noise reduction silencer: Required (Elbow type)
+MOC housing: Aluminium
+MOC support: Aluminium
+Process connection: Rc 1/2"  BSPT(F) thread connection
+Max. working pressure: 10 kg/ cm2
+Process medium: Compressed air
+Process medium temperature: 0 to 45°C</t></si><si><t>Inline spring return check valve
+Size: Refer size column
+MOC of body, connector &amp; poppet: SS 316
+Seal: Kalrez 
+Max pressure: 1.03 bar
+Min pressure:  0.48 bar
+Cracking pressure: 0.69 bar
+Reseal pressure: 0.21 bar 
+Process connecion: Ferrul end connection 
+Process medium: Diesel &amp; Flex fuel
+Process medium temperature: 0 to 50°C</t></si><si><t>Compressed air reciever tank
+Capacity: Refer size column
+Body: Epoxy resin painted steel
+Process connecion:  1/2" Flanged end connection FLANGES : SA516 GR 70
+Max. working pressure: 10 bar, Design pressure 12 bar
+Process medium: Compressed air
+Process medium temperature: 0 to 50°C
+1.0  Drain valve, 
+2.0 Pressure gauge with isolation valve , 
+3.0 1 No. pressure safety valve set pressure 9 bar with isolation valves
+Fabricated as per IS2825/ASME SECTION VIII
+Internal anti corrosive coating
+MOC : IS2062, NOZZLE PIPE : SA106
+Hydrotest report will be provided by supplier
+Hydrotest pressure will be 1.5 times of design pressure</t></si><si><t>Pressure Safety Valve 
+Size: Refer size column
+Media: Air
+Spring Opening Set Pressure: 4 bar
+Working Inlet Pressure : 10 Bar
+MOC Body: SS 316
+MOC Seal: PTFE
+Body Port Size d0: 12.5
+End connection: 1/2" Flanged ,ANSI B 16.5 Class 150
+TUV Certified</t></si><si><t>Filter regulator with Pressure gauge
+Type:  NO auto drain
+Port size: Refer Size Column
+Set pressure range:0.5 to 8.5 kg/ cm2
+Body: Aluminium die cast
+Bonnet: Polyacetal
+Valve assembly: Brass, HNBR
+Diaphragm assembly: Weatherable NBR
+Bowl O-ring: NBR
+Bowl material: Polycarbonate
+Construction: Relieving type
+Auto drain: Float type N.O. auto drain
+Process connecion: G 1/2" BSPP(F) thread connection
+Max. working pressure: 10 kg/ cm2
+Proof pressure: 15 kg/ cm2
+Process medium: Compressed air
+Process medium temperature: 0 to 40°C
+Complaince code: Supplier to specify</t></si><si><t>Quick drop
+Connection: Refer size column
+MOC: Aluminium</t></si><si><t>Filter regulator with Pressure switch
+Type:  NO auto drain
+Port size: Refer Size Column
+Set pressure range:0.5 to 8.5 kg/ cm2
+Body: Aluminium die cast
+Bonnet: Polyacetal
+Valve assembly: Brass, HNBR
+Diaphragm assembly: Weatherable NBR
+Bowl O-ring: NBR
+Bowl material: Polycarbonate
+Construction: Relieving type
+Auto drain: Float type N.O. auto drain
+Process connecion: G 1/2" BSPP(F) thread connection
+Max. working pressure: 10 kg/ cm2
+Proof pressure: 15 kg/ cm2
+Process medium: Compressed air
+Process medium temperature: 0 to 40°C
+Complaince code: Supplier to specify</t></si><si><t>Solenoid valve
+Type: Pilot operated 2 port diaphragm type, NC type
+Size: Refer size column
+Body: Brass C37
+Seal: NBR
+Enclosure: IP65
+Coil  insulation type: Class B
+Power supply: 24V DC
+Electrical entry: DIN terminal with light/ surge voltage suppressor
+Ma</t></si><si><t>Desiccant Air Dryer 
+Dew Point: (-40)⁰C,
+Max. flow rate - 150 CFM
+Min./Max. operating pressure- 4/12.5 bar,
+Connection type- BSPP,
+Connectuion size: Refer suize column
+Electrical requirements- AC-85-265V 1ph 50/60 Hz.</t></si><si><t xml:space="preserve">Filters for cut-outs </t></si><si><t>Compressed air reciever tank
+Capacity: Refer size column
+Max Dia: 800 mm &amp; Max height: 1500 mm
+Body: Epoxy resin painted steel
+Process connecion:  2" Flanged end connection ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 bar, Design pressure 12 bar
+Process medium: Compressed air
+Process medium temperature: 0 to 50°C
+1.0  Drain valve, 
+2.0 Pressure gauge with isolation valve , 
+3.0 2 Nos. pressure safety valve set pressure 9 bar with isolation valves
+Fabricated as per IS2825/ASME SECTION VIII
+Internal anti corrosive coating
+MOC ; IS2062
+Hydrotest report will be provided by supplier
+Hydrotest pressure will be 1.5 times of design pressure</t></si><si><t>Digital tyre inflator
+Mounting type: Wall mounted</t></si><si><t>Spot AC
+AC for panel specific cooling
+Capacity: Refer size column</t></si><si><t>Tube axial blower with silencer
+Tube axial fan
+4-pole Motor
+Flow: Refer to Size column
+Max. working temperature: 50 Deg. C
+Static Pressure : 300 Pa.
+Protection: IP 55
+Impeller : Aluminium
+Casing : GI</t></si><si><t>Louver
+GI fresh air louver, 76 mm depth, 18/18G GI construction</t></si><si><t>Grill
+Size:  Refer Size Column,
+MOC : MS powder coated  heavy duty
+powder coated RAL9003
+Volume control: Required
+Adjustable from front face: Yes
+Deflection type: Double deflection, manual &amp; individual with opposed blade action
+Frame and blade :  MS powde</t></si><si><t>Wire mish and filter panels</t></si><si><t>Housing for window</t></si><si><t>Motorised fire damper
+Size :  Refer Size column
+CBRI Certified for 90 min Fire Rating
+Actuator Operated and Fail-Safe Close
+Power Supply: 230 vac
+Limit Switch for Open &amp; Closed Indication 
+Galvanised iron Construction</t></si><si><t>Flexible Duct Connector 
+Size: Refer Size Column
+NEOPRENE FABRIC FLEXIBLE DUCT
+CONNECTOR WITH 2MM THICK CS END FLANGES ON BOTH
+ENDSMax. working pressure: 1 kg/ cm2
+Max. working temperature: 50 deg cels 
+Process medium: Hazardous Gas</t></si><si><t>Centrifugal fan
+SISW Centrifugal Backward Curved Fan 
+Max. Working Temp.: 50 °C 
+Fluid: Hazardous Air 
+ATEX 2G certified
+Operation: Continuous Service 
+Motor: IE3
+Airflow: Refer Size Column
+Material : Stainless Steel 
+Accessories : Vibromount, Flexible Connection Interface, Blower body Insulation
+Static Pressure: Refer size column @ 45°C
+Noise Level: &lt;75 dBA @ 1m distance
+Motor should be suitable for both cold and Hot Start
+Variable Airflow Drive Control</t></si><si><t>MOC: MS, 4.85 mm thk.</t></si><si><t>MOC: MS, Class B</t></si><si><t>Insulation
+FM approved Class '0' Armaflex tube   
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: DN 450 
+Thickness: Refer remarks column</t></si><si><t>SS-304</t></si><si><t>Single tier air handling unit
+Fresh air flow  : Refer Size column
+Supply air flow: Refer Size column
+Return air flow: Refer Size column
+Heater capacity: Refer size column
+Type of installation: Indoor
+AHU enclosure type : Double skin, 50 mm thk.
+Insulation type : Rockwool (100 kg/m3)
+Inner skin surface coating: 1 mm thk. plain GSS sheet
+Outer skin surface coating: 0.8 mm thk. Pre-painted GSS sheet
+No. of modulating damper : 4 nos. (SA In, RA Out, FA &amp; MA), Manually operated
+No. of motorized damper : NA
+Mixing section: 1 no.
+Filter type : G4
+Cooling Capacity: Refer Size column
+(Temp IN/Out = -2/3°C)
+Cooling tube MOC: Copper (0.5 mm min Coil thickness)
+Fin material: Aluminium
+Drip eliminator: Required  (4 Bend)
+Blower type: Backward curved Plug fan
+Supply Blower Control: VFD compatible
+Drive: Direct-driven.
+Blower manufacturer: Kruger/Nicotra
+External static pressure: 450 Pa
+Noise level: &lt;75 dbA @ 1 m
+Motor efficiency class: IE-3
+Motor manufacturer: BB/ABB
+Protection class: IP55
+Power supply: 415V, 3 phase @ 50 Hz
+Condensate tray &amp; drain trap: Yes
+Anti vibration mounting type: Spring Isolator</t></si><si><t>Flexible connector
+Size : Refer Size column
+Length : 200 mm
+MOC : Neoprene glass fabric
+ASTME 84 Class I
+End connection : Flanged</t></si><si><t>Temperature transmitter
+Duct mounted temperature transmitter</t></si><si><t>Motorised fire damper
+Size :  Refer Size column
+CBRI Certified for 120 min Fire Rating
+Actuator Operated and Fail-Safe Close
+Power Supply: 230 vac
+Limit Switch for Open &amp; Closed Indication 
+Galvanized Iron Construction</t></si><si><t xml:space="preserve">Plenum
+Prefabricated duct,120 GSM, 18 SWG,including supply of G clamp, reverse flange, sealent, and all hardware, fittings etc </t></si><si><t>Grill
+Size:  Refer Size Column,
+MOC : MS powder coated  heavy duty
+powder coated RAL9003
+Volume control: Required
+Adjustable from front face: Yes
+Deflection type: Double deflection, manual &amp; individual with opposed blade action
+Frame and blade :  MS powder coated  heavy duty with flange
+Blade thickness  ;  2 mm
+Extended blade thickness : 4 mm</t></si><si><t>Ceiling 4 way diffuser
+Ceiling 4 way diffuser, AL -Powder coated RAL9003</t></si><si><t xml:space="preserve">GI duct IS 655 Including all necessary support, fittings
+Prefabricated duct,120 GSM, 18 SWG,including supply of G clamp, reverse flange, sealent, and all hardware, fittings etc </t></si><si><t xml:space="preserve">GI duct IS 655 Including all necessary support, fittings
+Prefabricated duct,120 GSM, 20 SWG,including supply of G clamp, reverse flange, sealent, and all hardware, fittings etc </t></si><si><t>32 mm thick Class 'O' nitrile rubber with 0.5 mm  aluminium Cladding.</t></si><si><t>0.5 mm thk. Al cladding</t></si><si><t>Single tier air handling unit with Desiccant wheel
+Fresh air flow  : Refer Size column
+Supply air flow: Refer Size column
+Return air flow: NA
+Reactivation airflow: 833 CMH
+Reactivation heater capacity: 26 kW
+Pre-cooling coil capacity: Refer size column
+Filter: G$ for FA and F7 for SA
+Blower external static pressure: 300 Pa
+Mist eliminator: Required
+BMS connectivity through out PlC , through ethernet / RS 485 port , communicating language
+MODBUS</t></si><si><t xml:space="preserve">Dew point sensor
+</t></si><si><t>Duct-mount, RH+T
+Duct mounted temperature &amp; humidity sensor
+Operating range: -40°C to 60°C ,0 - 100% RH
+RH accuracy ± 3% FS (0-90%)
+                        ± 5% FS (00-100%)
+Temperature accuracy ± 1°C FS 
+IP Protection : IP65
+Wire configuration: 2-wire
+Output: 4 - 20 mA
+Power supply : 24 VDC</t></si><si><t>Cladding
+0.5 mm Thk.
+MOC: Al</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: 13 Cr SS
+Disc: SS 316
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 cl</t></si><si><t>Pipe
+MOC: MS, 4 mm thk.
+Size: Refer size column</t></si><si><t>Pipe
+MOC: MS, Class A
+Size: Refer size column</t></si><si><t>Additional expenses to cover ducting + other equipment insulation and forced mixing of air before VCF in TC.</t></si><si><t>Motorized volume flow control damper</t></si><si><t>MOC: MS, 5 mm thk.</t></si><si><t>Miscellaneous items that can be estimated only after detailed engineering</t></si><si><t>Pneumatic Pump For Fuel
+-Process Connection: 1" BSP(F)
+-Air Inlet Connection: 1/2" BSP(F)
+-Max. Pressure 8 Bar
+-MaX flow rate: 15 lpm</t></si><si><t>Suction Strainer
+1" Male NPT,SS 304, 20 Mesh Filter</t></si><si><t xml:space="preserve">Level Transmitter
+Type : Top mounting, Flange Type
+Media: Gasoline,Diesel,Flex fuel
+Probe length: 706 mm
+MOC Body: SS-316
+MOC Rod: SS-316
+Max. pressure: 10 kg/ cm2
+Design : Radar guided, Flameproof
+Connection: 3/4 NPT  flanged ,ANSI B 16.5 Class 150
+Gasket : PTFE/FKM
+Approval : ATEX II 1/2G Ex d[ia] IIC T6 Ga/Gb
+Power supply: 24 V DC 
+Signal Type: 2 wire, 4-20mA </t></si><si><t>Pressure Gauge
+Range: Refer size column
+Dial size: 100mm
+Accuracy: ±1.0% of F.S.
+Case &amp; bezel: AISI 304 SS (bayonet type)
+Bourdon: AISI 316L SS
+Socket: AISI 316L SS (directly welded to case)
+Protection: IP 65
+Dial &amp; pointer: Aluminium, black graduation on white background
+Fillable dampening liquid: Glycerine
+Window: Plexi glass
+Process Connection: 1/2" BSPT(M), direct bottom entry
+Max. working pressure: 10 kg/ cm2
+Process medium: 20% Glycol+water
+Process medium temperature: 0 to 40°C</t></si><si><t>Siphon: U-type 
+Body: SS 304
+Pipe size 1/2" Sch.40, Seamless
+Process connection: 1/2" BSP(M) with check nut
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 bar
+Process medium: Treated(RO) water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe 
+CS, ERW, Sch. 40
+Nominal Size: Refer size column</t></si><si><t>Flexible hose
+PTFE teflon hose with stainless steel wire braiding PN 10 and temp upto 100 deg. C 1/2" BSP female swivel nut with 60 deg. Cone seat as per BS 200 at both ends</t></si><si><t>Hose reel
+Retractive type, neoprene polymer based, wire braided
+Size: Refer size column</t></si><si><t>Pneumatic Pump For water
+-Process Connection: 1" BSP(F)
+-Air Inlet Connection: 1/2" BSP(F)
+-Max. Pressure 8 Bar
+-MaX flow rate: 15 lpm</t></si><si><t>Differential pressure switch 
+Operating range : 20 to 300 Pa
+Ambient condition: -30 to 85°C
+Ambient humidity: &lt;90 % RH (non-condensing)
+Contact rating: AC/DC 24 V, ≥ 0.01 A
+Service life: &gt;1 000 000 switching cycles
+Permitted media: Air, non-corrosive gases
+Electrical connection: 3 screw terminals
+Cable entry: PG11 cable gland
+Process  connections: Male, dia. 6.2 mm
+Protection class: II as per EN60 730
+Protection standard: IP 54 as per IEC 60 529
+Material:
+Housing: Fiber-glass reinforced polycarbonate
+Cover: Polycarbonate
+Diaphragm: Silicone. low-swell rubber, emission-free
+Mounting bracket: Sheet-steel (galvanized)
+Duct adaptors: ABS
+Tubing: PVC, soft"</t></si><si><t>Pipe
+MOC: SS-304
+Sch. 5</t></si><si><t xml:space="preserve">Insulation
+50 mm Thk.
+Rockwool Slab insulation 100 kg/m3 density </t></si><si><t>SS-304 MOC</t></si><si><t>Fabrication item
+MOC: Stainless Steel</t></si><si><t>High temperature hose
+Length: 5 meters</t></si><si><t>Size: Refer Size Column,
+MOC: high temperature austenitic stainless steels grade SS 1.4828 suitable for  working temp. upto 250 deg C,
+Valve Leakage: CLASS IV as per ANSI/FCI 70-2 1976(R1982). 
+Flange Connection: Wafer Type Suitable for flanges according to ANSI B16.5 Class150                                                                         
+Max Flow rate: 3000 cmh,
+Max. pressure drop: across valve 200Pa@temp. 250 Deg C.
+Pressure Resistance 1.0 Barg@ 250 Deg C 
+Operation:Manual
+Signal device: Electro-pneumatic positioner.</t></si><si><t>Thermal Expansion Joint
+Size: Refer Size Column,
+MOC: SS304, Stainless steel 
+straight length axial expansion joint length 200mm (expansion 70 mm), 
+working temp. upto 250 Deg C, 
+pressure 1 barg with flange end (Std: Ansi B16.5 #150) alongwith matching Flange, load cycle 10000</t></si><si><t>Differential pressure switch 
+Operating range : 20 to 300 Pa
+Ambient condition: -30 to 85°C
+Ambient humidity: &lt;90 % RH (non-condensing)
+Contact rating: AC/DC 24 V, ≥ 0.01 A
+Service life: &gt;1 000 000 switching cycles
+Permitted media: Air, non-corrosive gase</t></si><si><t>SISW Centrifugal Backward Curved Fan 
+Max. Working Temp.: 250 °C 
+Fluid: Diluted Engine Exhaust
+AMCA type C certified
+Operation: Continuous Service 
+Motor: IE-3
+Airflow: Refer Size Column
+Material : Steel wheel
+Accessories : Vibromount, Flexible Connection Interface, Blower body Insulation
+Static Pressure: 1500 Pa @ 250 °C
+Noise Level: &lt;75 dBA @ 1m distance
+Motor should be suitable for both cold and Hot Start</t></si><si><t>Size: Refer Size Column,
+MOC: high temperature austenitic stainless steels grade SS 1.4828 suitable for  working temp. upto 250 deg C,
+Valve Leakage: CLASS IV as per ANSI/FCI 70-2 1976(R1982). 
+Flange Connection: Wafer Type Suitable for flanges according to ANSI B16.5 Class150                                                                         
+Max Flow rate: 3000 cmh,
+Max. pressure drop: across valve 200Pa@temp. 250 Deg C.
+Pressure Resistance 1.0 Barg@ 250 Deg C 
+Operation:Manual
+Signal device: Electro-pneumatic positioner (Intrinsically safe version with explosion protection type EEx ia/ib or EEx n or explosion-proof housing for protection type EExd IIC)
+Fast acting Flap
+Position feedback.</t></si><si><t>SISW Centrifugal Backward Curved Fan 
+Max. Working Temp.: 250 °C 
+Fluid: Diluted Engine Exhaust
+AMCA type C certified
+Operation: Continuous Service 
+Motor: IE-3
+Airflow: Refer Size Column
+Material : MS impeller
+Accessories : Vibromount, Flexible Connection Interface, Blower body Insulation
+Static Pressure: 1500 Pa @ 250 °C
+Noise Level: &lt;75 dBA @ 1m distance
+Motor should be suitable for both cold and Hot Start</t></si><si><t>Ball Valve
+Full Bore, Long Neck, Single Piece
+Size: Refer size column
+MOC Body: Bronze
+End Connection: Threaded end to BS 21
+MOC Ball: SS 304 
+MOC Stem: Dezincification resistant brass
+Seat and Seal: PTFE 
+O-ring: FKM
+Leakage Class: VI
+Process connecion: Threaded End Connection</t></si><si><t>Pressure relief valve
+Type: Spring loaded proportional relief valve
+Size: Refer size column
+Range: 2- 6 bar 
+MOC body: Bronze
+MOC inner parts: Brass\ SS 
+Seal: NBR
+Max. working pressure: 10 bar 
+Process connection: 1" BSP(F)
+Process medium:  Treated(RO) water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pressure Gauge:
+Dial : 100 mm dia black graduation on white background
+Pressure: 0 to 4 bar
+Gauge connection:  1/2" BSPT (M)
+Mounting Position: Direct bottom entry 
+Filled liquid type : Glycerine filled
+Type : Bourdon type
+MOC: SS 316L
+Glass: Toughened glass 
+Accuracy: ±1% FSD
+Weather protection: IP 65</t></si><si><t xml:space="preserve">Pressure Switch
+Range: 0.4 to 4 bar 
+Accuracy: ±3.0% of F.S
+Enclosure material : Pressure die cast aluminium 
+Protection: IP 66
+Process Connection: 3/8" BSP(M) with Bottom mounting
+Switch : 1 SPDT switch with fixed dead band
+Sensing element : Diaphragm, AISI 316L SS 
+Other wetted parts: AISI 304 SS 
+Process medium: Treated(RO)  water
+Process medium temperature: 0 to 40°C
+Electrical connection: PG 13.5mm cable gland </t></si><si><t xml:space="preserve">Y- Strainer
+Size: Refer szie column
+MOC Body: ASTM A-216 Gr. WCB
+MOC cover: ASTM A-216 Gr. WCB
+MOC element: SS304
+Degree of filtration: 300 mesh (50 micron)
+Filtration area: &gt;= 3 times Pipe Inlet Area (40% Open Area)
+Gasket: Rubber sheet with internal wiring, 5mm thickness. 
+Gasket: Neoprene
+Drain: Ball valve
+Complaince code: Supplier to specify
+Process connecion: Flanged end connection ANSI B 16.5  class#150 RF
+Max. working pressure: 10 bar 
+Process medium: Treated water
+Process medium temperature: 0 to 40°C
+</t></si><si><t>Tank
+UPVC tank
+Size: Refer size column</t></si><si><t>Tank float valve</t></si><si><t>Acoustic insulation panels for Walls
+Made of 1 mm thick Powder Coated 120 GSM GI Perforated
+(5mm Hole and 8.5mm Triangular Pitch) sheet
+panels, Strut Channels (For Wall 2 Lines only),
+Corner profiles, etc as required ( Panel Size is
+850mmx920mmx50mmthk)</t></si><si><t>Acoustic insulation panels for Ceiling 
+Made of 0.8 mm thick Powder Coated 120 GSM GI Perforated
+(5mm Hole and 8.5mm Triangular Pitch) sheet
+panels, Strut Channels (For Ceiling 4 Lines only),
+Corner profiles, etc as required ( Panel Size is
+850mmx920mmx50mmthk)</t></si><si><t>Sealing for doors &amp; shutters to avoid thermal transmission</t></si><si><t>Acoustic Single leaf door</t></si><si><t>Insulated rolling shutter</t></si><si><t>Double glazed acoustic window</t></si><si><t>Non-acoustic Gypsum false ceiling</t></si><si><t>Acoustic Double leaf door</t></si><si><t>PUF filled panels for Room walls</t></si><si><t>PUF filled panels for ceiling</t></si><si><t xml:space="preserve">Level Transmitter
+Type : Top mounting, Flange Type
+Media: Water
+Probe length: 706 mm
+MOC Body: SS-316
+MOC Rod: SS-316
+Max. pressure: 10 kg/ cm2
+Design : Radar guided, Flameproof
+Connection: 3/4 NPT  flanged ,ANSI B 16.5 Class 150
+Gasket : PTFE/FKM
+Power supply: 24 V DC 
+Signal Type: 2 wire, 4-20mA </t></si><si><t>Pipe
+SS-304, ERW, Sch. 40
+Size: Refer to Size Column</t></si><si><t>Pipe 
+MOC: UPVC
+Nominal Size: Refer size column</t></si><si><t>MOC: SS 304
+Sch. 5S</t></si><si><t xml:space="preserve">Insulation
+125 mm Thk.
+Rockwool Slab insulation 96 kg/m3 density 
+alongwith steel cladding 1 mm thk. </t></si><si><t>Cladding
+0.5 mm Thk.
+MOC: SS</t></si><si><t>Silencer ( to be manufactured just to attenuate the noise)
+MOC: CRCA
+Insertion loss: 35-45 dB</t></si><si><t>ANSI/ASTM Type K Thermocouple element with below specification:-
+Measuring Range: -50 to 650 Deg C
+Accuracy ±0.5% 
+316 stainless steel construction
+Immersion length refer technical data sheet
+process connection refer technical data sheet
+alongwith Temp. Transmitter with below specification 
+0.1 % of calibrated span.
+2 wire,  24VDC, 4-20mA Output 
+Approvals for explosion protection
+Electrical Connection 1/2'' NPT Female</t></si><si><t>Size: Refer Size Column,
+MOC: high temperature austenitic stainless steels grade SS 1.4828 suitable for  working temp. upto 250 deg C,
+Valve Leakage: CLASS IV as per ANSI/FCI 70-2 1976(R1982). 
+Flange Connection: Wafer Type Suitable for flanges according to ANSI B16.5 Class150                                                                         
+Max Flow rate: 3000 cmh,
+Max. pressure drop: across valve 200Pa@temp. 250 Deg C.
+Pressure Resistance 1.0 Barg@ 250 Deg C 
+Operation:Pneumatically double-piston actuator, single acting, spring "closing",  recommended Compressed Air supply pressure min 4-6 bar max. 10 bar
+Signal device: Electro-pneumatic positioner (Intrinsically safe version with explosion protection type EEx ia/ib or EEx n or explosion-proof housing for protection type EExd IIC)
+Fast acting Flap
+Position feedback.</t></si><si><t>SISW Centrifugal Backward Curved Fan 
+Max. Working Temp.: 250 °C 
+Fluid: Diluted Engine Exhaust
+Spark proof declaration type C
+Operation: Continuous Service 
+Motor: IE2
+Airflow: Refer Size Column
+Material : 
+Accessories : Vibromount, Flexible Connection Interface, Blower body Insulation
+Static Pressure: 1000 Pa @ 250 °C
+Noise Level: &lt;75 dBA @ 1m distance
+Motor should be suitable for both cold and Hot Start</t></si><si><t>Thermal Expansion Joint
+Size: Refer Size Column,
+MOC: SS304, Stainless steel 
+straight length axial expansion joint length 400mm (expansion 70 mm), 
+working temp. upto 250 Deg C, 
+pressure 1 barg with flange end (Std: Ansi B16.5 #150) alongwith matching Flange, load cycle 10000</t></si><si><t>Differential pressure transmitter with integral display
+Range:  0 to 500Pa
+Accuracy ± 0.055% of Calibrated Span
+Output signal: 4-20 mA HART protocol
+Wire configuration: 2-wire
+Power supply: 24 VDC
+Materials (wetted parts): Stainless steel 316L
+Electrical Connection 1/2'' NPT Female
+Process Connection 1/2'' NPT Female
+Integral indicator: Digital
+IP protection: IP66 (NEMA 4X)
+Explosion protection type: Combined KF22, KS21 and ATEX Intrinsically safe Ex ic
+MAKE-Yokogawa\ Eqv</t></si><si><t xml:space="preserve">Aluminium grating
+</t></si><si><t xml:space="preserve">Chequer Plate
+MOC: Painted
+Thickness:  5 mm
+Surface flatness: Less than 0.5mm
+Size tolerance: Less than 0.5mm
+Weight of Panel: should be for easy removable
+Load bearing capacity: 500 kg/sqm
+Lifting tool: supplier to provide for lifting chequer plate
+</t></si><si><t>Aluminium grating</t></si><si><t>Butterfly Valve 
+Type: Wafer type, Long Neck, Aluminium Die-Casted, lever operated
+Size: Refer size column
+Body: Aluminium die-cast
+Neck: A351 Gr. CF8
+Stem: 13 Cr SS
+Disc: SS 316
+O-ring and seat: EPDM
+Process connecion: Flange accommodation ANSI B 16.5 class# 150 RF
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C
+Complaince Code: BS: 5155, IS 13095 and API 609</t></si><si><t>Pressure Switch
+Accuracy : ±3.0% FS
+Range : 0.6-6 Kg/cm2
+Repeatability : ±1.0% FS
+Process Connection : 3/8” BSP (M)
+Enclosure Protection : W/P to IP-66
+Enclosure Material : Pressure Die Cast Aluminum
+Max. Process Temp. : 150 degree C
+Ambient Temperature : -10 to 60 Degree C
+Switch : 2 SPDT (Fixed)
+Switch Rating : 15A, 250 VAC &amp;0 .4A 110 VDC
+Sensing Element : Diaphragm AISI 316L SS</t></si><si><t>Pump
+Flowrate: Refer size column
+Head: 30 meters</t></si><si><t>METALLIC BELLOW
+Size: Refer size column, 
+Design code: EJMA latest
+Overall length: 150 mm
+Axial Movement: ± 10 mm
+Fixed flange: Stainless steel ANSI B 16.5 class# 150 RF
+MOC of bellow:  AISI 304 stainless
+Control rod unit: MOC SS304
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Check Valve (PN 16)
+Type: Wafer, Dual Plate
+Size: Refer size column
+Body: Cast Iron IS 210 Gr. FG 260
+Seat: EPDM
+Plate: ASTM A217 Gr. CA-15 (SS-410)
+Bracket: Stainless steel A 240 type 410, Hing + Stopper pin
+Bearing Washer: Stainless Steel A 276 type 410</t></si><si><t>Tank
+MOC: SS-304
+Size: Refer to Size Column</t></si><si><t>Sliding rail system with Platforms
+Operation: Manual
+Sliding platform MOC: Hot-dipped galvanized steel
+With wheel stopper and locking arrangement</t></si><si><t>Unloading and shifting</t></si><si><t>Installation cost of sliding rail system</t></si><si><t>False Ceiling for Control Room 
+Size: Refer size Column</t></si><si><t>Tank
+Capacity: Refer size column
+Type: Stand alone vertical
+MOC shell: SS
+MOC bladder: Interchangeable EPDM/ Butyl membrane
+Max. working pressure: 10 kg/ cm2
+Process connecion: 1-1/4" 
+Process medium: Glycol
+Process medium temperature: 0 to 40°C</t></si><si><t>Tank breather valve</t></si><si><t>Siphon
+U-type 
+Body: SS 304
+Sch 80, Seamless
+Process connection: 1/2" BSP(M) with check nut
+Instrument connection: 1/2" BSP(F)
+Max. working pressure: 10 kg/ cm2
+Process medium: water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pump
+Flowrate: Refer size column
+Head: 20 m</t></si><si><t>METALLIC BELLOW
+Size: Refer size column, 
+Design code: EJMA latest
+Overall length: 150 mm
+Axial Movement: ± 10 mm
+Fixed flange: Stainless steel ANSI B 16.5 class# 150 RF
+MOC of bellow:  AISI 304 stainless
+Control rod unit: MOC SS304
+Max. working pressure: 10 kg/ cm2
+Process medium: Glycol
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube   
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column 
+Thickness: 35 mm thk.</t></si><si><t>Tank
+Capacity: Refer size column
+Type: Stand alone vertical
+MOC shell: SS
+MOC bladder: Interchangeable EPDM/ Butyl membrane
+Max. working pressure: 10 kg/ cm2
+Process connecion: 1-1/4" 
+Process medium: Water
+Process medium temperature: 0 to 40°C</t></si><si><t>METALLIC BELLOW
+Size: Refer size column, 
+Design code: EJMA latest
+Overall length: 150 mm
+Axial Movement: ± 10 mm
+Fixed flange: Stainless steel ANSI B 16.5 class# 150 RF
+MOC of bellow:  AISI 304 stainless
+Control rod unit: MOC SS304
+Max. working pressure: 10 kg/ cm2
+Process medium: 30% Glycol+water
+Process medium temperature: 0 to 40°C</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube   
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column 
+Thickness: 39 mm thk.</t></si><si><t>Tank
+Capacity: Refer size column
+Type: Stand alone vertical
+MOC shell: Mild steel
+MOC bladder: Interchangeable EPDM/ Butyl membrane
+Max. working pressure: 10 kg/ cm2
+Process connecion: 1-1/4" 
+Process medium: Water
+Process medium temperature: 0 to 40°C</t></si><si><t>Flow sensor 
+Setting range: Refer size column
+Switch output accuracy: ± 2...± 10 [cm/s]
+Output: DC PNP/Analog 4-20mamp
+Operating voltage: 19-36 DC
+Protection: IP 67
+Materials (wetted parts): Stainless steel 316L / 1.4404
+Housing materials: stainless steel 304 / 1.4301
+Probe length: 200 mm
+Electrical Connection: M12 x 4  Pin
+Max. working pressure: 16 kg/ cm2
+Process connecion: 1/2" BSPT
+Process medium temperature: 0 to 40°C</t></si><si><t>Balancing valve 
+Size: Refer size column
+MOC body: IS 318 LTB2 (Gun metal)
+Bonnet/Plug: IS 318 LTB2 (Gun metal)
+Stem: IS 319 type-I (Brass)
+Gland nut: Brass
+Disc seal: PTFE
+Stem seal: EPDM
+Process connection: Screwed end
+Max. working pressure: 10 bar
+Process medium:water
+Process medium temperature: 0 to 50°C</t></si><si><t>Air-Cooled Chiller
+Type of compressor: Screw
+With single compressor
+DOL
+Cooling capacity: Refer size column
+Inlet Temp: 70 C
+Outlet Temp : 20 C
+Outdoor air temperature:  48°C 
+Refrigerant: R407c
+Fluid: Water
+BMS card(modbus): Required
+Antivibration pads: Required</t></si><si><t>Water-Cooled Chiller
+Type of compressor: Screw
+With single compressor
+DOL
+Cooling capacity: Refer size column
+Inlet Temp: 120 C
+Outlet Temp : 70 C
+Outdoor air temperature:  45°C 
+Refrigerant: R407c
+Fluid: Water
+BMS card(modbus): Required
+Antivibration pads: Required</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: 35 mm  
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Pipe Insulation
+FM approved Class '0' Armaflex tube 
+Thickness: Refer remarks column
+Elastomeric Foam based on Synthetic Rubber 
+Pipe Size: Refer size column</t></si><si><t>Single Cylinder  Regulator Panel   Wall mount                                                                                       Single Stage,                                                                                      MOC= SS316L,                                                                             Inlet Pressure=230bar,Outlet Pressure = 1-16 Bar.                         Diaphragm=Hastelloy, He Leak Tested                                                                                      HSN code-90262000</t></si><si><t>Automatic Switchover Board                                                                                 Single Stage,                                                                                          MOC= SS 316L                                                                                            Inlet Pressure=230bar;                                                                        Changeover  (Outlet) Pressure = 10-14 Bar.                                      Diaphragm=Hastelloy, He Leak Tested                                                                                 HSN code-90262000</t></si><si><t>Point of Use Regulator Wall Mounting,                                                                  MOC:SS316L,                                                                                 Inlet Pressure=40 Bar, Outlet Pressure=0 to 10 Bar,                                       With Integrated Diaphragm Inlet Shut-Off Valve,                            With Hastelloy Diaphragm, He Leak Tested.                                                                                HSN code-90262000</t></si><si><t xml:space="preserve">Flexible hose- SS braided   with internal SS core along with safety Wire rope
+Length : 1 Mtr.                                                                                                 Inlet: 1/4''NPTF, Outlet: 1/4 NPTM                                             </t></si><si><t>SS316 Tube, E P  grade , 10 ra internal finish, 1/4" OD x 0.035 WT,  Make : Dockweiler -                                                                            HSN code-90262000</t></si><si><t>SS316 Tube, Bright Finish  , 16 ra internal finish, 1/4" OD x 0.035 WT,  Make : Dockweiler -                                                                            HSN code-90262000</t></si><si><t>SS316 Welded T , E P  grade , 10 ra internal finish, 1/4" X 1/4" X 1/4"                                                                            HSN code-90262000</t></si><si><t>SS316 Welded T , E P  grade , 16 ra internal finish, 1/4" X 1/4" X 1/4"                                                                            HSN code-90262000</t></si><si><t>Cylinder Belt with Polymide belt</t></si><si><t xml:space="preserve">Flash Back Arrestor
+for He-H2 Gas mix &amp; O2
+MOC : Brass
+HSN code  84689000         </t></si><si><t xml:space="preserve">Compression Fitting N1/4''M X CL1/4 OD for Gas Panels for  outlet </t></si><si><t xml:space="preserve">Compression Fitting N1/4''M X CL1/4 OD for Gas Panels for  purge ports </t></si><si><t>Compression Fitting N1/4 MX CL1/4 OD for POU SIS21 Inlet.</t></si><si><t>Compression Fitting N1/4 MX CL6 OD for POU SIS21 Outelt</t></si><si><t>Compression T  fittings, 1/4" OD  for Purge line , SS 316,</t></si><si><t xml:space="preserve">Compression Fitting N1/4''M X CL1/4 OD  for solenoid valves </t></si><si><t>Cylinder Connectors</t></si><si><t>Vent Piping - Non EP</t></si><si><t>Installation Materail, Unstructs, HDPE Clamps, Name Plates Etc</t></si><si><t>Central Emergency System.  Control box(local) ( For Solenoid valves Controls) HSN CODE: 90262000</t></si><si><t>Sol  valves - Rotex / Asco- Ex version  HSN CODE: 90262000</t></si><si><t>Cable for Signal box HSN CODE:  90329000</t></si><si><t>casing &amp; capping for cable installation-PVC materials. HSN CODE:  90329000</t></si><si><t>M4SI diaphragm line valve
+SS316L
+Max. Pressure 20 bar, manually actuated (quarter turn)
+Valve Configuration: 2V1
+Body Material: SS 316L
+Seat Material: PCTFE
+Inlet/Outlet: 1/4" Buttweld fitting</t></si><si><t>Pressure Switches- Set at 10 Bar</t></si><si><t>Pressure Switches-Ex Version for H2/HE/ Propane</t></si><si><t>Pressure Switches-Ex Version for  Propane</t></si><si><t>Gas Alaram System</t></si><si><t>cable for  gas management system HSN CODE:  90329000</t></si><si><t>Hardware + Software including pressure transmitters</t></si><si><t>Installation Charges for SS316L EP tube  incl Orbital Welding , Supervision, Pressure Test, Leak Testing, Tagging etc &amp; Training SAC code‐‐‐995464</t></si><si><t>Installation Charges for with  Electrical cabling , Emergency Shut off System etc. SAC code‐‐‐995464</t></si><si><t>Installation Charges for Gas  Management System system with  Electrical cabling ,  SAC code‐‐‐995464</t></si><si><t xml:space="preserve">Mobilzation/Demobilzation Extra </t></si><si><t>Trolley for locally placed cylinders</t></si><si><t>Trolley for transportation of cylinders</t></si><si><t>Statutory approvals from legal authorities for gas storage</t></si><si><t>Y- Strainer
+Size: Refer Size Column
+MOC Body: ASTM A-216 Gr. WCB
+MOC cover: ASTM A-216 Gr. WCB
+MOC element: SS316
+Degree of filtration: 60 mesh (250 micron)
+Filtration area: &gt;= 4 times pipe inlet area
+Gasket: PTFE
+Drain: Ball valve</t></si><si><t>Pipe InsulationFM approved Class 0 Armaflex tube   Elastomeric Foam based on Synthetic Rubber Pipe Size: Refer size column Thickness: 75 mm</t></si><si><t>0.5 mm</t></si><si><t>DN 15</t></si><si><t>20</t></si><si><t>0-300 cm/s</t></si><si><t>0 to 60 °C</t></si><si><t>300</t></si><si><t>100</t></si><si><t>DN 20</t></si><si><t xml:space="preserve">0 to 6 kg/ cm2
+</t></si><si><t>DN 25</t></si><si><t>DN 32</t></si><si><t>0- 10 kg/ cm2</t></si><si><t>DN 15
+2- 12 kg/cm²</t></si><si><t>500</t></si><si><t>15</t></si><si><t>25</t></si><si><t>32</t></si><si><t>250</t></si><si><t>4000</t></si><si><t>0 to 300°C</t></si><si><t>DN 25
+ 2-12 kg/cm²</t></si><si><t>200</t></si><si><t>150 CMH
+40 mtrs.</t></si><si><t>60 CMH
+50 mtrs.</t></si><si><t>150 CMH
+20 mtrs.</t></si><si><t xml:space="preserve">DN 15
+0-1 kg/cm² </t></si><si><t>DN 100</t></si><si><t>50</t></si><si><t>80</t></si><si><t>125</t></si><si><t>150</t></si><si><t>0.5 mm thk.</t></si><si><t>65</t></si><si><t>Size: 400 x 300 mm</t></si><si><t>40</t></si><si><t>650</t></si><si><t>1000</t></si><si><t xml:space="preserve">
+</t></si><si><t>0-20 kg/cm2</t></si><si><t>Size: 600 x 500 mm</t></si><si><t>8 TR</t></si><si><t>Supply Air: 14000 CMH</t></si><si><t>DN 350</t></si><si><t>Flow : 4100 CMH
+750 Pa</t></si><si><t>Size: 400 x 400</t></si><si><t>DN 150</t></si><si><t>32 mm thk.</t></si><si><t>Supply air Flowrate: 12300 CMH
+Fresh air flow: 1360 CMH
+Cooling coil: 70 kW
+Heater: 30 kW
+Humidifier: Not required</t></si><si><t>Size: 750 x 600 mm</t></si><si><t>Size : 1200 X 900 X 300</t></si><si><t>Size: 750 x 550 mm</t></si><si><t>Size: 250 x 200 mm</t></si><si><t>Supply air Flowrate: 2300 CMH
+Fresh air flow: 100% fresh air
+Pre-cooling coil: 80 kW</t></si><si><t>Supply air Flowrate: 71000 CMH
+Fresh air flow: NA
+Cooling coil: 223 kW
+Heater: 110 kW
+Humidifier: 50 kgph</t></si><si><t>Size: 2250 x 1950 mm</t></si><si><t>DN 200</t></si><si><t>Flow : 1200 CMH
+450 Pa</t></si><si><t>Size: 250 x 250 mm</t></si><si><t>DN 450</t></si><si><t>Flow : 6400 CMH
+750 Pa</t></si><si><t>Size: 500 x 500</t></si><si><t>DN 400</t></si><si><t>DN 50</t></si><si><t>DN 250</t></si><si><t>Flow: 3500 CMH
+2000 Pa</t></si><si><t>Flow: 400 CMH
+800 Pa</t></si><si><t>1000 Ltrs.</t></si><si><t>Room size: 12.24 x 9 x 4 m</t></si><si><t>Size: 1000 x 2000 mm</t></si><si><t>Size: 3000 x 3000 mm</t></si><si><t>Size: 2000 x 1000 mm</t></si><si><t>Room size: 18.5 x 3.22 x 4 m</t></si><si><t>Room size: 6.85 x 9 x 4 m</t></si><si><t>DN 25
+2000 mm long</t></si><si><t>Flowrate: 8300 cmh</t></si><si><t>3.00 X 8.80 X 5.50
+mm3</t></si><si><t>11.50 X 5.00 X 5.50
+mm3</t></si><si><t>10.00 X 6.00 X 5.50
+mm3</t></si><si><t>10.00 X 5.00 X 5.50
+mm3</t></si><si><t>DN 80</t></si><si><t>DN 65</t></si><si><t>DN 40</t></si><si><t>5 cmh</t></si><si><t>400 Liters</t></si><si><t>10 (L) x 4.6 (W) m2</t></si><si><t>100 Ltrs.</t></si><si><t>1 CMH</t></si><si><t>300 Ltrs.</t></si><si><t>3 CMH</t></si><si><t>50 Ltrs.</t></si><si><t>2000</t></si><si><t>10</t></si><si><t>0</t></si><si><t>Equipment</t></si><si><t>Instrumentation</t></si><si><t>Piping &amp; Ducting</t></si><si><t>Valves &amp; Filters</t></si><si><t>Fabrication</t></si><si><t>Others</t></si><si><t>Piping &amp; ducting</t></si><si><t>Fabrication item</t></si><si><t>H-Guru/Baumer/WIKA/Eq.</t></si><si><t>Armacell/Eq.</t></si><si><t>Baumer/WIKA/Eq.</t></si><si><t>ifm/eq.</t></si><si><t>Jindal/equivalent</t></si><si><t>Kitz/Stasto/Eq.</t></si><si><t>Kitz/Audco/Eq.</t></si><si><t>Oventrop / Eq.</t></si><si><t>Kitz/L&amp;T/Eq.</t></si><si><t>Easyflex/Eq.</t></si><si><t>Anergy</t></si><si><t>Wika/Eq.</t></si><si><t>Stasto/Eq.</t></si><si><t>Nema/Hydro-pro/Eq.</t></si><si><t>Caleffi/ Eq.</t></si><si><t>Beltecno/ SSI/ Omkar Engg/ Eq.</t></si><si><t>ACME/Fluideline/Eq.</t></si><si><t>WILO/Eq.</t></si><si><t>L&amp;T/Advance/Eq.</t></si><si><t>IFM/Eq.</t></si><si><t>Kitz/ L&amp;T/ Audco/ Eq.</t></si><si><t>Siemens/Stasto/Eq.</t></si><si><t xml:space="preserve"> Advance/ Audco</t></si><si><t>GE/Wika/Eq.</t></si><si><t>Anergy/ Eq.</t></si><si><t>H-Guru/ Baumer/WIKA/Eq.</t></si><si><t>Siemens</t></si><si><t>Advance/Oventrop / Eq.</t></si><si><t>Audco/L&amp;T/Kitz/Eq.</t></si><si><t>AIRpipe/Eq.</t></si><si><t>Voltas/Eq.</t></si><si><t>Kitz/AIRpipe/Eq.</t></si><si><t>Atlas Copco/Eq.</t></si><si><t>SMC/Eq.</t></si><si><t>Endress &amp; Hauser/Eq.</t></si><si><t>Advance/Eq.</t></si><si><t>Fabricated</t></si><si><t>Festo/SMC/Eq.</t></si><si><t>Nitto/ Eq.</t></si><si><t>Parker/Beko/Eq.</t></si><si><t>AirPipe/Eq.</t></si><si><t>Werner Finley/ Eq.</t></si><si><t>Kruger/ Eq.</t></si><si><t>System air/ Eq.</t></si><si><t>Dwyer/ Eq.</t></si><si><t>Resistoflex\Kanwal\Eq.</t></si><si><t>Kruger/Mz Aspiratori\Comfri\Eq.</t></si><si><t>System Air\Eq.</t></si><si><t>Jindal/ Eq.</t></si><si><t>Armacell/ Eq.</t></si><si><t>SystemAir/Eq.</t></si><si><t>Flakt/Euroclima/Eq.</t></si><si><t>Vaisala\Eq.</t></si><si><t>Bry Air/ CondAir/Eq.</t></si><si><t>Dwyer\Eq.</t></si><si><t>Mz Aspiratori\Comfri\Eq.</t></si><si><t>System Air/ Eq.</t></si><si><t>Kitz/ Eq.</t></si><si><t>Graco/Wilden/ Eq.</t></si><si><t>All-Flo</t></si><si><t>Vega/Eq.</t></si><si><t>Ratnamani/Krystal/Equivalent</t></si><si><t>Fit-Tech Hydraulic</t></si><si><t xml:space="preserve">DK Lok/ Eqv </t></si><si><t>SovPlym/Nederman/ Eq.</t></si><si><t>Blagdon/Graco/Wilden/ Eq.</t></si><si><t>Siemens/Eq.</t></si><si><t>Fabricated item</t></si><si><t>Aira Euro/ Eq.</t></si><si><t>Easyflex/ Eq.</t></si><si><t>Wolter/TCF/Comefri/Eq.</t></si><si><t>Kitz/Eq.</t></si><si><t>Statso/Eq.</t></si><si><t>CIM/Audco/Eq.</t></si><si><t>ACME/Eq.</t></si><si><t>Jindal/Eq.</t></si><si><t>Syntex/ Eq.</t></si><si><t xml:space="preserve">Advance / Eqv </t></si><si><t>Stasto/ Eq.</t></si><si><t>Astral/ Eq.</t></si><si><t>Herberholz/Eq.</t></si><si><t>Indiana/eq</t></si><si><t>MB Metallic/ Easyflex/ Eq.</t></si><si><t>Baumer/Eq.</t></si><si><t>RT Automations/ Wohr/ Eq.</t></si><si><t>Shree Sadafal</t></si><si><t>ACME/ Eq.</t></si><si><t>H-Guru/ Buamer/ Eq.</t></si><si><t>Baumer/ Eq.</t></si><si><t>Advance/ L&amp;T/ Eq.</t></si><si><t>IFM/ Eq.</t></si><si><t>DHV/ Eq.</t></si><si><t>CS Instruments/ Eq.</t></si><si><t>Fairchild/ Eq.</t></si><si><t>Advance/ Eq.</t></si><si><t>Rotarex/ GCE/ Eq.</t></si><si><t>Dockweiler/WSG/Valex</t></si><si><t>Witt/ Eq.</t></si><si><t>SMC/ Festo/ Camozzi/ Eq.</t></si><si><t>MBM/ Eq.</t></si><si><t>Lapp/Polycab/ Eq.</t></si><si><t>Wika/Gems</t></si><si><t>10XJMEA</t></si><si><t>SA4300+E40263+EVC004 / Equiv.</t></si><si><t>VXF47.80+SBX61</t></si><si><t>Husk716SS</t></si><si><t>V33B-D-10M-KZ-10-S</t></si><si><t>CMC-SS-280-16-N-N-E-2-0-S</t></si><si><t>CC-SS-284-10-0-P-M63-0-S</t></si><si><t xml:space="preserve">DET.SIS21-10 N EPDM 1 1/4V STD (E:Ht) </t></si><si><t xml:space="preserve">Pigtail,NRV </t></si><si><t>T14 ABW/GS</t></si><si><t>T14 ABW/GP</t></si><si><t>WITT FBA MODEL RF53N</t></si><si><t>4-4N-S6</t></si><si><t>6-4N-S6</t></si><si><t>TS14</t></si><si><t>Ex Proof /SS316</t></si><si><t>M4SISLQ2V1KBB</t></si><si><t>Gas Alaram Panel, Set pressure 10 Bar.</t></si><si><t>Kg</t></si><si><t>Nos</t></si><si><t>Sq. Mtr</t></si><si><t>Nos.</t></si><si><t>Mtr</t></si><si><t xml:space="preserve">Nos </t></si><si><t>Mtrs.</t></si><si><t>Lot</t></si><si><t>Sq. mtrs.</t></si><si><t>kgs.</t></si><si><t>Sq. Mtrs.</t></si><si><t>kg</t></si><si><t>kgs</t></si><si><t>Sq.Mtr</t></si><si><t>Sqm.</t></si><si><t>LS</t></si><si><t>Set</t></si><si><t>18</t></si><si><t>1812</t></si><si><t>29783</t></si><si><t>4159</t></si><si><t>34198</t></si><si><t>2022</t></si><si><t>3600</t></si><si><t>124</t></si><si><t>1030</t></si><si><t>764</t></si><si><t>1198</t></si><si><t>3360</t></si><si><t>230</t></si><si><t>921</t></si><si><t>2516</t></si><si><t>1687</t></si><si><t>3119</t></si><si><t>1500</t></si><si><t>4615</t></si><si><t>15750</t></si><si><t>11629</t></si><si><t>75750</t></si><si><t>34587</t></si><si><t>278</t></si><si><t>507</t></si><si><t>506</t></si><si><t>1420</t></si><si><t>26400</t></si><si><t>252000</t></si><si><t>381</t></si><si><t>7713</t></si><si><t>6583</t></si><si><t>6310</t></si><si><t>17081</t></si><si><t>7004</t></si><si><t>9600</t></si><si><t>20000</t></si><si><t>206685</t></si><si><t>7000</t></si><si><t>5443</t></si><si><t>4721</t></si><si><t>2820</t></si><si><t>22575</t></si><si><t>894</t></si><si><t>2501</t></si><si><t>1645</t></si><si><t>6221</t></si><si><t>174</t></si><si><t>1229</t></si><si><t>11046</t></si><si><t>157462</t></si><si><t>18375</t></si><si><t>5140</t></si><si><t>224634</t></si><si><t>34569</t></si><si><t>1854</t></si><si><t>13867</t></si><si><t>6756</t></si><si><t>6483</t></si><si><t>41250</t></si><si><t>1375</t></si><si><t>2439</t></si><si><t>86000</t></si><si><t>1941</t></si><si><t>4725</t></si><si><t>21526</t></si><si><t>1804</t></si><si><t>13360</t></si><si><t>334</t></si><si><t>907</t></si><si><t>7770</t></si><si><t>1819</t></si><si><t>1706</t></si><si><t>3150</t></si><si><t>81</t></si><si><t>77000</t></si><si><t>12670</t></si><si><t>6000</t></si><si><t>800</t></si><si><t>10000</t></si><si><t>30000</t></si><si><t>1984</t></si><si><t>5510</t></si><si><t>38500</t></si><si><t>7750</t></si><si><t>1685</t></si><si><t>4130</t></si><si><t>1065</t></si><si><t>73000</t></si><si><t>22978</t></si><si><t>3167</t></si><si><t>3181</t></si><si><t>796</t></si><si><t>1222</t></si><si><t>401</t></si><si><t>993913</t></si><si><t>411275</t></si><si><t>685458</t></si><si><t>3806250</t></si><si><t>31426</t></si><si><t>2995</t></si><si><t>2140</t></si><si><t>14163</t></si><si><t>1074</t></si><si><t>1920000</t></si><si><t>4195</t></si><si><t>2835</t></si><si><t>6861</t></si><si><t>19800</t></si><si><t>31443</t></si><si><t>118</t></si><si><t>211</t></si><si><t>270</t></si><si><t>6367</t></si><si><t>125000</t></si><si><t>1844</t></si><si><t>10078</t></si><si><t>119411</t></si><si><t>5500</t></si><si><t>2759</t></si><si><t>14800</t></si><si><t>2096800</t></si><si><t>2402</t></si><si><t>7500</t></si><si><t>8000</t></si><si><t>299436</t></si><si><t>8930</t></si><si><t>350000</t></si><si><t>4180</t></si><si><t>44845</t></si><si><t>3000</t></si><si><t>110000</t></si><si><t>8225</t></si><si><t>349</t></si><si><t>476</t></si><si><t>173</t></si><si><t>70165</t></si><si><t>4005</t></si><si><t>16733</t></si><si><t>400000</t></si><si><t>9684</t></si><si><t>6050</t></si><si><t>5923</t></si><si><t>1730</t></si><si><t>342</t></si><si><t>752</t></si><si><t>1857</t></si><si><t>9117</t></si><si><t>435</t></si><si><t>252</t></si><si><t>930</t></si><si><t>523269</t></si><si><t>58053</t></si><si><t>7700</t></si><si><t>41031</t></si><si><t>60000</t></si><si><t>512</t></si><si><t>319</t></si><si><t>77182</t></si><si><t>50000</t></si><si><t>6235</t></si><si><t>17573</t></si><si><t>1979</t></si><si><t>3997</t></si><si><t>204521</t></si><si><t>298915</t></si><si><t>123158</t></si><si><t>5274</t></si><si><t>1326</t></si><si><t>150000</t></si><si><t>9000</t></si><si><t>6240</t></si><si><t>184215</t></si><si><t>7824</t></si><si><t>2909</t></si><si><t>1281</t></si><si><t>45000</t></si><si><t>594560</t></si><si><t>4017</t></si><si><t>9100</t></si><si><t>10260</t></si><si><t>1542</t></si><si><t>1989</t></si><si><t>1200</t></si><si><t>1477</t></si><si><t>1262</t></si><si><t>2275000</t></si><si><t>2850</t></si><si><t>80000</t></si><si><t>530</t></si><si><t>3500238</t></si><si><t>14841</t></si><si><t>37000</t></si><si><t>200000</t></si><si><t>54855</t></si><si><t>19393</t></si><si><t>280</t></si><si><t>163541</t></si><si><t>7005</t></si><si><t>1504</t></si><si><t>696</t></si><si><t>431117</t></si><si><t>1013124</t></si><si><t>285831</t></si><si><t>8580</t></si><si><t>15000</t></si><si><t>5512</t></si><si><t>244570</t></si><si><t>366855</t></si><si><t>72000</t></si><si><t>10680</t></si><si><t>93933</t></si><si><t>91189</t></si><si><t>6744</t></si><si><t>6601</t></si><si><t>40000</t></si><si><t>97175</t></si><si><t>174008</t></si><si><t>25000</t></si><si><t>197600</t></si><si><t>2905</t></si><si><t>45804</t></si><si><t>606067</t></si><si><t>808089</t></si><si><t>4306</t></si><si><t>2190</t></si><si><t>4400</t></si><si><t>4980</t></si><si><t>53530</t></si><si><t>600000</t></si><si><t>110850</t></si><si><t>1600</t></si><si><t>530200</t></si><si><t>146820</t></si><si><t>85583</t></si><si><t>1397</t></si><si><t>502</t></si><si><t>27600</t></si><si><t>1450</t></si><si><t>42886</t></si><si><t>64329</t></si><si><t>3695</t></si><si><t>413</t></si><si><t>265</t></si><si><t>82000</t></si><si><t>27295</t></si><si><t>7355</t></si><si><t>311582</t></si><si><t>325833</t></si><si><t>67860</t></si><si><t>54660</t></si><si><t>15203</t></si><si><t>12000</t></si><si><t>1532</t></si><si><t>12871</t></si><si><t>3880</t></si><si><t>2555</t></si><si><t>34130</t></si><si><t>2266</t></si><si><t>1888</t></si><si><t>886</t></si><si><t>78112</t></si><si><t>10409</t></si><si><t>2500</t></si><si><t>250000</t></si><si><t>680</t></si><si><t>8619</t></si><si><t>1190</t></si><si><t>9200</t></si><si><t>125883</t></si><si><t>157354</t></si><si><t>550000</t></si><si><t>550</t></si><si><t>2900</t></si><si><t>85500</t></si><si><t>88715</t></si><si><t>238</t></si><si><t>108000</t></si><si><t>1432</t></si><si><t>11335</t></si><si><t>500000</t></si><si><t>59891</t></si><si><t>4138</t></si><si><t>8145</t></si><si><t>150500</t></si><si><t>100000</t></si><si><t>87439</t></si><si><t>131159</t></si><si><t>4075500</t></si><si><t>308</t></si><si><t>2490</t></si><si><t>71400</t></si><si><t>370</t></si><si><t>442</t></si><si><t>210000</t></si><si><t>5313</t></si><si><t>2737</t></si><si><t>139742</t></si><si><t>4500</t></si><si><t>8733</t></si><si><t>2540</t></si><si><t>93445</t></si><si><t>2450</t></si><si><t>35000</t></si><si><t>3442</t></si><si><t>988</t></si><si><t>44700</t></si><si><t>145170</t></si><si><t>23100</t></si><si><t>9500</t></si><si><t>1100</t></si><si><t>4490</t></si><si><t>15050</t></si><si><t>600</t></si><si><t>1060</t></si><si><t>48000</t></si><si><t>12900</t></si><si><t>364</t></si><si><t>63</t></si><si><t>6200</t></si><si><t>6400</t></si><si><t>10400</t></si><si><t>425000</t></si><si><t>700</t></si><si><t>261</t></si><si><t>55000</t></si><si><t>1</t></si><si><t>2</t></si><si><t>0.1</t></si><si><t>0.4</t></si><si><t>0.17</t></si><si><t>0.3</t></si><si><t>0.15</t></si><si><t>0.2</t></si><si><t>0.05</t></si><si><t>0.11</t></si><si><t>0.41</t></si><si><t>0.07</t></si><si><t>1782190</t></si><si><t>175000</t></si><si><t>195000</t></si><si><t>409042</t></si><si><t>754454</t></si><si><t>513598</t></si><si><t>1131325</t></si><si><t>24000</t></si><si><t>5000</t></si><si><t>89346</t></si><si><t>7548</t></si><si><t>3500</t></si><si><t>177023</t></si><si><t>773</t></si><si><t>163948</t></si><si><t>0.02</t></si><si><t>0.03</t></si><si><t>0.01</t></si><si><t>0.04</t></si><si><t>0.08</t></si><si><t>0.06</t></si><si><t>16.2</t></si><si><t>10.799999999999999</t></si><si><t>18.0</t></si><si><t>3240</t></si><si><t>927</t></si><si><t>535</t></si><si><t>839</t></si><si><t>2016</t></si><si><t>783</t></si><si><t>2139</t></si><si><t>1434</t></si><si><t>8140</t></si><si><t>994</t></si><si><t>5596</t></si><si><t>11957</t></si><si><t>17000</t></si><si><t>165348</t></si><si><t>805</t></si><si><t>2251</t></si><si><t>1481</t></si><si><t>1106</t></si><si><t>125970</t></si><si><t>179707</t></si><si><t>12480</t></si><si><t>6080</t></si><si><t>963</t></si><si><t>12024</t></si><si><t>5835</t></si><si><t>301</t></si><si><t>635</t></si><si><t>73</t></si><si><t>8500</t></si><si><t>5950</t></si><si><t>2863</t></si><si><t>716</t></si><si><t>856</t></si><si><t>3615938</t></si><si><t>5381</t></si><si><t>12747</t></si><si><t>135</t></si><si><t>967</t></si><si><t>1824000</t></si><si><t>106</t></si><si><t>190</t></si><si><t>243</t></si><si><t>1660</t></si><si><t>2483</t></si><si><t>1681</t></si><si><t>7200</t></si><si><t>8037</t></si><si><t>3762</t></si><si><t>40361</t></si><si><t>6580</t></si><si><t>244</t></si><si><t>428</t></si><si><t>3605</t></si><si><t>10040</t></si><si><t>5445</t></si><si><t>677</t></si><si><t>7294</t></si><si><t>497106</t></si><si><t>2397</t></si><si><t>2473</t></si><si><t>1089</t></si><si><t>3414</t></si><si><t>1933750</t></si><si><t>2423</t></si><si><t>12615</t></si><si><t>1278</t></si><si><t>592</t></si><si><t>4685</t></si><si><t>89236</t></si><si><t>3660</t></si><si><t>540000</t></si><si><t>76169</t></si><si><t>1761</t></si><si><t>645</t></si><si><t>978</t></si><si><t>6105</t></si><si><t>7594</t></si><si><t>3014</t></si><si><t>66395</t></si><si><t>7286</t></si><si><t>3400</t></si><si><t>84279</t></si><si><t>1002</t></si><si><t>10542</t></si><si><t>56896</t></si><si><t>6923</t></si><si><t>1916</t></si><si><t>1778</t></si><si><t>37995</t></si><si><t>123395</t></si><si><t>19635</t></si><si><t>8075</t></si><si><t>935</t></si><si><t>3817</t></si><si><t>1207</t></si><si><t>12793</t></si><si><t>468</t></si><si><t>510</t></si><si><t>901</t></si><si><t>1275</t></si><si><t>40800</t></si><si><t>10965</t></si><si><t>309</t></si><si><t>54</t></si><si><t>5270</t></si><si><t>361250</t></si><si><t>595</t></si><si><t>222</t></si><si><t>0.0</t></si><si><t>4668</t></si><si><t>1185</t></si><si><t>5036</t></si><si><t>1741</t></si><si><t>1061</t></si><si><t>248</t></si><si><t>802</t></si><si><t>3136</t></si><si><t>999</t></si><si><t>4701</t></si><si><t>1467</t></si><si><t>958</t></si><si><t>1062</t></si><si><t>25624</t></si><si><t>22749</t></si><si><t>39759</t></si><si><t>4019</t></si><si><t>45366</t></si><si><t>2214</t></si><si><t>2155</t></si><si><t>1340</t></si><si><t>561604</t></si><si><t>5</t></si><si><t>0.21599999999999997</t></si><si><t>0.36</t></si><si><t>83</t></si><si><t>684</t></si><si><t>97</t></si><si><t>11</t></si><si><t>17</t></si><si><t>62</t></si><si><t>30</t></si><si><t>92</t></si><si><t>407</t></si><si><t>1515</t></si><si><t>1729</t></si><si><t>528</t></si><si><t>598</t></si><si><t>140</t></si><si><t>192</t></si><si><t>850</t></si><si><t>1653</t></si><si><t>94</t></si><si><t>56</t></si><si><t>452</t></si><si><t>1260</t></si><si><t>368</t></si><si><t>51</t></si><si><t>8985</t></si><si><t>1037</t></si><si><t>37</t></si><si><t>825</t></si><si><t>49</t></si><si><t>1720</t></si><si><t>39</t></si><si><t>95</t></si><si><t>36</t></si><si><t>13</t></si><si><t>155</t></si><si><t>34</t></si><si><t>1540</t></si><si><t>253</t></si><si><t>120</t></si><si><t>16</t></si><si><t>425</t></si><si><t>275</t></si><si><t>770</t></si><si><t>298</t></si><si><t>1460</t></si><si><t>460</t></si><si><t>86</t></si><si><t>629</t></si><si><t>60</t></si><si><t>43</t></si><si><t>637</t></si><si><t>22</t></si><si><t>84</t></si><si><t>57</t></si><si><t>343</t></si><si><t>396</t></si><si><t>1572</t></si><si><t>127</t></si><si><t>504</t></si><si><t>1194</t></si><si><t>110</t></si><si><t>296</t></si><si><t>41936</t></si><si><t>5989</t></si><si><t>2200</t></si><si><t>329</t></si><si><t>9</t></si><si><t>201</t></si><si><t>14</t></si><si><t>365</t></si><si><t>19</t></si><si><t>154</t></si><si><t>821</t></si><si><t>2463</t></si><si><t>105</t></si><si><t>27</t></si><si><t>180</t></si><si><t>72</t></si><si><t>156</t></si><si><t>900</t></si><si><t>11891</t></si><si><t>102</t></si><si><t>182</t></si><si><t>205</t></si><si><t>24</t></si><si><t>58013</t></si><si><t>2400</t></si><si><t>70005</t></si><si><t>378</t></si><si><t>740</t></si><si><t>1097</t></si><si><t>388</t></si><si><t>191</t></si><si><t>172</t></si><si><t>2160</t></si><si><t>214</t></si><si><t>1785</t></si><si><t>2736</t></si><si><t>202</t></si><si><t>6</t></si><si><t>1944</t></si><si><t>3480</t></si><si><t>3952</t></si><si><t>916</t></si><si><t>44</t></si><si><t>199</t></si><si><t>48</t></si><si><t>2936</t></si><si><t>1523</t></si><si><t>1380</t></si><si><t>8</t></si><si><t>6560</t></si><si><t>15579</t></si><si><t>6517</t></si><si><t>1093</t></si><si><t>760</t></si><si><t>240</t></si><si><t>380</t></si><si><t>683</t></si><si><t>664</t></si><si><t>16500</t></si><si><t>160</t></si><si><t>58</t></si><si><t>2565</t></si><si><t>170</t></si><si><t>1686</t></si><si><t>346</t></si><si><t>29</t></si><si><t>3010</t></si><si><t>40755</t></si><si><t>1428</t></si><si><t>4200</t></si><si><t>38</t></si><si><t>90</t></si><si><t>934</t></si><si><t>31</t></si><si><t>69</t></si><si><t>360</t></si><si><t>0.486</t></si><si><t>0.32399999999999995</t></si><si><t>45</t></si><si><t>0.9</t></si><si><t>893</t></si><si><t>1026</t></si><si><t>61</t></si><si><t>46</t></si><si><t>12</t></si><si><t>23</t></si><si><t>64</t></si><si><t>473</t></si><si><t>570</t></si><si><t>2273</t></si><si><t>2421</t></si><si><t>15120</t></si><si><t>386</t></si><si><t>168</t></si><si><t>189</t></si><si><t>837</t></si><si><t>4960</t></si><si><t>272</t></si><si><t>142</t></si><si><t>85</t></si><si><t>68</t></si><si><t>187</t></si><si><t>55</t></si><si><t>552</t></si><si><t>3779</t></si><si><t>551</t></si><si><t>5391</t></si><si><t>374</t></si><si><t>194</t></si><si><t>646</t></si><si><t>361</t></si><si><t>175</t></si><si><t>233</t></si><si><t>4</t></si><si><t>255</t></si><si><t>99</t></si><si><t>179</t></si><si><t>53</t></si><si><t>689</t></si><si><t>26</t></si><si><t>253116</t></si><si><t>161</t></si><si><t>382</t></si><si><t>7</t></si><si><t>27360</t></si><si><t>33</t></si><si><t>480</t></si><si><t>594</t></si><si><t>3144</t></si><si><t>705</t></si><si><t>210</t></si><si><t>3582</t></si><si><t>62904</t></si><si><t>225</t></si><si><t>17966</t></si><si><t>10500</t></si><si><t>6600</t></si><si><t>461</t></si><si><t>2105</t></si><si><t>291</t></si><si><t>178</t></si><si><t>52</t></si><si><t>511</t></si><si><t>28</t></si><si><t>9942</t></si><si><t>1742</t></si><si><t>231</t></si><si><t>1231</t></si><si><t>2315</t></si><si><t>527</t></si><si><t>59</t></si><si><t>158</t></si><si><t>12895</t></si><si><t>235</t></si><si><t>1350</t></si><si><t>17837</t></si><si><t>273</t></si><si><t>77</t></si><si><t>74</t></si><si><t>77350</t></si><si><t>105007</t></si><si><t>1110</t></si><si><t>1646</t></si><si><t>582</t></si><si><t>11448</t></si><si><t>20008</t></si><si><t>257</t></si><si><t>450</t></si><si><t>234</t></si><si><t>320</t></si><si><t>2677</t></si><si><t>330</t></si><si><t>2915</t></si><si><t>5220</t></si><si><t>750</t></si><si><t>5928</t></si><si><t>145</t></si><si><t>1374</t></si><si><t>1071</t></si><si><t>16200</t></si><si><t>4988</t></si><si><t>10604</t></si><si><t>4405</t></si><si><t>2285</t></si><si><t>1932</t></si><si><t>185</t></si><si><t>2460</t></si><si><t>183</t></si><si><t>21811</t></si><si><t>9775</t></si><si><t>1640</t></si><si><t>1064</t></si><si><t>1036</t></si><si><t>532</t></si><si><t>1024</t></si><si><t>113</t></si><si><t>1992</t></si><si><t>219</t></si><si><t>259</t></si><si><t>644</t></si><si><t>87</t></si><si><t>943</t></si><si><t>2528</t></si><si><t>316</t></si><si><t>1707</t></si><si><t>208</t></si><si><t>4515</t></si><si><t>203775</t></si><si><t>2142</t></si><si><t>266</t></si><si><t>4192</t></si><si><t>437</t></si><si><t>2803</t></si><si><t>216</t></si><si><t>1710</t></si><si><t>101</t></si><si><t>42</t></si><si><t>75</t></si><si><t>977</t></si><si><t>3788</t></si><si><t>4150</t></si><si><t>1435</t></si><si><t>1360</t></si><si><t>6614</t></si><si><t>236</t></si><si><t>141</t></si><si><t>1129</t></si><si><t>249</t></si><si><t>5039</t></si><si><t>919</t></si><si><t>206</t></si><si><t>14377</t></si><si><t>389</t></si><si><t>91</t></si><si><t>661</t></si><si><t>3650</t></si><si><t>1149</t></si><si><t>1020</t></si><si><t>823</t></si><si><t>990</t></si><si><t>4716</t></si><si><t>1209</t></si><si><t>350</t></si><si><t>4776</t></si><si><t>104840</t></si><si><t>375</t></si><si><t>23955</t></si><si><t>17500</t></si><si><t>8800</t></si><si><t>790</t></si><si><t>21</t></si><si><t>93</t></si><si><t>875</t></si><si><t>47</t></si><si><t>385</t></si><si><t>2052</t></si><si><t>312</t></si><si><t>6158</t></si><si><t>264</t></si><si><t>66</t></si><si><t>144</t></si><si><t>391</t></si><si><t>2250</t></si><si><t>29728</t></si><si><t>455</t></si><si><t>513</t></si><si><t>135363</t></si><si><t>4800</t></si><si><t>175012</t></si><si><t>757</t></si><si><t>1850</t></si><si><t>2743</t></si><si><t>970</t></si><si><t>429</t></si><si><t>4320</t></si><si><t>534</t></si><si><t>4462</t></si><si><t>5471</t></si><si><t>405</t></si><si><t>4859</t></si><si><t>8700</t></si><si><t>1400</t></si><si><t>1250</t></si><si><t>9880</t></si><si><t>2290</t></si><si><t>1050</t></si><si><t>299</t></si><si><t>96</t></si><si><t>7341</t></si><si><t>3808</t></si><si><t>3312</t></si><si><t>9020</t></si><si><t>37390</t></si><si><t>16292</t></si><si><t>2733</t></si><si><t>1824</t></si><si><t>1776</t></si><si><t>911</t></si><si><t>128</t></si><si><t>2656</t></si><si><t>583</t></si><si><t>12500</t></si><si><t>431</t></si><si><t>1104</t></si><si><t>33000</t></si><si><t>400</t></si><si><t>5130</t></si><si><t>1571</t></si><si><t>4214</t></si><si><t>6480</t></si><si><t>207</t></si><si><t>554</t></si><si><t>7525</t></si><si><t>244530</t></si><si><t>3570</t></si><si><t>5590</t></si><si><t>89</t></si><si><t>3738</t></si><si><t>576</t></si><si><t>268</t></si><si><t>1549</t></si><si><t>30676</t></si><si><t>4367</t></si><si><t>40576</t></si><si><t>2123</t></si><si><t>3434</t></si><si><t>130</t></si><si><t>973</t></si><si><t>561</t></si><si><t>881</t></si><si><t>2117</t></si><si><t>242</t></si><si><t>806</t></si><si><t>2203</t></si><si><t>1575</t></si><si><t>4707</t></si><si><t>16223</t></si><si><t>10302</t></si><si><t>79538</t></si><si><t>43773</t></si><si><t>292</t></si><si><t>533</t></si><si><t>531</t></si><si><t>1044</t></si><si><t>26928</t></si><si><t>267120</t></si><si><t>8099</t></si><si><t>5763</t></si><si><t>6499</t></si><si><t>15132</t></si><si><t>7144</t></si><si><t>9792</t></si><si><t>18360</t></si><si><t>171962</t></si><si><t>7140</t></si><si><t>5715</t></si><si><t>4957</t></si><si><t>2961</t></si><si><t>23704</t></si><si><t>829</t></si><si><t>2318</t></si><si><t>1525</t></si><si><t>6470</t></si><si><t>1161</t></si><si><t>11598</t></si><si><t>131009</t></si><si><t>19294</t></si><si><t>5345</t></si><si><t>194084</t></si><si><t>35606</t></si><si><t>1891</t></si><si><t>12855</t></si><si><t>6263</t></si><si><t>6677</t></si><si><t>42075</t></si><si><t>2487</t></si><si><t>87720</t></si><si><t>2038</t></si><si><t>4961</t></si><si><t>22172</t></si><si><t>1894</t></si><si><t>12385</t></si><si><t>6010</t></si><si><t>667</t></si><si><t>9220</t></si><si><t>2159</t></si><si><t>1791</t></si><si><t>3308</t></si><si><t>78540</t></si><si><t>12923</t></si><si><t>6120</t></si><si><t>840</t></si><si><t>9180</t></si><si><t>30900</t></si><si><t>2083</t></si><si><t>6973</t></si><si><t>39270</t></si><si><t>7905</t></si><si><t>1719</t></si><si><t>4213</t></si><si><t>6426</t></si><si><t>1118</t></si><si><t>76650</t></si><si><t>27263</t></si><si><t>3325</t></si><si><t>3035</t></si><si><t>898</t></si><si><t>4044053</t></si><si><t>32055</t></si><si><t>13761</t></si><si><t>5542</t></si><si><t>3055</t></si><si><t>2183</t></si><si><t>13766</t></si><si><t>1015</t></si><si><t>2046360</t></si><si><t>4279</t></si><si><t>2892</t></si><si><t>8684</t></si><si><t>20790</t></si><si><t>40860</t></si><si><t>112</t></si><si><t>6494</t></si><si><t>127500</t></si><si><t>1743</t></si><si><t>12754</t></si><si><t>7350</t></si><si><t>124188</t></si><si><t>5610</t></si><si><t>2607</t></si><si><t>15096</t></si><si><t>2201640</t></si><si><t>7875</t></si><si><t>323391</t></si><si><t>367500</t></si><si><t>3060</t></si><si><t>118800</t></si><si><t>8328</t></si><si><t>181</t></si><si><t>72270</t></si><si><t>9975</t></si><si><t>6219</t></si><si><t>1782</t></si><si><t>359</t></si><si><t>711</t></si><si><t>1950</t></si><si><t>9231</t></si><si><t>457</t></si><si><t>507048</t></si><si><t>59795</t></si><si><t>8085</t></si><si><t>43083</t></si><si><t>1876</t></si><si><t>63000</t></si><si><t>537</t></si><si><t>335</t></si><si><t>79497</t></si><si><t>52500</t></si><si><t>6547</t></si><si><t>18100</t></si><si><t>2078</t></si><si><t>4196</t></si><si><t>420000</t></si><si><t>129316</t></si><si><t>5538</t></si><si><t>1392</t></si><si><t>2100</t></si><si><t>158200</t></si><si><t>9450</t></si><si><t>6552</t></si><si><t>2541</t></si><si><t>222735</t></si><si><t>8215</t></si><si><t>2596</t></si><si><t>1143</t></si><si><t>47250</t></si><si><t>624288</t></si><si><t>3619</t></si><si><t>9555</t></si><si><t>10773</t></si><si><t>2299</t></si><si><t>2088</t></si><si><t>2025</t></si><si><t>2069113</t></si><si><t>2568</t></si><si><t>84800</t></si><si><t>557</t></si><si><t>3675250</t></si><si><t>13372</t></si><si><t>38850</t></si><si><t>57598</t></si><si><t>20362</t></si><si><t>294</t></si><si><t>197737</t></si><si><t>6558</t></si><si><t>1342</t></si><si><t>621</t></si><si><t>345598</t></si><si><t>9009</t></si><si><t>4919</t></si><si><t>76320</t></si><si><t>11214</t></si><si><t>93698</t></si><si><t>6300</t></si><si><t>96660</t></si><si><t>7149</t></si><si><t>6931</t></si><si><t>315</t></si><si><t>42000</t></si><si><t>127034</t></si><si><t>182709</t></si><si><t>21400</t></si><si><t>26250</t></si><si><t>207480</t></si><si><t>3050</t></si><si><t>48094</t></si><si><t>16050</t></si><si><t>3770</t></si><si><t>2234</t></si><si><t>15450</t></si><si><t>5400</t></si><si><t>6279</t></si><si><t>204000</t></si><si><t>64601</t></si><si><t>580200</t></si><si><t>120838</t></si><si><t>2496</t></si><si><t>555804</t></si><si><t>154161</t></si><si><t>79978</t></si><si><t>1814</t></si><si><t>1007</t></si><si><t>34931</t></si><si><t>1537</t></si><si><t>434</t></si><si><t>91020</t></si><si><t>34843</t></si><si><t>6288</t></si><si><t>394338</t></si><si><t>342125</t></si><si><t>57393</t></si><si><t>24741</t></si><si><t>12600</t></si><si><t>22231</t></si><si><t>9611</t></si><si><t>3105</t></si><si><t>2683</t></si><si><t>35837</t></si><si><t>2379</t></si><si><t>1982</t></si><si><t>69051</t></si><si><t>7869</t></si><si><t>262500</t></si><si><t>714</t></si><si><t>9050</t></si><si><t>11644</t></si><si><t>583000</t></si><si><t>8400</t></si><si><t>448</t></si><si><t>567</t></si><si><t>3045</t></si><si><t>90630</t></si><si><t>3672</t></si><si><t>32997</t></si><si><t>157500</t></si><si><t>88493</t></si><si><t>114480</t></si><si><t>1053</t></si><si><t>11069</t></si><si><t>525000</t></si><si><t>84000</t></si><si><t>58603</t></si><si><t>4345</t></si><si><t>7477</t></si><si><t>263</t></si><si><t>158025</t></si><si><t>5031634</t></si><si><t>323</t></si><si><t>2615</t></si><si><t>1011</t></si><si><t>74970</t></si><si><t>464</t></si><si><t>214200</t></si><si><t>5579</t></si><si><t>2012</t></si><si><t>145331</t></si><si><t>4590</t></si><si><t>9170</t></si><si><t>1867</t></si><si><t>97183</t></si><si><t>2499</t></si><si><t>35700</t></si><si><t>1563</t></si><si><t>3511</t></si><si><t>7776</t></si><si><t>4611</t></si><si><t>797</t></si><si><t>710</t></si><si><t>5258</t></si><si><t>139176</t></si><si><t>46259</t></si><si><t>7125</t></si><si><t>12723</t></si><si><t>1613</t></si><si><t>2954</t></si><si><t>14120</t></si><si><t>6362</t></si><si><t>1753</t></si><si><t>6376</t></si><si><t>4113</t></si><si><t>634</t></si><si><t>11661</t></si><si><t>1796</t></si><si><t>107712</t></si><si><t>2398</t></si><si><t>97184</t></si><si><t>5172</t></si><si><t>40356</t></si><si><t>6215</t></si><si><t>9543</t></si><si><t>11527</t></si><si><t>12999</t></si><si><t>42863</t></si><si><t>19584</t></si><si><t>73440</t></si><si><t>3225</t></si><si><t>8811</t></si><si><t>5908</t></si><si><t>343924</t></si><si><t>14280</t></si><si><t>4796</t></si><si><t>68581</t></si><si><t>10343</t></si><si><t>1593</t></si><si><t>34141</t></si><si><t>262017</t></si><si><t>3781</t></si><si><t>32445</t></si><si><t>242961</t></si><si><t>100889</t></si><si><t>15539</t></si><si><t>14925</t></si><si><t>175440</t></si><si><t>939449</t></si><si><t>390104</t></si><si><t>60083</t></si><si><t>157080</t></si><si><t>51694</t></si><si><t>12240</t></si><si><t>7562</t></si><si><t>36720</t></si><si><t>25997</t></si><si><t>247200</t></si><si><t>49991</t></si><si><t>43219</t></si><si><t>6656</t></si><si><t>63240</t></si><si><t>20627</t></si><si><t>16852</t></si><si><t>15125</t></si><si><t>6720</t></si><si><t>51408</t></si><si><t>17622</t></si><si><t>6451</t></si><si><t>11816</t></si><si><t>51994</t></si><si><t>53671</t></si><si><t>66436</t></si><si><t>10232</t></si><si><t>7216</t></si><si><t>4811</t></si><si><t>21600</t></si><si><t>13234</t></si><si><t>11343</t></si><si><t>121082</t></si><si><t>12027</t></si><si><t>5672</t></si><si><t>14433</t></si><si><t>63251</t></si><si><t>9453</t></si><si><t>19244</t></si><si><t>7524</t></si><si><t>7209</t></si><si><t>42167</t></si><si><t>2405</t></si><si><t>10890</t></si><si><t>105000</t></si><si><t>24055</t></si><si><t>22687</t></si><si><t>126501</t></si><si><t>9622</t></si><si><t>840000</t></si><si><t>387947</t></si><si><t>16613</t></si><si><t>5569</t></si><si><t>37800</t></si><si><t>13104</t></si><si><t>10163</t></si><si><t>445469</t></si><si><t>16430</t></si><si><t>124622</t></si><si><t>13720</t></si><si><t>86137</t></si><si><t>26907</t></si><si><t>94500</t></si><si><t>1248576</t></si><si><t>21716</t></si><si><t>38218</t></si><si><t>43092</t></si><si><t>4177</t></si><si><t>553709</t></si><si><t>526699</t></si><si><t>28351</t></si><si><t>601171</t></si><si><t>187790</t></si><si><t>4138225</t></si><si><t>10271</t></si><si><t>26208</t></si><si><t>169600</t></si><si><t>198075</t></si><si><t>24301</t></si><si><t>110215</t></si><si><t>34428</t></si><si><t>1114</t></si><si><t>7350500</t></si><si><t>53487</t></si><si><t>233100</t></si><si><t>230391</t></si><si><t>81450</t></si><si><t>10080</t></si><si><t>594224</t></si><si><t>661288</t></si><si><t>206569</t></si><si><t>39312</t></si><si><t>119591</t></si><si><t>30490</t></si><si><t>1186425</t></si><si><t>22066</t></si><si><t>39348</t></si><si><t>120809</t></si><si><t>11181</t></si><si><t>691197</t></si><si><t>18018</t></si><si><t>413235</t></si><si><t>62311</t></si><si><t>172224</t></si><si><t>53798</t></si><si><t>89712</t></si><si><t>28777</t></si><si><t>193321</t></si><si><t>152640</t></si><si><t>415863</t></si><si><t>38980</t></si><si><t>145526</t></si><si><t>665381</t></si><si><t>57305</t></si><si><t>213938</t></si><si><t>189000</t></si><si><t>508135</t></si><si><t>365418</t></si><si><t>85600</t></si><si><t>31500</t></si><si><t>414960</t></si><si><t>183009</t></si><si><t>32033</t></si><si><t>96188</t></si><si><t>64200</t></si><si><t>37654</t></si><si><t>30264</t></si><si><t>15080</t></si><si><t>4468</t></si><si><t>38254</t></si><si><t>7194</t></si><si><t>10520</t></si><si><t>12751</t></si><si><t>1754525</t></si><si><t>1383345</t></si><si><t>408000</t></si><si><t>258404</t></si><si><t>1160400</t></si><si><t>241677</t></si><si><t>148687</t></si><si><t>1111608</t></si><si><t>129202</t></si><si><t>578500</t></si><si><t>308250</t></si><si><t>32130</t></si><si><t>1166000</t></si><si><t>220000</t></si><si><t>7903</t></si><si><t>2469</t></si><si><t>28241</t></si><si><t>228960</t></si><si><t>14688</t></si><si><t>6154</t></si><si><t>1906</t></si><si><t>1063860</t></si><si><t>493578</t></si><si><t>1256640</t></si><si><t>290700</t></si><si><t>462825</t></si><si><t>1182775</t></si><si><t>41982</t></si><si><t>99229</t></si><si><t>43452</t></si><si><t>89548</t></si><si><t>14960</t></si><si><t>16830</t></si><si><t>32640</t></si><si><t>29920</t></si><si><t>32436</t></si><si><t>45900</t></si><si><t>350880</t></si><si><t>51051</t></si><si><t>47124</t></si><si><t>76330</t></si><si><t>183192</t></si><si><t>168640</t></si><si><t>217600</t></si><si><t>20800</t></si><si><t>1047200</t></si><si><t>195500</t></si><si><t>28575</t></si><si><t>Pricing included in TT/TI.</t></si><si><t>Thermowell length of 170 mm considered.</t></si><si><t>10% hike considered as DynamicForge shared cut to cut prices.</t></si><si><t>PO No. 40321438</t></si><si><t>PO No. 40316306</t></si><si><t>40 K for isolator,25K for vibration isolation pad, 50k for commisioning and 60k for installation.</t></si><si><t>80 K for isolator,50 K for vibration isolation pad etc.</t></si><si><t>Since Piping for CA is already considered in Local Equipment scope</t></si><si><t>PO no: 40321376</t></si><si><t>Pricing depends on required accuacy. Prices can be reduced if accuracy is compromised.</t></si><si><t>Make changed from Honeywell to Yokogawa.</t></si><si><t>35% added to cost for P&amp;F and freight as mentioned in offer.</t></si><si><t>Discount reduced from 40% to 20%.</t></si><si><t>PO no. 40320318, 40320345</t></si><si><t>PO no: 40321863</t></si><si><t>INR 25000- added for vibro mount, interface body insulation &amp; thermocouple.</t></si><si><t>PO no: 40315375</t></si><si><t>65 K  additional for heater.</t></si><si><t>Estimated</t></si><si><t>Tile Rate:    464 Rs
+Grid Angle Steel:  228  Rs
+Suspenstion ACC. With Anchor: 35  Rs</t></si><si><t>40 K for isolator,60 K for installation &amp; 50k for commisioning.</t></si><si><t>290373.6</t></si><si><t>Thickness changed as per calculations from Engg.</t></si><si><t>MAKE changed from Grundfos to Xylem</t></si><si><t>Updated the latest LP shared by Purchase.</t></si><si><t>Cost removed as considered in Support structure.</t></si><si><t>AMOUNT reduced as per discussion with Engg.</t></si><si><t>Cost updated as per latest quote from Flakt.</t></si><si><t>Cost updated as per latest quote from Flakt. Process heater, defrosting heater and humidifier kept in AVL scope.</t></si><si><t>Latest cost updated and MOC changed from Superwool to Rockwool.</t></si><si><t>Two of valves changed from Pneumatic to Manual</t></si><si><t>MOC changed from SS to Canvas</t></si><si><t>Cost optimization based on Fabrication.</t></si><si><t>MAKE changed from MZ ASPIRATORI to TCF.</t></si><si><t>Cost removed as no requirement in case of Hose reel</t></si><si><t>As per discussion with Tarun Verma regarding PO value for MEL.</t></si><si><t>Cost reduced as sealing is considered in separate head also.</t></si><si><t>Discount added as per discussion with Supplier.</t></si><si><t>Cost reduction based on Engg suggestion</t></si><si><t>3</t></si><si><t>593.7610115</t></si><si><t>395.8406744</t></si><si><t>989.6016859</t></si><si><t>1187.522023</t></si><si><t>1583.362697</t></si><si><t>197.9203372</t></si><si><t>1979.203372</t></si><si><t>791.6813487</t></si><si><t>39584.06744</t></si><si><t>3958.406744</t></si><si><t>5066.760632</t></si><si><t>1688.920211</t></si><si><t>11215.48577</t></si><si><t>844.4601053</t></si><si><t>659.7344573</t></si><si><t>2199.114858</t></si><si><t>16800</t></si><si><t>300000</t></si><si><t>120000</t></si><si><t>480000</t></si><si><t>192000</t></si><si><t>33600</t></si><si><t>14000</t></si><si><t>PanelName</t></si><si><t>ItemHead</t></si><si><t>ItemName</t></si><si><t>ItemSelection</t></si><si><t>NoofPanels</t></si><si><t>NoofMCCBACB</t></si><si><t>NoofMPCB</t></si><si><t>NoofVFDSoft starteretc</t></si><si><t>TotalNoofcableruns</t></si><si><t>FEEDERType</t></si><si><t>ITEMDESCRIPTIONS</t></si><si><t>Load(kW)</t></si><si><t>FullLoadCurrent</t></si><si><t>MINIMUMBREAKERSIZINGCABLECURRENTCAPACITY</t></si><si><t>MAKE</t></si><si><t>ModelNo</t></si><si><t>APPLICATION</t></si><si><t>TOTALQTY</t></si><si><t>P&amp;F%</t></si><si><t>Freight%</t></si><si><t>UnitSalesPrice</t></si><si><t>TotalSalesPrice</t></si><si><t>UnitUpliftCostVsSales</t></si><si><t>Remark</t></si><si><t>Electrical &amp; System Integ</t></si><si><t>Electrical &amp; System Integ.</t></si><si><t>Safety System</t></si><si><t>Security System</t></si><si><t>C</t></si><si><t>Electrical</t></si><si><t>Lighting &amp; Sockets</t></si><si><t>CCTV</t></si><si><t>PLC</t></si><si><t>Fire Detection</t></si><si><t>Gas Detection</t></si><si><t>Water mist</t></si><si><t>Sprinkler System</t></si><si><t>CO2 based suppression system</t></si><si><t>PA System</t></si><si><t>CCTV System</t></si><si><t>Wirless Lan N/W</t></si><si><t>UPS</t></si><si><t>Earthing</t></si><si><t>AHF</t></si><si><t>Citical</t></si><si><t>MDB</t></si><si><t>Gas Room</t></si><si><t>VTC -3</t></si><si><t>VTC -1</t></si><si><t>VTC -2</t></si><si><t>Soak Room-2</t></si><si><t>VTC -4</t></si><si><t xml:space="preserve">UPS </t></si><si><t>Control room</t></si><si><t>General Utility</t></si><si><t>TC, SR, CR and TF</t></si><si><t>TC -1</t></si><si><t>TC -2</t></si><si><t>Soak Room-1</t></si><si><t>TC -3</t></si><si><t>TC -4</t></si><si><t>Common</t></si><si><t>VTC</t></si><si><t>Ground Floor</t></si><si><t>C.R DB</t></si><si><t>MDB - 2</t></si><si><t>EDB</t></si><si><t>MDB -2</t></si><si><t>VTC -1 PCC</t></si><si><t>EDB -1</t></si><si><t>TC-1 LDB</t></si><si><t>SR-1 LDB</t></si><si><t>VTC -2 PCC</t></si><si><t>TC-2 LDB</t></si><si><t>EDB -2</t></si><si><t>SR-2 LDB</t></si><si><t>VTC -3 PCC</t></si><si><t>LDB -1</t></si><si><t>VTC -4 PCC</t></si><si><t>UPS Panel</t></si><si><t>Technical Floor DB</t></si><si><t>Gas Room DB</t></si><si><t>General Utility Panel</t></si><si><t>Safety Panel</t></si><si><t>Remote Box</t></si><si><t>DB</t></si><si><t>Main Cabinet</t></si><si><t>Test Cell</t></si><si><t>Water Mist</t></si><si><t>Panel</t></si><si><t>Cables</t></si><si><t>Inst. material</t></si><si><t>Inst. &amp; Commissioning</t></si><si><t>Light</t></si><si><t>Stands</t></si><si><t>Sockets</t></si><si><t>Hardware</t></si><si><t>lighting &amp; Sockets</t></si><si><t>Inst. Material</t></si><si><t>Cameras</t></si><si><t>Recorder</t></si><si><t>Software</t></si><si><t>Workstation</t></si><si><t>Monitor</t></si><si><t>Headphone</t></si><si><t>Microphone</t></si><si><t>Hard Disc</t></si><si><t>Switch</t></si><si><t>Rack</t></si><si><t>Cord</t></si><si><t>Face plate</t></si><si><t>Server</t></si><si><t>Erection</t></si><si><t>Detectors</t></si><si><t>Bracket</t></si><si><t>Card</t></si><si><t>Panel &amp; Skid</t></si><si><t>Flexible tube</t></si><si><t>Supervision</t></si><si><t>Material</t></si><si><t>Inst. &amp; commissioning</t></si><si><t>Switchgears</t></si><si><t>Power Cable</t></si><si><t>Cable Tray</t></si><si><t>Other Installation Material</t></si><si><t>Switchgear's</t></si><si><t>Enclosure</t></si><si><t>Control Accessories</t></si><si><t>TC Lighting</t></si><si><t>Emergency Lighting</t></si><si><t>Other area Lighting</t></si><si><t>Terrace Lighting</t></si><si><t>TC Sockets</t></si><si><t>Other area Sockets</t></si><si><t>Lighting Structure</t></si><si><t>Glands</t></si><si><t>Conduits</t></si><si><t>HMI &amp; SCADA</t></si><si><t>Programming &amp; Development Software</t></si><si><t>Relay</t></si><si><t xml:space="preserve">Power Adopter </t></si><si><t xml:space="preserve"> PTZ Dome Network Camera</t></si><si><t>HDTV Network Camera</t></si><si><t>Bullet Cameras</t></si><si><t>NVR ( Network Video Recorder)</t></si><si><t>Viewing and Management software</t></si><si><t xml:space="preserve">PC workstation </t></si><si><t>Moicrophone</t></si><si><t>HDD 6 TB</t></si><si><t>POE Switch</t></si><si><t>19U Rack</t></si><si><t>6U Rack</t></si><si><t>Patch Panel</t></si><si><t>Patch Cord</t></si><si><t>Face Plate</t></si><si><t>HDMI Cable</t></si><si><t>CAT 6 Cable</t></si><si><t>Gland</t></si><si><t>Conduit</t></si><si><t>Brackets</t></si><si><t>ERection</t></si><si><t>Repeater Panel</t></si><si><t xml:space="preserve"> Flame detectors</t></si><si><t>Flame detectors</t></si><si><t>Heat detector</t></si><si><t>Smoke Detector</t></si><si><t>Smoke cum Heat (Multi Criteria) Detector</t></si><si><t>Ductable Smoke Detector</t></si><si><t>Vesda System</t></si><si><t>LHS Cable</t></si><si><t xml:space="preserve">Hooter Cum strobe </t></si><si><t xml:space="preserve">Hooter </t></si><si><t>Hooter</t></si><si><t>Monitor module</t></si><si><t>Control module</t></si><si><t>Relay module</t></si><si><t>Zone module</t></si><si><t>Release module</t></si><si><t xml:space="preserve">Isolator Module </t></si><si><t xml:space="preserve">Module </t></si><si><t xml:space="preserve">Manual call point </t></si><si><t>Manual abort switch</t></si><si><t>Manual abort cum release switch</t></si><si><t>Exit signage Board</t></si><si><t>Response Indicator</t></si><si><t>Electrical Panel For Monitor &amp; Control Modules</t></si><si><t>Cable ( Fire Alarm Panel to sensor and modules)</t></si><si><t>Cable (UPS DB to Fire Alarm Panel)</t></si><si><t xml:space="preserve">Cable </t></si><si><t>Fire alarm panel</t></si><si><t>Optic Network Card</t></si><si><t>Backnet Card</t></si><si><t>Battery Charger</t></si><si><t>Battery</t></si><si><t>Discharge Display</t></si><si><t>HC sensor</t></si><si><t>O2 Sensor</t></si><si><t>CNG Sensor</t></si><si><t>LPG Sensor</t></si><si><t>CO sensor</t></si><si><t>CO2 Sensor</t></si><si><t>H2 Sensor</t></si><si><t>Nox (NO) Sensor</t></si><si><t>Nox (NO2) Sensor</t></si><si><t>Propane / Air   (C3H8/THC)</t></si><si><t>Butane (C4H10)</t></si><si><t xml:space="preserve">Gas Detection Centralized Cabinet </t></si><si><t>Gas Detection remote Cabinet</t></si><si><t>Gas Detection Test cell Cabinet</t></si><si><t>Cable (UPS DB to Gas Alarm Panel)</t></si><si><t>Cable (Gas Alarm Panel to Gas sensors)</t></si><si><t>Communication Cable</t></si><si><t>Calibration</t></si><si><t>Run</t></si><si><t>Out_Feeder(s)</t></si><si><t>TOTAL</t></si><si><t>IN_ Feeder</t></si><si><t xml:space="preserve">MCCB, 70kA FOR 1 Sec. Microprocessor Based Trip And adjustable knob for all protections with shunt trip coil and auxiliary contacts </t></si><si><t xml:space="preserve">Cables </t></si><si><t>3.5C x 185 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>3.5C x 70 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>5C X 6 Sq.mm, Cu. PVC Insulated FRLS flexible Cable</t></si><si><t>Isolator</t></si><si><t>5C X 4 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>MCCB, 800A, 4-POLE</t></si><si><t>4C x 25 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>3.5C x 185 Sq.mm, Cu. PVC Insulated FRLS Armoured Cable</t></si><si><t>Control units, Accessories</t></si><si><t>3.5C x 240 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>3.5C x 120 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>GI Perforated Cable Tray</t></si><si><t>Thimbles, Lugs, GI strip, Glands, Conduits</t></si><si><t>Installation cost Paid to be Sub - Supplier</t></si><si><t>CABINET</t></si><si><t>ACB, 2500A, 4-POLE, 50kA FOR 1 Sec. uP based micrologic 6A adjustable knob for all protections with shunt trip coil and auxiliary contacts (LSIG Protections)</t></si><si><t>CT - 2500/5A</t></si><si><t>Tower LED Light</t></si><si><t xml:space="preserve">ACB &amp; MCCB, 50kA FOR 1 Sec. Microprocessor Based Trip And adjustable knob for all protections with shunt trip coil and auxiliary contacts </t></si><si><t>MCCB, 630A, 4-POLE</t></si><si><t>Panel Accessories</t></si><si><t>INCOMER RATING BASED</t></si><si><t>FOR EACH INCOMER</t></si><si><t>CONTROL CIRCUIT</t></si><si><t>FOR MCCB FEEDERS</t></si><si><t>FOR MPCB FEEDERS</t></si><si><t xml:space="preserve">Panel Cabinet </t></si><si><t>Enclosure with bus bar</t></si><si><t>NFPA Certifications</t></si><si><t>Arc flash calculation</t></si><si><t>Panel fabrication charge</t></si><si><t>3.5C X 300 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>3.5C X 150 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>MCCB, 630A, 4-POLE, 50kA FOR 1 Sec. uP based micrologic 6A adjustable knob for all protections with shunt trip coil and auxiliary contacts (LSIG Protections)</t></si><si><t>CT - 630/5A</t></si><si><t>MCB, 50A, FP</t></si><si><t xml:space="preserve">MCCB, 50kA FOR 1 Sec. Thermal Magnetic Based Trip And adjustable knob for all protections with shunt trip coil and auxiliary contacts </t></si><si><t>MCCB, 16A, 4-POLE</t></si><si><t>MCCB, 40A, 4-POLE</t></si><si><t>MCCB, 63A, 4-POLE</t></si><si><t>MCCB, 100A, 4-POLE</t></si><si><t>MCCB, 160A, 4-POLE</t></si><si><t>Isolator Switch</t></si><si><t>MCCB, 250A, 4-Pole</t></si><si><t>EPACK-3PH/250A/500V/V2CL/XX/XX/XX/XX/XX/HSP</t></si><si><t>Junction BOX</t></si><si><t>MCCB, 63A, 4-Pole</t></si><si><t>EPACK-3PH/50A/500V/V2CL/XX/XX/XX/XX/XX/HSP</t></si><si><t>MPCB, 50kA for 1sec. With rotary handle control , thermal magnetic trip based with auxiliary contact block</t></si><si><t>MPCB, 40-80A,4P</t></si><si><t>VFD</t></si><si><t>Line choke</t></si><si><t>80A Contactor, 24VDC coil with 1NO+1NC auxiliary contact block</t></si><si><t>MPCB, 6-10A,4P</t></si><si><t>25A Contactor, 24VDC coil with 1NO+1NC auxiliary contact block</t></si><si><t>DOL</t></si><si><t>MPCB, 17-23A,4P</t></si><si><t>Star-Delta</t></si><si><t>32A Contactor, 24VDC coil with 1NO+1NC auxiliary contact block</t></si><si><t>MPCB, 4-6.3A,4P</t></si><si><t>MPCB, 0.63-1A,4P</t></si><si><t>MPCB, 20-25A,4P</t></si><si><t>5C x 6 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>2C x 1.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>5C x 2.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>3C x 4 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 6 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 16 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 35 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>4C x 120 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>1C x 16 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 4 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>CT - 250/5A</t></si><si><t>1C x 4 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 25 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>4C x 2.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>4C x 1.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>GI Perforated Cable Tray,</t></si><si><t>MCCB, 63A, FP, 36kA for 1 sec.  C-curve With 1NO auxiliary contact block</t></si><si><t>Indicators</t></si><si><t>MCB, 10kA for 1 sec.  C-curve With 1NO auxiliary contact block</t></si><si><t>MCB, 16A, DP</t></si><si><t>RCCB, 2-pole, 25A, 100mA, with NO contact block</t></si><si><t>MCB, 16A, FP</t></si><si><t>RCCB, 4-pole, 25A, 100mA, with NO contact block</t></si><si><t>MCB, 32A, DP</t></si><si><t>MCB, 63A, DP</t></si><si><t>RCCB, 2-pole, 63A, 100mA, with NO contact block</t></si><si><t>RCCB, 2-pole, 16A, 100mA, with NO contact block</t></si><si><t>MCB, 6A, DP</t></si><si><t>RCCB, 2-pole, 6A, 100mA, with NO contact block</t></si><si><t xml:space="preserve">MCB, 6A, DP, 110V </t></si><si><t>Other Items</t></si><si><t xml:space="preserve">Enclosure </t></si><si><t>3C X 2.5 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>3C X 6 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>3C X 10 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>3C X 1.5 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>Installation Paid to be sub supplier</t></si><si><t>MCB, 50A, 4-POLE, 10kA</t></si><si><t>MCB, 16A, TP</t></si><si><t>MCB, 32A, TP</t></si><si><t>MCB, 6A, FP</t></si><si><t>MCB, 32A, FP</t></si><si><t>5C x 1.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>MCCB, 100A, FP, 36kA for 1 sec.  C-curve With 1NO auxiliary contact block</t></si><si><t>4C X 6 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>4C X 16 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>EPACK-3PH/160A/500V/V2CL/XX/XX/XX/XX/XX/HSP</t></si><si><t>MCCB, 200A, 4-Pole</t></si><si><t>EPACK-3PH/200A/500V/V2CL/XX/XX/XX/XX/XX/HSP</t></si><si><t>40A Contactor, 24VDC coil with 1NO+1NC auxiliary contact block</t></si><si><t>MPCB, 24-32A,4P</t></si><si><t>MPCB, 0.4-0.63A,4P</t></si><si><t>MPCB, 9-14A,4P</t></si><si><t>5C x 10 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>5C x 16 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>5C x 50 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>5C x 35 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t>5C x 95 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>50A Contactor, 24VDC coil with 1NO+1NC auxiliary contact block</t></si><si><t>5C x 120 Sq.mm, Al. XLPE Insulated FRLS Armored Cable</t></si><si><t xml:space="preserve">Cable Tray </t></si><si><t>MCCB, 100A, 4-POLE, 50kA</t></si><si><t>CT - 100/5A</t></si><si><t>4C X 10 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>MCB, 16A, 4-POLE, 10kA</t></si><si><t>CT - 16/5A</t></si><si><t>MPCB, 1-1.6A,4P</t></si><si><t>4C X 4 Sq.mm Cu. PVC Insulated FRLS Flexiable Cable</t></si><si><t>MCCB, 160A, 4-POLE, 50kA FOR 1 Sec. TMD based adjustable knob for all protections with shunt trip coil and auxiliary contacts (LSIG Protections)</t></si><si><t>CT - 160/5A</t></si><si><t>MCCB, 16A, 3-POLE</t></si><si><t>MCCB, 25A, 3-POLE</t></si><si><t>MPCB, 48-65A,4P</t></si><si><t>Soft Starter</t></si><si><t>3.5C x 35 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t>1C x 1.5 Sq.mm, Cu. PVC Insulated FRLS Flexible Cable</t></si><si><t>MCCB, 250A, 4-POLE, 50kA FOR 1 Sec. uP based micrologic 6A adjustable knob for all protections with shunt trip coil and auxiliary contacts (LSIG Protections)</t></si><si><t>MCB, 63A, FP</t></si><si><t>MCCB, 125A, 4-POLE</t></si><si><t>3.5C x 95 Sq.mm, Al. XLPE Insulated FRLS Armoured Cable</t></si><si><t xml:space="preserve">MCCB, 50kA FOR 1 Sec. micrologic Based Trip And adjustable knob for all protections with shunt trip coil and auxiliary contacts </t></si><si><t>MCCB, 200A, 4-POLE</t></si><si><t>MCCB, 250A, 4-POLE</t></si><si><t>FLAME PROOF LIGHTS:-
+Material                           : Die Cast Aluminium Alloy LM6
+Finish                              : Light Gray Epoxy Polyster Powder  
+                                          Coating                   
+Power Rating                   : 54 Watt LED
+Voltage  &amp; Frequency      : 240V AC &amp; 50Hz
+Efficiency                         : 90%
+IP Rating                          : IP 65
+Flameproof                      : YES (E-xd, T6, llB) 
+Applicable Standards       : IS/ IEC 60079</t></si><si><t>Flameproof emergency kit for 18W LED with Gas group IIA/IIB with 1 hr. battery backup
+Cat. No.- TFE-JB-03</t></si><si><t>NORMAL LIGHTS:-
+Features                         : Single piece construction made of
+                                          powder coated.  
+Material                           : CRCA Sheet Steel
+Power Rating                   : 1x36 Watt
+Voltage  &amp; Frequency       : 240V AC &amp; 50Hz
+Color                               : White
+Mounting                           :Surface mounting
+No. of Lights                    : 1 pcs
+IP Rating                         : IP 20
+Applicable Standards        : ----</t></si><si><t>FLOOD LIGHTS:-
+Features                         : Compact, sturdy general-purpose 
+                                         floodlight with integral gear
+Lamp type                         : high pressure Metal Halide
+Power Rating                   : 40 Watt
+Pole Size                        : 4 mtrs
+Voltage  &amp; Frequency       : 240V AC &amp; 50Hz
+No. of Lights                    : 1 [1 pcs]
+IP Rating                         : IP 65</t></si><si><t>stand for flood lights on Terrace</t></si><si><t>3 Ph- FLAME PROOF SOCKETS:
+Material                           : High Pressure Die Cast Aluminum 
+                                         Alloy LM6
+Paint                               : Epoxy Polyester Powder Coating                 
+Amp Rating                     : 32 AMP
+Voltage  &amp; Frequency      : 415V AC &amp; 50Hz
+IP Rating                          : IP66 AS PER IS/IEC60529:2001
+Type of Ex Protection       : EEx-d Type, IS/IEC60079-1:2007
+Gas Group                      : llA, llB &amp; llC T6 IS/IEC60079-0:2004
+Hardware                        : Stainless Steel
+Applicable Standards       : IS/ IEC 60079</t></si><si><t>CC-Link system transistor output module</t></si><si><t>CC-Link system analog-digital converter module</t></si><si><t>1 Ph- FLAME PROOF SOCKETS:
+Material                           : High Pressure Die Cast Aluminum 
+                                         Alloy LM6
+Paint                               : Epoxy Polyester Powder Coating                 
+Amp Rating                     : 20 AMP
+Voltage  &amp; Frequency      : 220V AC &amp; 50Hz
+IP Rating                          : IP66 AS PER IS/IEC60529:2001
+Type of Ex Protection       : EEx-d Type, IS/IEC60079-1:2007
+Gas Group                      : llA, llB &amp; llC T6 IS/IEC60079-0:2004
+Hardware                        : Stainless Steel
+Applicable Standards       : IS/ IEC 60079</t></si><si><t>Non Flameproof switch socket combine 16Amp 220V AC with Interlocking type</t></si><si><t>Non Flameproof switch socket combine 32Amp 415V AC with Interlocking type</t></si><si><t>Channel MQ21- 369584</t></si><si><t>Wing nut MQM M12- 369627</t></si><si><t>Nuts M12</t></si><si><t>Bolts M12</t></si><si><t>Threaded Rod</t></si><si><t>Flameproof Glands</t></si><si><t>Flame proof Conduits</t></si><si><t>Installation &amp; commissioing</t></si><si><t>High-speed Universal model QCPU module</t></si><si><t>Main base unit</t></si><si><t>Extension base unit</t></si><si><t>Power supply module</t></si><si><t>DC input module</t></si><si><t>Contact output module</t></si><si><t>Analog-digital converter module</t></si><si><t>Digital-analog converter module</t></si><si><t>CC-Link system master/local module</t></si><si><t>Extension cable (0.45 m)</t></si><si><t>2GB SD card</t></si><si><t>8.4 inch HMI</t></si><si><t xml:space="preserve">Control Circuit with Enclosure for HMI </t></si><si><t>Control Circuit with Enclosure for Test Cell PLC</t></si><si><t>CC-Link system DC input module</t></si><si><t>CC-Link system digital-analog converter module</t></si><si><t>Control Circuit with Enclosure for Remote Box</t></si><si><t>MC Works 64 Runtime version with MX OPC Server, Single License, HMI/Alarm/Trend</t></si><si><t>Computer Display Hardware (Advantech)</t></si><si><t>Enlosure for SCADA with all required acessories</t></si><si><t>FA Engineering Software
+System management software
+Controller Programing Software
+Motion Prograamming Software
+HMI Programming Software</t></si><si><t>2 core 0.75sqmm</t></si><si><t>3 core 0.75sqmm</t></si><si><t>4 core 0.5sqmm+ shield</t></si><si><t>16 core 0.75sqmm</t></si><si><t>Cat-6/CC-link cable</t></si><si><t>Conduits, Cupler, Lugs, Thimbles, Spiral sleeves, Insulationg Tape,Glands etc.</t></si><si><t>Installation &amp; Commisioning</t></si><si><t>Sub - Total</t></si><si><t>Transistor output module</t></si><si><t>CPU Module, 8192 I/O Points, 1.9 ns/ log.command, max. 40 K steps program  with built in Ethernet &amp; USB</t></si><si><t>CC- Link Module, Master / Local Station Combined Use</t></si><si><t>Device Net Module / MODBUS Communication module</t></si><si><t>12 Slots, Base Unit power Supply + CPU + 12 I/O slots Base &amp; Main Mounting Rack</t></si><si><t>12 Slots, Base Unit power Supply + CPU + 12 I/O slots Base &amp; Extention Mounting Rack</t></si><si><t>Extension rack cable for extentions without power supply</t></si><si><t>16 Digital inputs, 24 V DC, screw terminal block</t></si><si><t>Output Module; 240 VAC /24 VDC ; 2A, 16 relay outputs; 18 - point screw terminal block</t></si><si><t>4-Channel Analog Input Module voltage/current</t></si><si><t>4-Channel Analog Input Module voltage/current, Channel Isolated</t></si><si><t>Power Supply, Input: 100 - 240 VAC, Output : 5 VDC, 6 Amp.</t></si><si><t>Power Supply, Input: 100 - 240 VAC, Output : 5 VDC, 8.5 Amp.</t></si><si><t>On line connector for communication</t></si><si><t>8 Port HUB Ethernet Switch</t></si><si><t>CAT 6 Ethernet Cable</t></si><si><t>CC link cable</t></si><si><t>Rittal cabinet</t></si><si><t>16 inputs, 24VDC sink/source logic, 1 - wire 7mA, 1.5ms, Terminal block</t></si><si><t>output module, 16 relay outputs, 2A,12ms, Terminal block</t></si><si><t>4 Channel Input, voltage / current input A/D conversion module</t></si><si><t>4 Channel analog voltage output module; Outputs +/- 10V</t></si><si><t>8.4" TOUCH SCREEN PANEL (HMI)</t></si><si><t>Enlosure for HMI with all required acessories</t></si><si><t>For HMI</t></si><si><t>IPC for scada</t></si><si><t>Power Adopter for IPC Scada</t></si><si><t>1500 Tag Scada</t></si><si><t>Full-HD PTZ Camera 1920x1080 60fps Intelligent Zoom Stabilization with 40x
+optical zoom ClearSight Coating Durable Pan/Tilt gear mechanism iA (intelligent
+Auto) Extreme Super Dynamic 144dB Color night vision (0.001 to 0.015 lx) IP66,
+IK10 certified Wider operating temperature range
+-50 °C to +60 °C (-58 °F to +140 °F)</t></si><si><t xml:space="preserve">Type-HD/1,280 x 960 H.264 PTZ Dome Network Camera.
+Zoom-18x optical zoom.
+Exta Zoom - 36x extra optical zoom at VGA resolution with 8x 
+Digital zoom enabling- 288x zoom.
+Effective Pixels Approx.- 1.3 megapixel
+Lens Focal Length- 4.7 mm ~ 84.6 mm 
+Zoom Ratio- 18x / 36x with extra optical zoom (at VGA resolution) 
+Digital (Electronic) Zoom- 8x (Max. 288x combined with extra optical zoom under VGA) 
+Angular Field of View- H: 3.2° (Tele) ~ 55.2° (Wide), V: 2.4° (Tele) ~ 42.1° (Wide)
+Pan and Tilt Panning Range- 0° ~ 350°
+Supported Protocol- IPv6: TCP/IP, UDP/IP, HTTP, HTTPS, RTP, FTP, SMTP, DNS, NTP, SNMP, DHCPv6 
+Power Source- 12 V DC, PoE (IEEE802.3af compliant) 
+Consumption- 12 V DC : 690 mA, PoE 48 V : 10 W / 190 mA (Class 0 device) 
+Ambient Operating– 10 °C ~ +50 °C (14 °F ~ 122 °F), </t></si><si><t>Approx. 1/3 type MOS image sensor Full HD Bullet Camera 1080p 60fps iA
+(intelligent Auto) Extreme Super Dynamic 144dB
+Color night vision (0.0008 to 0.012 lx) H.265 Smart Coding
+FIPS 140-2 Level 1 compliant ClearSight Coating</t></si><si><t>High-performance CMOS image sensor.
+Vari Focal : 2.7 mm - 12 mm H.265 / H.264 &amp; MJPEG triple-stream encoding
+• 25/30fps@1080P (1920 ×1080) Support Day / night(ICR) for day time and night time operation. Max. IR LEDs length 30 m {Approx. 98 ft}.
+• IP66 rated water and dust resistant. Micro SD card slot, up to 128GB.</t></si><si><t>High-performance CMOS image sensor.
+• Vari Focal : 2.7 mm to 12 mm
+• H.265 / H.264 &amp; MJPEG triple-stream encoding
+• 25/30fps@1080P (1920 ×1080).
+• Support ICR for day time and night time operation.
+• Max. IR LEDs length 60 m {Approx. 196 ft}
+• IP66 rated water and dust resistant.
+• PoE. (IEEE802.3af conpliant)</t></si><si><t>2 Megapixel 1080p Weatherproof PTZ Camera Equipped with IR LED Vari Focal :
+4.5 mm to 135 mm (30x optical zoom) H.265 / H.264 &amp; MJPEG triple-stream
+encoding 50/60fps@1080P (1920 ×1080). Support ICR for day time and night time
+operation. IR distance up to 150 m (AC24V). IP66 rated water and dust resistant.
+Up to 300 presets, 5 auto scan, 8 tour, 5 pattern
+Micro SD memory card slot</t></si><si><t>Supported Cameras- Panasonic i-PRO series Network cameras Chanel-9 and recorded
+Quick setup by automatic camera detection and simple setup wizard without the use of PC
+Simple mouse operation by new GUI without the use of PC
+Real Time Face Matching function by matching registered face images with a face displayed on live images
+Supports the Full HD output (HDMI)</t></si><si><t>Supported Cameras- Panasonic i-PRO series Network cameras Chanel-16 and recorded
+Quick setup by automatic camera detection and simple setup wizard without the use of PC
+Simple mouse operation by new GUI without the use of PC
+Real Time Face Matching function by matching registered face images with a face displayed on live images
+Supports the Full HD output (HDMI)</t></si><si><t>Secure high bandwidth recording 64 ch. expandable to 128 ch. camera input. Support H.265 / H.264 mixed recordings. 640 Mbps total through put (including 384 Mbps recording bandwidth) - Symantec device certi cates pre-installed PC-less non VMS surveillance solution - No camera license fees, no annual license updates required - Built-in GUI and Dual HDMI (4K/FHD) outputs - Automatic camera con guration - Sub-stream recording for mobile access and low bandwidth system environments
+Scalable storage - (9) integrated drive-bays RAID 5/6
+- External storage expansion up to 324 TB High reliability and redundancy
+- Dynamic HDD power management increases HDD life
+- Redundant fail-over using 2nd recorder to enable seamless mission-critical recording* * Available after version upgrade
+- TURBO-RAID for quick RAID recovery without sacri cing recording bandwidth and performance • Public</t></si><si><t>Video compression - H.264 (MPEG-4 Part 10/AVC)
+Resolutions Supports - all camera resolutions
+Frame rates Supports - all camera frame rates
+Audio - One-way audio streaming, AAC audio compression Storage media  -Support for microSD/microSDHC/microSDXC card AXIS Companion Recorder Control of PTZ and dome cameras using mouse or joystick.</t></si><si><t>PRO WV-ASM300 video management software is suitable for any large to small scaled video security network systems which requires centralised operation and ease-of-use. The WV-ASM300 can connect up to 100 network video recorders (NVRs) and digital video recorders (DVRs), 64 encoders, and 256 directly connected cameras. Up to 12,800 cameras registered in the recorders and 256 cameras registered in the encoders are automatically indexed in the software.</t></si><si><t>Core i5 processor , 4GB Ram , 1 GB Graphic card , 500GB HDD</t></si><si><t xml:space="preserve">"General Supported OS-
+Windows 8.1, Windows 8 32-bit and 64-bit, Windows 7 Professional 32-bit and 64-bit,
+Windows Vista Business 64*, Windows Vista Business 32*, Windows Vista Home Basic 32*, Windows 2000, Windows XP Professional or Windows XP Home 32*
+Processor- Intel Core i7 6700k Processor
+RAM- 4 GB,     </t></si><si><t>Type,Size  : LCD, 21.5"
+Resolution :  (1920 x 1080) (Full-HD)
+Inputs: VGA , DP, HDMI, 2 X USB 3.0, No Vesa,
+Communication Interface : NA
+3yr warranty (New Specification)</t></si><si><t>Type,Size  : LCD, 31.5"
+Resolution :  (1920 x 1080) (Full-HD)
+Inputs: VGA , DP, HDMI, 2 X USB 3.0, No Vesa,
+Narrow bezel and wide viewing angles
+Communication Interface : NA
+3yr warranty (New Specification)</t></si><si><t>Type,Size  : LCD, 65"
+Resolution :  (1920 x 1080) (Full-HD)
+Inputs: 2 X HDMI, PC
+Power : 220vac
+Communication Interface : NA
+Front panel control : On/Off - Volume - OSD Menu</t></si><si><t>Over the Head
+1.2 m Cord Length
+40 mm Headphone Driver Units
+Over the Ear Headphone
+10 Hz - 24000 Hz Headphone Frequency Response</t></si><si><t>Frequency Response for Microphone 100 - 20000 Hz Microphone Sensitivity -48 dB/mW
+ Impedance 1000 ohms</t></si><si><t xml:space="preserve">Surveillance HDD 6 TB       
+64MB Cache   </t></si><si><t>Switch type: Managed
+Switch layer: L2                                                                                    Basic switching RJ-45 Ethernet ports quantity: 24
+Basic switching RJ-45 Ethernet ports type: Fast Ethernet (10/100)
+Combo SFP ports quantity: 2
+Copper ethernet cabling technology: 1000BASE-T,100BASE-TX,10BASE-T
+Fast Ethernet (copper) ports quantity: 24
+Gigabit Ethernet (copper) ports quantity: 2
+Switching capacity: 12.8 Gbit/s                                                          
+Supported network protocols: IPv4, IPv6                                                       Flash memory: 16 MB
+Noise level: 40.4 dB                                                                                    AC input voltage: 100-240 V
+AC input frequency: 47/63 Hz</t></si><si><t>Supply &amp; Fixing of Portable Stand For PTZ Cameras
+Portable Stand For PTZ Cameras</t></si><si><t>19 U Rack with all accessories</t></si><si><t>6 U Rack with all accessories</t></si><si><t>24 Port Patch Panel</t></si><si><t>1 mtr Patch Cord shielded shielded</t></si><si><t xml:space="preserve">5 mtr Patch Cord </t></si><si><t>Face Plate box</t></si><si><t xml:space="preserve">HDMI cable </t></si><si><t>CAT 6  Shielded</t></si><si><t xml:space="preserve">Power Cable           
+Core : 3Core
+Dia : 1.5mm2
+Type : XLPE, Flexible , FRLS type   (EMC Shielded)                                                                                      </t></si><si><t>Gland/ Coupler
+Size : PG 16 
+Material : PVC</t></si><si><t>Conduit
+Size : FPAL 18
+Material : PVC, Flexible</t></si><si><t>Type : Perforated 
+Size : 60mm x 40mm x 1.2mm
+Material : GI 
+With Cover : Yes</t></si><si><t>SS Brackets for Camera</t></si><si><t>Thimbles 1.5mm2, Power extension board, Rack Mounting bracket, cable Tie 100mm/200mm, Cable markers, Tape, Cable Tray Bends &amp; Supports etc</t></si><si><t xml:space="preserve">ERECTION CHARGES PAID TO SUBSUPPLIERS </t></si><si><t>Intel Core E5-2620v3 (2.4 GHz, 6 Core) Processor, 16 GBRAM, 2 x 300GB, 10 x 6TB, RAID 5, HP 1Gb 361i Ethernet Adapter, Windows Server 2012.</t></si><si><t>3KVA Online UPS with 15min Backup with distribution board and all Accescories .</t></si><si><t>LCD - 160 character LCD display 
+Power Supply- 24VDC 
+Approval - UL Approved</t></si><si><t xml:space="preserve">Type- UV/IR type
+Power supply - 24VDC
+No. of contact - 2nos., SIL-2 Certify
+Contact rating - 1amp @24VDC 
+Field of view - 100Feet, 90deg angle 
+Material- Aluminium
+Approval - FM Approved
+Mounting - Swivel type mounting </t></si><si><t xml:space="preserve">Type- UV/IR type
+Power supply - 24VDC
+No. of contact - 2nos., NC type
+Contact rating - 1amp @24VDC 
+Field of view - 100Feet, 90deg angle 
+Material- Aluminium
+Approval - FM Approved
+Mounting - Swivel type mounting </t></si><si><t>Type - Conventional Type
+Sensing element - Fixed &amp; Rate of rise thermal sensing element
+Temperature Range - Fixed 72deg C, Rate of rise 8Deg C 
+Power supply - 24VDC
+Approval - ATEX approved
+Mounting : Fixed type, Ceiling mountable</t></si><si><t>Type - Addressable Type
+Sensing element - Fixed &amp; Rate of rise thermal sensing element
+Temperature Range - Fixed 72deg C, Rate of rise 8Deg C 
+Power supply - 24VDC
+Approval - UL approved
+Mounting : Fixed type, Ceiling mountable</t></si><si><t>Type - Addressable Type
+Sensing principle - Optical Monitoring type
+Power supply - 24VDC
+Approval - UL approved
+Mounting : Fixed type, Ceiling mountable</t></si><si><t>Type - Addressable Type
+Sensing principle - Optical with thermal Monitoring type
+Temperature Range - Fixed 72deg C, Rate of rise 8Deg C 
+Power supply - 24VDC
+Approval - UL approved
+Mounting : Fixed type, Ceiling mountable</t></si><si><t>Optical ductable sensor
+with Duct Sampling Probs
+Air Velocity : 100 to 4000 ft./min. (0.5 to 20.3 m/sec.)</t></si><si><t>Vesda System
+SS Pipes approx. 100 mtr
+custom made SS nozzles
+required all accessories for installation these system</t></si><si><t>Linear Heat sensing cable
+Construction: Overall insulated, twisted pair of trimetallic cores.
+Insulation: 1KV tested protective outer coat.
+Dia.: 3.60+/-0.12mm
+Max. zone length: 3000 mtr.
+Max. voltage rating: 30VAC/42VDC
+Operating Temp.: -40 to 121 Deg.C
+Approvals: UL/FM</t></si><si><t>DB level - 96db 
+Strobe light - Yes 
+Power supply  24Vdc
+Approval - UL approved</t></si><si><t>DB level - 96db (Indoor)
+Strobe light - Yes 
+Power supply  24Vdc
+Approval - UL approved</t></si><si><t>DB level - 96db (Outdoor)
+Strobe light - Yes 
+Power supply  24Vdc
+Approval - UL approved</t></si><si><t>Monitor Module</t></si><si><t>Type of Module : Addresable type control Module
+Approval - UL approved</t></si><si><t>Type of Module : Addresable type Relay Module
+Approval - UL approved</t></si><si><t>Type of Module : Addresable type Zone Module
+Approval - UL approved</t></si><si><t>Type of Module : Addresable type Release Module
+Approval - UL approved</t></si><si><t>Isolator Module (Fault Isolator)</t></si><si><t xml:space="preserve">Autodialer Module </t></si><si><t>Contact - Dual action operation, micro switch with 1no/ nc
+Type of Box : Surface junction Box
+Approval - UL approved</t></si><si><t>Contact - Dual action operation, micro switch with 1no/ nc
+With junction Box
+Approval - UL approved</t></si><si><t>Radium Exit Signs
+- Colors Available : Green 
+- Body : Aluminum Body Fixture
+- Mounting : Wall Mounting Option With Hinges (i.e.- Like Photo frame)</t></si><si><t>Type : LED type
+Power Supply : 220VAC 
+Battery required : Yes 
+Approval - UL approved</t></si><si><t xml:space="preserve">Type : LED type
+Power Supply : 220VAC 
+Battery required : Yes </t></si><si><t>Response indicators</t></si><si><t>Test Cell Control Box with Control and Power Circuit as per requirement.
+Size - 1000x800x300
+Colour - RAL 7035
+Material - MS powdered coated</t></si><si><t>Core - 2Core
+Wire Colour - Red, Black, 
+Dia - 1.5Sq. Mm
+Insulation Voltage - 1.1kV Grade
+Type - Copper Flexible PVC insulated FRLS type EMC Shielded</t></si><si><t xml:space="preserve">Core - 3Core 
+Wire Colour - Red, Black, Yl/Gr
+Dia - 1.5Sq. Mm
+Insulation Voltage - 1.1kV Grade
+Type - Copper Flexible PVC insulated FRLS type </t></si><si><t>CAT-6 Cable for BACNET communication</t></si><si><t>Gland/ Coupler
+Size : M25
+Approval : Atex</t></si><si><t xml:space="preserve">Conduit
+Flexible Conduit - galvanised steel hellically wound flexible conduit with smooth, oil resistant, black PVC coating </t></si><si><t xml:space="preserve">ATEX APPROVED REDUCER-M25XM20 REDUCER </t></si><si><t>Atex Approved LOCK NUT -M20</t></si><si><t>Gland/ Coupler
+Size : M25
+Approval : Non-Atex</t></si><si><t xml:space="preserve">Flexible Conduit - PVC flexible conduit </t></si><si><t>Conduit
+Size : LTP-25 (25mm dia.)
+Material : Nylon Conduits
+Type : Non Flame Proof</t></si><si><t>Type : Perforated 
+Size : 60mm x 40mm x 1.2mm
+Material : SS
+With Cover : Yes</t></si><si><t>Brackets for flame Sensors</t></si><si><t>Brackets for Heat/smoke Sensors</t></si><si><t>Type of Cabinet- Microprocessor based Addressable type
+Loop - 1 Loop
+Devices integration capacity -159 Deices 
+Display Type - LCD 80 characters (2 x 40)
+Aotudialer - Yes (sms system)
+Interface- Notifire-Net 
+Approval - UL Approved</t></si><si><t>Type of Cabinet- Microprocessor based Addressable type
+Loop - 2 Loop (expandable upto 10 loop)
+Devices integration capacity -636 Deices per FACP
+Display Type - 640 Characters LCD display 
+Aotudialer (GSM Module) - Yes 
+Interface- Notifire-Net 
+Approval - UL Approved</t></si><si><t>High speed Fibre optic network card for Interfacing b/w fire alarm panels</t></si><si><t>Backnet Card for interfacing b/w Fire alarm panel and Third Party Integration e.g. AVL PLC, etc.</t></si><si><t>12 amps x24 VDC power supply 
+C/w: 6 nos.X 2 amps , 24 VDC output circuits
+          20 VAC, 50 HZ battery charger
+          Potential free contacts for status monitoring</t></si><si><t>64 AHX 12VDC SMF /VRLA Battery</t></si><si><t>Discharge Display 24 VDC</t></si><si><t>UPS 6kVA
+SMF Battery
+30 min. Battery Backup</t></si><si><t xml:space="preserve">Thimbles 1.5mm2, MS Conduit 18mm, cable Tie 100mm/200mm, Cable markers, Tape, Cable Tray Bends &amp; Supports etc and </t></si><si><t>Installation Charges</t></si><si><t>Erection charges</t></si><si><t xml:space="preserve">Type- IR type
+Range- 0-100%LEL
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- Diesel </t></si><si><t>Type- IR type
+Range- 0-100%LEL
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- Propane</t></si><si><t>Type- Catalytic type
+Range- 0-500ppm
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- O2</t></si><si><t>Type- IR type
+Range- 0-100%LEL
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- Methane</t></si><si><t>Type- Catalytic type
+Range- 0-500ppm
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- CO</t></si><si><t xml:space="preserve">Type- IR type
+Range- 5.0% v/v 
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- </t></si><si><t xml:space="preserve">Type- EC type
+Range- 0-1000ppm
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- </t></si><si><t xml:space="preserve">Type- EC type
+Range- 0-100ppm
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- </t></si><si><t xml:space="preserve">Type- EC type
+Range- 0-10ppm
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- </t></si><si><t xml:space="preserve">Type- IR type
+Range- 0-100%LEL
+Power supply - 24VDC
+Output- 4-20 mA
+IP rating - 66
+Material - SS316
+Approval - ATEX Approved 
+Calibration- </t></si><si><t>Gas Detection Centralized Cabinet 
+- Controller : PLC based CPU q03udecpu
+- HMI 8.4 " Touch Screen Color with 2GB Mitsubishi Memory Card
+- Cabinet: Rittal
+- Power Supply : 10AMP, Siemens
+- With all accessories Fuse, TBs Wire etc Cabinet Colour : RAL 7035</t></si><si><t>Analog Inputs
+Power Supply : 24vdc, 10AMP
+Cabinet size : 1000x600x600
+Cabinet Colour : RAL 7035</t></si><si><t>Gas Detection Cabinet 
+- Remote Rack : Misubishi Remote I/Os
+- Cabinet: Rittal
+- Power Supply : 10AMP, Siemens
+- With all accessories Fuse, TBs Wire etc</t></si><si><t>Core - 2Core
+Wire Colour - Red, Black
+Dia - 1.5Sq. Mm
+Insulation Voltage - 1.1kV Grade
+Type - Copper Flexible PVC insulated FRLS type</t></si><si><t>ETHERLINE Cat.6A+ Cat.7  communication cable</t></si><si><t>CC-Link Communication Cable</t></si><si><t>Cat-6 UTP Cable</t></si><si><t>Brackets for Sensors</t></si><si><t xml:space="preserve">Thimbles 1.0mm2 &amp; 1.5mm2, 6mm2, cable Tie 100mm/200mm, Cable markers, Tape, Cable Tray Bends &amp; Supports etc </t></si><si><t>One time calibration charges at the time of handover</t></si><si><t>Charges paid to be sub-supplier</t></si><si><t>Miscellaneous Risk</t></si><si><t>Skid, Pump, Nozzles &amp; Piping with it's all accessories</t></si><si><t>Due to movable dyno (flexible rubber pipes)</t></si><si><t xml:space="preserve">Supervision (Germany) &amp; installation </t></si><si><t>Pump and other required accessories for connect the tanks and water mist skid</t></si><si><t>Water Storage Tank
+1. 1.95 Cubic meter - 1 nos
+2. 20.0 Cubic meter -  1 Nos.</t></si><si><t>Installation &amp; commissioing charges paid to sub-supplier</t></si><si><t>Nozzles &amp; Piping, valves and fittings, Hydrant system with it's all accessories</t></si><si><t>Design, Supply, Installation, Testing &amp; Commissioning of fire Suppression system for Electrical Panel comprising of the following:
+CO₂ Cylinder, 4.5/6.5 kg capacity, complete with all necessary CO₂ Gas, fittings, support and accessories, connected with DHP Valve.</t></si><si><t>SS cable Tray with brackets and etc. required accessories</t></si><si><t>Installation and Commissioning Charges to deput team</t></si><si><t>Field call stations -(Asquare make)
+Speaker
+Add on Accessories
+Control Equipment
+Cable: Armoured Cables FRLS
+Walkie-talky</t></si><si><t>installation charges paid to sub-supplier</t></si><si><t xml:space="preserve">3C X 1.5 Sq.mm, Cu. PVC Insulated FRLS Flxible Cable </t></si><si><t xml:space="preserve">CCTV -(Hiskvision make)
+NVR
+Monitor
+PoE Switch
+</t></si><si><t>Router for Wirless Lan Networ (on Ground Floor)</t></si><si><t>- 200kVA UPS for Emission and fire, gas , CCTV etc.
+- UPS, Liebert eXM, 3 X 3, 20 kVA, 415 V AC, 50 Hz
+- UPS, Liebert-eXM, 3 X 3, 200 kVA, 3 Phase, 415 V, Liebert-eXM, Intelligent UPS with Front Switch Assembly &amp; BCB.
+- IS-Unity-DP Card, 03020728 (SNMP + MODBUS)
+- Vertiv Approved Exide/Amararaja make  12V SMF Battery,
+ 80 Blocks, 200 Ah with 30 min battery backup on each UPS
+(2 Years Warranty on Battery)
+- M S Open Battery Rack with interconnecting cables (standard cable)</t></si><si><t>Other Than Cable Tray (Thimbles, Lugs, Coupler, strips etc.)</t></si><si><t>Earthing 32mm dia ,3 meters long earthing electrode with 250 microns copper bonding ,32mm Tin coated brass Clamp
+Applicable Standards -IEC 625612 &amp; IEC 60364 5</t></si><si><t>Copper plate 600X600X3MM</t></si><si><t>G.I Strip 50X6MM</t></si><si><t>Smart Hybrid Active Filter 630A, 415V Active
+Harmonic Filter along with 600 KVAR, 7%
+detuned Thyristor Switched Capacitor banks.</t></si><si><t>Earthing 32mm dia ,3mtr long earthing electrode with 250 microns copper bonding ,32mm Tin coated brass Clamp with 50 Pound JEF ECOSAFE  carbon based backfill compound, Cu strip, all required accessories with installation &amp; commissioning</t></si><si><t>Polycab</t></si><si><t>Schneider</t></si><si><t>AE/KAPPA</t></si><si><t>Eurotherm</t></si><si><t>Mitsubishi</t></si><si><t>Lapp</t></si><si><t>Classic Automation</t></si><si><t>Prateek/Eqv.</t></si><si><t>TRI-FLP</t></si><si><t>Philips/ Crompton/Equiv.</t></si><si><t>Philips/ Equiv.</t></si><si><t>MITSUIBISHI</t></si><si><t>TRI-FLP/ Legrand</t></si><si><t>Hilti/ Fisher/ Equiv./Hi- Tech</t></si><si><t>Hilti/ Fisher/ Equiv.</t></si><si><t>Local</t></si><si><t>LAPP/Polycab/Eqv.</t></si><si><t>LAPP</t></si><si><t>Panasonic/Equiv.</t></si><si><t>Panasonic/Axis/Equiv.</t></si><si><t>Axis/Panasonic/Eq.</t></si><si><t>DELL/Acer</t></si><si><t>HP</t></si><si><t>Samsung/Delta/Equiv.</t></si><si><t>Western Digital/equiv.</t></si><si><t>Cisco</t></si><si><t>Standardized</t></si><si><t>Comrack/Equiv.</t></si><si><t>Dlink/Equiv.</t></si><si><t>Equiv.</t></si><si><t>Lapp/Equiv.</t></si><si><t>Flexicon/Equiv.</t></si><si><t>OBO/Equiv.</t></si><si><t>Hilti/Equiv.</t></si><si><t>Emerson/APC</t></si><si><t>Notifier/Equi</t></si><si><t>Pribor ESP/Equi</t></si><si><t>Honeywell/ Equivalent</t></si><si><t>Detronix/Equi</t></si><si><t>Honeywell/Notifier/Equivalent</t></si><si><t>Notifier/Equivalent</t></si><si><t>System Sensor/Equi.</t></si><si><t>System Sensor / Simplex /Equi</t></si><si><t>System sensor /Equi</t></si><si><t>Notifier/Honeywell./Eqv.</t></si><si><t>Viclite/Equi</t></si><si><t>PROLITE/Equivalent</t></si><si><t>Rittal /Equi</t></si><si><t>Lapp/Equi</t></si><si><t>Flexicon</t></si><si><t>C-Tech</t></si><si><t>Exide</t></si><si><t>Emerson</t></si><si><t>Honeywell/Equi</t></si><si><t>System sensor / Simplex /Equi</t></si><si><t>Mitsubishi/Equi</t></si><si><t>Fogtech</t></si><si><t>Dhariwal</t></si><si><t>Newage/RTS/Eq.</t></si><si><t>Rotarex/Firetech/Eq.</t></si><si><t>Lambdatech</t></si><si><t>Vertiv</t></si><si><t>JMV</t></si><si><t>-</t></si><si><t>90104</t></si><si><t>87104</t></si><si><t>TRI-FLP/Crompton/CG/Eq.</t></si><si><t>TFE-JB-03</t></si><si><t>AJ65SBTB1-16T</t></si><si><t>AJ65SBT-64AD</t></si><si><t>HTST12021 SHDG</t></si><si><t>73181500</t></si><si><t>Q03UDVCPU</t></si><si><t>Q312B</t></si><si><t>Q612B</t></si><si><t>Q61P</t></si><si><t>Q64PN</t></si><si><t>QX40</t></si><si><t>QY10</t></si><si><t>Q64AD</t></si><si><t>Q64DAN</t></si><si><t>QJ61BT11N</t></si><si><t>QC05B</t></si><si><t xml:space="preserve">NZ1MEM-2GBSD </t></si><si><t>GT2508-VTBD</t></si><si><t>AJ65SBTB1-8D</t></si><si><t>AJ65SBTB1-16D</t></si><si><t>AJ65SBTB1-8T</t></si><si><t>AJ65SBT2B-64DA</t></si><si><t>SW2DND-MCWRT-EZT5K</t></si><si><t>L -PC 1508 - i3</t></si><si><t>Rittal panel</t></si><si><t>iQ works</t></si><si><t>QY40P</t></si><si><t>Q04UDVCPU</t></si><si><t>QJ71DN91</t></si><si><t>QC12B</t></si><si><t>QX80</t></si><si><t>A6CON - L5P</t></si><si><t>NZ2EHG - T8N</t></si><si><t>CAT 6</t></si><si><t>FANC110SBH</t></si><si><t>AJ65SBTB2N-16R</t></si><si><t>AJ65SBT-64DAV</t></si><si><t>GT2710-VTBA</t></si><si><t>SL-1503</t></si><si><t>96PSA-A90W19OT-3</t></si><si><t>GEN64-APP-1500</t></si><si><t xml:space="preserve"> WV-X6531N</t></si><si><t xml:space="preserve"> WV-SC384</t></si><si><t>WV-S1531LN</t></si><si><t>WV-V2530L1</t></si><si><t>WV-V1330L1</t></si><si><t>WV-X6430L</t></si><si><t>WJ-NV200</t></si><si><t>WJ-NX400</t></si><si><t>VMS Software</t></si><si><t>WV- ASM300</t></si><si><t>7050</t></si><si><t>HP Z240</t></si><si><t>Hp Elie E223</t></si><si><t>HP-V320</t></si><si><t>QM65N</t></si><si><t xml:space="preserve">RP-HT460 </t></si><si><t xml:space="preserve">RP VC201 </t></si><si><t>WD60PURX</t></si><si><t>SG300-28PP</t></si><si><t>7012009</t></si><si><t>NCB-C6UGRYR1-1</t></si><si><t>HP DL180 G9</t></si><si><t>3KVA GXT RT SB</t></si><si><t>lcd 160,abs-2d</t></si><si><t>IPES UV/IR</t></si><si><t>FSL-100</t></si><si><t>HD-Series</t></si><si><t>TC808/B3102+501/WHITE</t></si><si><t>TC808/B3203+501/WHITE</t></si><si><t>TC806/B3104+501/WHITE</t></si><si><t>DNR+DST3+TC806/B3010+B501/WHITE</t></si><si><t>DNR,DST1.5,FSP851</t></si><si><t>SS-LD-68-155</t></si><si><t xml:space="preserve">SYS-HS </t></si><si><t>P2RL</t></si><si><t>TC809/A1059</t></si><si><t>TC810/N1013</t></si><si><t>TC810/R1024</t></si><si><t>TC841/A1000</t></si><si><t>TC811/A1006</t></si><si><t>ISO/X221</t></si><si><t>XLS/MCP/GLASS</t></si><si><t>NBG 12LR</t></si><si><t xml:space="preserve"> WBAYD</t></si><si><t>LTP-M25-EXD</t></si><si><t>LTP-M25</t></si><si><t>B- M20- M25-EXD ENLARGER</t></si><si><t>LOCKNUT B-M20</t></si><si><t>FPAL25</t></si><si><t>NFS 320</t></si><si><t>XLS-3000</t></si><si><t>NCM-F</t></si><si><t>Bacnet-GW</t></si><si><t>2108N4000N</t></si><si><t>Optima</t></si><si><t>XNX AMAE-NNNNNN+XNXXSO1SS</t></si><si><t>XNX AMAE-NNNNNN+XNXXSC1SS</t></si><si><t>SPSTAXC1</t></si><si><t>XNX MPD</t></si><si><t>XNX-TOXIC</t></si><si><t>XNX OPTIMA</t></si><si><t>P2RK</t></si><si><t>A123</t></si><si><t>G. Utility PCC Panel</t></si><si><t>Control Room DB</t></si><si><t>isolator for CD power cabinet -2</t></si><si><t>Chiller for Phase -1</t></si><si><t>CD Power Cabinet - TC -1</t></si><si><t>CD Power Cabinet - TC -2</t></si><si><t>APFC +AHF Panel</t></si><si><t>Incomer</t></si><si><t>PCC Panel for Soak room -1&amp;2</t></si><si><t>Chiller -1 (400KW)</t></si><si><t>isolator for chiller -1</t></si><si><t>Chiller -2 For future</t></si><si><t>isolator for chiller -2</t></si><si><t>Chiller -3 (520KW)</t></si><si><t>isolator for chiller -3</t></si><si><t>Chiller -4 for future</t></si><si><t>isolator for chiller -4</t></si><si><t>Spare - 2</t></si><si><t>Spare - 3</t></si><si><t>Spreader, Shunt &amp; etc.</t></si><si><t>Indicators, Shunt, Contactors, etc.</t></si><si><t>Incomer -1</t></si><si><t>Incomer -2</t></si><si><t>Control Circuit</t></si><si><t>Vecon Automation System</t></si><si><t>AVL RoadSIM Control Cabinet</t></si><si><t>CVS EDC Cabinet</t></si><si><t>CVS Blower</t></si><si><t>Fuel conditioning &amp; measurement</t></si><si><t>TC LDB</t></si><si><t>Soak Room LDB</t></si><si><t>Fresh AHU (Dehumidifier)</t></si><si><t>Heater for recirculation AHU</t></si><si><t>SSR</t></si><si><t>Humidifier for RAHU</t></si><si><t>Heater for RAHU for Soak Room</t></si><si><t>Spare - 1</t></si><si><t>Recirculation AHU supply fan</t></si><si><t>Motor Control</t></si><si><t>Harmonic Control</t></si><si><t>Purge Blower</t></si><si><t>Exhaust Blower</t></si><si><t>RAHU supply fan for Soak Room</t></si><si><t>Purge Blower for Soak Room</t></si><si><t>Exhaust Blower for Soak Room</t></si><si><t>Spare - 4</t></si><si><t>Indication Lights</t></si><si><t>Lighting</t></si><si><t>Contactor</t></si><si><t>for Lighting</t></si><si><t>MCB for Overload Protection</t></si><si><t>Flame Proof Power  Socket 3Φ</t></si><si><t>Flame Proof Power  Socket 1Φ (32A, DP)</t></si><si><t>Flame Proof Power  Socket 1Φ (63A, DP)</t></si><si><t>Flame Proof Power  Socket 1Φ (16A, DP)</t></si><si><t>Flame Proof Power  Socket 1Φ (6A, DP)</t></si><si><t>Spare Feeder - 1</t></si><si><t>Spare Feeder - 2</t></si><si><t>AMA i60 Dilute LE</t></si><si><t>Per - Filter</t></si><si><t>AVL FWC Compact</t></si><si><t>VOLTAGE CONVERTER &amp; BATTERY CHARGER 45A</t></si><si><t>IGEM TROLLEY</t></si><si><t>AMA I60 TCU 4 CIRCUITS (PT100)</t></si><si><t>TPC I60 LD VTI MODULAR</t></si><si><t>AMA i60 SII RXC EMISSION BENCH</t></si><si><t>PRE-FILTER C</t></si><si><t>PSS i60 SD</t></si><si><t>APC</t></si><si><t>SPC 478</t></si><si><t>Heater for fresh air AHU</t></si><si><t>Humidifier for fresh air AHU</t></si><si><t>Vehicle Lifter</t></si><si><t>Fresh air AHU supply fan</t></si><si><t>In-Line Fan</t></si><si><t>Tube Axial Fan</t></si><si><t>Scavenging Blower</t></si><si><t>Flame Proof Power  Socket 1Φ</t></si><si><t>Sockets - 1Ph (16A, 240VAC)</t></si><si><t>Sockets - 1Ph (6A, 240VAC)</t></si><si><t>Casseste AC - 1st</t></si><si><t>isolator for Casseste AC - 1st</t></si><si><t>Casseste AC - 2nd</t></si><si><t>isolator for Casseste AC - 2nd</t></si><si><t>Casseste AC - 3rd</t></si><si><t>isolator for Casseste AC - 3rd</t></si><si><t xml:space="preserve">Spare -1 </t></si><si><t>Spare -2</t></si><si><t>Fan Coli Unit</t></si><si><t>Compressed Air Drier</t></si><si><t>Booster</t></si><si><t>Chiller Supply Pump(1W+1S)</t></si><si><t>Chiller Return Pump(1W+1S)</t></si><si><t>2 Nos. TC RAHU Supply Pump</t></si><si><t>Fire Detection System</t></si><si><t>Gas Detection system</t></si><si><t xml:space="preserve">G.Utility PLC </t></si><si><t>CR Emergency Lighting</t></si><si><t>TF Emergency Lighting</t></si><si><t>SR-1 Emergency Lighting</t></si><si><t>SR-2 Emergency Lighting</t></si><si><t>UPS supply for VTC Control Panel - 1</t></si><si><t>UPS supply for VTC Control Panel - 2</t></si><si><t>UPS supply for VTC Control Panel - 3</t></si><si><t>UPS supply for VTC Control Panel - 4</t></si><si><t>Fire Suppression system (Water mist)</t></si><si><t>Water mist System</t></si><si><t>Sprinkler system</t></si><si><t>Building Lighting System</t></si><si><t>PDU</t></si><si><t xml:space="preserve">ÖLFLEX HEAT 180 SiHF 3G1.5 </t></si><si><t>Compound and Rod</t></si><si><t>GI Strip</t></si><si><t>mtr.</t></si><si><t>Pacs. (50 nos.)</t></si><si><t>Pacs. (3 mtrs.)</t></si><si><t>Lot.</t></si><si><t xml:space="preserve">Nos. </t></si><si><t>mtr</t></si><si><t xml:space="preserve">Mtrs. </t></si><si><t>1484.44</t></si><si><t>647.82</t></si><si><t>680.26</t></si><si><t>94200</t></si><si><t>474.6</t></si><si><t>97097</t></si><si><t>320.96</t></si><si><t>12471.78</t></si><si><t>1899.8</t></si><si><t>1008.9</t></si><si><t>290578.4657</t></si><si><t>71929.844</t></si><si><t>433509.5379</t></si><si><t>210892</t></si><si><t>57740</t></si><si><t>87498</t></si><si><t>24617.515</t></si><si><t>37690.172</t></si><si><t>85902.515</t></si><si><t>3036.1825</t></si><si><t>2306.4275</t></si><si><t>2128000</t></si><si><t>2285.66</t></si><si><t>1177.64</t></si><si><t>3302</t></si><si><t>17050</t></si><si><t>24800</t></si><si><t>37854.869</t></si><si><t>36260</t></si><si><t>353200</t></si><si><t>44000</t></si><si><t>146300</t></si><si><t>25200</t></si><si><t>245000</t></si><si><t>103000</t></si><si><t>17765</t></si><si><t>4790</t></si><si><t>43300</t></si><si><t>18900</t></si><si><t>2725</t></si><si><t>6795</t></si><si><t>9030</t></si><si><t>31000</t></si><si><t>4495</t></si><si><t>35400</t></si><si><t>15500</t></si><si><t>4360</t></si><si><t>14400</t></si><si><t>5350</t></si><si><t>21484.255</t></si><si><t>144555.8135</t></si><si><t>1740410</t></si><si><t>94.92</t></si><si><t>301.71</t></si><si><t>276.85</t></si><si><t>509.63</t></si><si><t>1207.97</t></si><si><t>420.08</t></si><si><t>1092.68</t></si><si><t>1051.89</t></si><si><t>351.43</t></si><si><t>274.95</t></si><si><t>246.34</t></si><si><t>159.33</t></si><si><t>301074.1899</t></si><si><t>76801.744</t></si><si><t>287739.2488</t></si><si><t>42400</t></si><si><t>995</t></si><si><t>3801</t></si><si><t>2195</t></si><si><t>5108</t></si><si><t>2350</t></si><si><t>1622</t></si><si><t>5224</t></si><si><t>154451</t></si><si><t>187.58</t></si><si><t>396.63</t></si><si><t>597.77</t></si><si><t>125.43</t></si><si><t>104556.9315</t></si><si><t>43337.559</t></si><si><t>39787.23232</t></si><si><t>1628</t></si><si><t>12901.265</t></si><si><t>43147</t></si><si><t>674.24</t></si><si><t>197.75</t></si><si><t>118630.4542</t></si><si><t>41287.859</t></si><si><t>25265.16038</t></si><si><t>233143.2609</t></si><si><t>247405</t></si><si><t>51587.859</t></si><si><t>70379.40617</t></si><si><t>1653705</t></si><si><t>1734.47</t></si><si><t>285557.7653</t></si><si><t>303100</t></si><si><t>34180</t></si><si><t>109900</t></si><si><t>3800</t></si><si><t>5885</t></si><si><t>22800</t></si><si><t>26000</t></si><si><t>156600</t></si><si><t>94492.7665</t></si><si><t>903700</t></si><si><t>1144.64</t></si><si><t>97.44</t></si><si><t>1389.9</t></si><si><t>738.68</t></si><si><t>577.02</t></si><si><t>1286.2</t></si><si><t>252.88</t></si><si><t>523.16</t></si><si><t>228446.2122</t></si><si><t>129000</t></si><si><t>192.56</t></si><si><t>470.4</t></si><si><t>407.16</t></si><si><t>13543.985</t></si><si><t>11450</t></si><si><t>39400</t></si><si><t>7760</t></si><si><t>1451.4</t></si><si><t>330256</t></si><si><t>180291.8158</t></si><si><t>32831.559</t></si><si><t>64318.26994</t></si><si><t>45650</t></si><si><t>227681</t></si><si><t>966.15</t></si><si><t>149012.8205</t></si><si><t>62102.099</t></si><si><t>60688.50962</t></si><si><t>48265</t></si><si><t>15398.19815</t></si><si><t>49860</t></si><si><t>13590</t></si><si><t>17015</t></si><si><t>190000</t></si><si><t>83100</t></si><si><t>14630</t></si><si><t>28150</t></si><si><t>1172995</t></si><si><t>356357.0967</t></si><si><t>58230.844</t></si><si><t>203911.3975</t></si><si><t>57830</t></si><si><t>3131</t></si><si><t>23620</t></si><si><t>699623</t></si><si><t>128.76</t></si><si><t>811.84</t></si><si><t>178714.0401</t></si><si><t>104640.5002</t></si><si><t>1226000</t></si><si><t>6500</t></si><si><t>11250</t></si><si><t>11220</t></si><si><t>16170</t></si><si><t>41600</t></si><si><t>3200</t></si><si><t>2600</t></si><si><t>1270</t></si><si><t>409.94</t></si><si><t>164</t></si><si><t>945</t></si><si><t>306</t></si><si><t>137551.589</t></si><si><t>91665</t></si><si><t>24780</t></si><si><t>25935</t></si><si><t>35175</t></si><si><t>13650</t></si><si><t>18585</t></si><si><t>34650</t></si><si><t>67000</t></si><si><t>26040</t></si><si><t>6825</t></si><si><t>30884.1174</t></si><si><t>13230</t></si><si><t>88620</t></si><si><t>85273.03548</t></si><si><t>588700</t></si><si><t>78200</t></si><si><t>90000</t></si><si><t>104000</t></si><si><t>89.44</t></si><si><t>104.29</t></si><si><t>103.17</t></si><si><t>385.91</t></si><si><t>435.4</t></si><si><t>59326.80386</t></si><si><t>72690.5902</t></si><si><t>58529.56172</t></si><si><t>71713.76356</t></si><si><t>130900</t></si><si><t>84700</t></si><si><t>23600</t></si><si><t>24700</t></si><si><t>16400</t></si><si><t>17700</t></si><si><t>63800</t></si><si><t>33500</t></si><si><t>9800</t></si><si><t>440</t></si><si><t>15400</t></si><si><t>21100</t></si><si><t>39600</t></si><si><t>73100</t></si><si><t>260000</t></si><si><t>75000</t></si><si><t>844.5</t></si><si><t>82.15</t></si><si><t>99.12</t></si><si><t>81.04</t></si><si><t>317.04</t></si><si><t>24546.59897</t></si><si><t>30075.89572</t></si><si><t>295000</t></si><si><t>696800</t></si><si><t>49414.58784</t></si><si><t>71719.91572</t></si><si><t>87875.33902</t></si><si><t>127600</t></si><si><t>42050</t></si><si><t>36290</t></si><si><t>22500</t></si><si><t>65900</t></si><si><t>85000</t></si><si><t>198900</t></si><si><t>495000</t></si><si><t>13200</t></si><si><t>67800</t></si><si><t>57500</t></si><si><t>97654</t></si><si><t>11400</t></si><si><t>15600</t></si><si><t>212750</t></si><si><t>3850</t></si><si><t>13700</t></si><si><t>31200</t></si><si><t>18200</t></si><si><t>17380</t></si><si><t>5020</t></si><si><t>137.5</t></si><si><t>70</t></si><si><t>106.73</t></si><si><t>131</t></si><si><t>5924.75833</t></si><si><t>3987</t></si><si><t>490000</t></si><si><t>89870</t></si><si><t>86304.675</t></si><si><t>2291</t></si><si><t>2407</t></si><si><t>9367</t></si><si><t>2801.08</t></si><si><t>13445.17</t></si><si><t>2102</t></si><si><t>2698</t></si><si><t>2424</t></si><si><t>5563</t></si><si><t>8659</t></si><si><t>3005</t></si><si><t>3841.48</t></si><si><t>7042.71</t></si><si><t>18659</t></si><si><t>1261</t></si><si><t>9122</t></si><si><t>24031</t></si><si><t>8326.2</t></si><si><t>871.8</t></si><si><t>786</t></si><si><t>70.33</t></si><si><t>864.2</t></si><si><t>216.2</t></si><si><t>410</t></si><si><t>281574</t></si><si><t>247906</t></si><si><t>180000</t></si><si><t>12988</t></si><si><t>5038</t></si><si><t>9338</t></si><si><t>124717.5</t></si><si><t>117406.5683</t></si><si><t>617458.0773</t></si><si><t>473384.526</t></si><si><t>141200</t></si><si><t>158600</t></si><si><t>152058</t></si><si><t>40500</t></si><si><t>50500</t></si><si><t>122950</t></si><si><t>2801</t></si><si><t>13445.1</t></si><si><t>619538.3432</t></si><si><t>81002.78961</t></si><si><t>353000</t></si><si><t>910</t></si><si><t>81962.11619</t></si><si><t>281649.1519</t></si><si><t>309814.0671</t></si><si><t>19328398</t></si><si><t>1000000</t></si><si><t>1875000</t></si><si><t>888000</t></si><si><t>4344814</t></si><si><t>384960</t></si><si><t>40420.8</t></si><si><t>440000</t></si><si><t>8976</t></si><si><t>1383425</t></si><si><t>315000</t></si><si><t>21162.96</t></si><si><t>2437000</t></si><si><t>251011</t></si><si><t>874305</t></si><si><t>3050000</t></si><si><t>32200</t></si><si><t>55250</t></si><si><t>1938495</t></si><si><t>90927.72</t></si><si><t>35</t></si><si><t>964.886</t></si><si><t>421.083</t></si><si><t>442.169</t></si><si><t>308.49</t></si><si><t>208.624</t></si><si><t>8106.657</t></si><si><t>1234.87</t></si><si><t>655.785</t></si><si><t>37531</t></si><si><t>1485.679</t></si><si><t>765.466</t></si><si><t>50050</t></si><si><t>2146.3</t></si><si><t>11082.5</t></si><si><t>16120</t></si><si><t>23569</t></si><si><t>151876</t></si><si><t>62909</t></si><si><t>10725</t></si><si><t>122500</t></si><si><t>51500</t></si><si><t>12435.5</t></si><si><t>3113.5</t></si><si><t>21650</t></si><si><t>1470</t></si><si><t>1907.5</t></si><si><t>4416.75</t></si><si><t>6321</t></si><si><t>2030</t></si><si><t>2921.75</t></si><si><t>2834</t></si><si><t>3477.5</t></si><si><t>61.698</t></si><si><t>196.1115</t></si><si><t>179.9525</t></si><si><t>331.2595</t></si><si><t>785.1805</t></si><si><t>273.052</t></si><si><t>710.242</t></si><si><t>736.323</t></si><si><t>228.4295</t></si><si><t>192.465</t></si><si><t>160.121</t></si><si><t>103.5645</t></si><si><t>27560</t></si><si><t>646.75</t></si><si><t>2660.7</t></si><si><t>1426.75</t></si><si><t>3575.6</t></si><si><t>1054.3</t></si><si><t>3656.8</t></si><si><t>121.927</t></si><si><t>257.8095</t></si><si><t>388.5505</t></si><si><t>81.5295</t></si><si><t>1058.2</t></si><si><t>438.256</t></si><si><t>128.5375</t></si><si><t>1127.4055</t></si><si><t>130333</t></si><si><t>22217</t></si><si><t>47257</t></si><si><t>2660</t></si><si><t>3825.25</t></si><si><t>10836</t></si><si><t>11180</t></si><si><t>744.016</t></si><si><t>63.336</t></si><si><t>903.435</t></si><si><t>480.142</t></si><si><t>375.063</t></si><si><t>836.03</t></si><si><t>164.372</t></si><si><t>340.054</t></si><si><t>125.164</t></si><si><t>305.76</t></si><si><t>264.654</t></si><si><t>7442.5</t></si><si><t>51600</t></si><si><t>19700</t></si><si><t>5432</t></si><si><t>943.41</t></si><si><t>29672.5</t></si><si><t>627.9975</t></si><si><t>32409</t></si><si><t>8833.5</t></si><si><t>11059.75</t></si><si><t>95000</t></si><si><t>41550</t></si><si><t>10241</t></si><si><t>37589.5</t></si><si><t>2035.15</t></si><si><t>15353</t></si><si><t>83.694</t></si><si><t>527.696</t></si><si><t>6953.1</t></si><si><t>17888</t></si><si><t>39415.95</t></si><si><t>10655.4</t></si><si><t>11152.05</t></si><si><t>6772.5</t></si><si><t>15125.25</t></si><si><t>5869.5</t></si><si><t>7991.55</t></si><si><t>14899.5</t></si><si><t>28810</t></si><si><t>11197.2</t></si><si><t>2934.75</t></si><si><t>8127</t></si><si><t>81270</t></si><si><t>5688.9</t></si><si><t>38106.6</t></si><si><t>364994</t></si><si><t>52000</t></si><si><t>62.608</t></si><si><t>73.003</t></si><si><t>72.219</t></si><si><t>270.137</t></si><si><t>81158</t></si><si><t>15376</t></si><si><t>52514</t></si><si><t>14632</t></si><si><t>15314</t></si><si><t>10168</t></si><si><t>10974</t></si><si><t>20460</t></si><si><t>39556</t></si><si><t>9300</t></si><si><t>20770</t></si><si><t>6076</t></si><si><t>48484</t></si><si><t>217</t></si><si><t>272.8</t></si><si><t>14880</t></si><si><t>9548</t></si><si><t>13082</t></si><si><t>24552</t></si><si><t>45322</t></si><si><t>161200</t></si><si><t>64480</t></si><si><t>49.29</t></si><si><t>59.472</t></si><si><t>190.224</t></si><si><t>126850</t></si><si><t>1892</t></si><si><t>299624</t></si><si><t>64.038</t></si><si><t>52.206</t></si><si><t>100.344</t></si><si><t>5412.03</t></si><si><t>566.67</t></si><si><t>561.73</t></si><si><t>140.53</t></si><si><t>20930</t></si><si><t>35912.5</t></si><si><t>16.0</t></si><si><t>1485.6789999999999</t></si><si><t>0.99</t></si><si><t>28.94658</t></si><si><t>12.63249</t></si><si><t>13.26507</t></si><si><t>2826</t></si><si><t>9.2547</t></si><si><t>2912.91</t></si><si><t>6.25872</t></si><si><t>243.19971</t></si><si><t>37.0461</t></si><si><t>19.67355</t></si><si><t>3596.4922</t></si><si><t>6326.76</t></si><si><t>1125.93</t></si><si><t>2624.94</t></si><si><t>738.52545</t></si><si><t>1130.70516</t></si><si><t>2577.07545</t></si><si><t>91.085475</t></si><si><t>69.192825</t></si><si><t>63840</t></si><si><t>44.57037</t></si><si><t>22.96398</t></si><si><t>1501.5</t></si><si><t>64.389</t></si><si><t>332.475</t></si><si><t>483.6</t></si><si><t>1135.64607</t></si><si><t>707.07</t></si><si><t>4556.28</t></si><si><t>1320</t></si><si><t>1887.27</t></si><si><t>756</t></si><si><t>321.75</t></si><si><t>3675</t></si><si><t>1545</t></si><si><t>373.065</t></si><si><t>93.405</t></si><si><t>649.5</t></si><si><t>283.5</t></si><si><t>44.1</t></si><si><t>57.225</t></si><si><t>132.5025</t></si><si><t>189.63</t></si><si><t>465</t></si><si><t>60.9</t></si><si><t>87.6525</t></si><si><t>232.5</t></si><si><t>85.02</t></si><si><t>104.325</t></si><si><t>644.52765</t></si><si><t>4336.674405</t></si><si><t>52212.3</t></si><si><t>1.85094</t></si><si><t>5.883345</t></si><si><t>5.398575</t></si><si><t>9.937785</t></si><si><t>23.555415</t></si><si><t>8.19156</t></si><si><t>21.30726</t></si><si><t>22.08969</t></si><si><t>6.852885</t></si><si><t>5.77395</t></si><si><t>4.80363</t></si><si><t>3.106935</t></si><si><t>3840.0872</t></si><si><t>826.8</t></si><si><t>19.4025</t></si><si><t>79.821</t></si><si><t>42.8025</t></si><si><t>107.268</t></si><si><t>49.35</t></si><si><t>31.629</t></si><si><t>109.704</t></si><si><t>4633.53</t></si><si><t>3.65781</t></si><si><t>7.734285</t></si><si><t>11.656515</t></si><si><t>2.445885</t></si><si><t>2166.87795</t></si><si><t>31.746</t></si><si><t>387.03795</t></si><si><t>1294.41</t></si><si><t>13.14768</t></si><si><t>3.856125</t></si><si><t>3558.913627</t></si><si><t>2064.39295</t></si><si><t>7422.15</t></si><si><t>2579.39295</t></si><si><t>49611.15</t></si><si><t>33.822165</t></si><si><t>3909.99</t></si><si><t>666.51</t></si><si><t>1417.71</t></si><si><t>79.8</t></si><si><t>114.7575</t></si><si><t>325.08</t></si><si><t>335.4</t></si><si><t>4698</t></si><si><t>2834.782995</t></si><si><t>27111</t></si><si><t>22.32048</t></si><si><t>1.90008</t></si><si><t>27.10305</t></si><si><t>14.40426</t></si><si><t>11.25189</t></si><si><t>25.0809</t></si><si><t>4.93116</t></si><si><t>10.20162</t></si><si><t>3870</t></si><si><t>3.75492</t></si><si><t>9.1728</t></si><si><t>7.93962</t></si><si><t>406.31955</t></si><si><t>1750</t></si><si><t>223.275</t></si><si><t>1548</t></si><si><t>591</t></si><si><t>162.96</t></si><si><t>28.3023</t></si><si><t>110.85</t></si><si><t>9907.68</t></si><si><t>9014.590788</t></si><si><t>1641.57795</t></si><si><t>6830.43</t></si><si><t>18.839925</t></si><si><t>3105.10495</t></si><si><t>1447.95</t></si><si><t>972.27</t></si><si><t>265.005</t></si><si><t>331.7925</t></si><si><t>1246.5</t></si><si><t>307.23</t></si><si><t>35189.85</t></si><si><t>2911.5422</t></si><si><t>1127.685</t></si><si><t>61.0545</t></si><si><t>460.59</t></si><si><t>20988.69</t></si><si><t>2.51082</t></si><si><t>15.83088</t></si><si><t>36780</t></si><si><t>195</t></si><si><t>337.5</t></si><si><t>336.6</t></si><si><t>208.593</t></si><si><t>536.64</t></si><si><t>78</t></si><si><t>38.1</t></si><si><t>12.2982</t></si><si><t>5.1</t></si><si><t>0.12</t></si><si><t>0.45</t></si><si><t>4.92</t></si><si><t>28.35</t></si><si><t>9.18</t></si><si><t>1182.4785</t></si><si><t>319.662</t></si><si><t>334.5615</t></si><si><t>203.175</t></si><si><t>453.7575</t></si><si><t>176.085</t></si><si><t>239.7465</t></si><si><t>446.985</t></si><si><t>864.3</t></si><si><t>335.916</t></si><si><t>88.0425</t></si><si><t>243.81</t></si><si><t>2438.1</t></si><si><t>926.523522</t></si><si><t>170.667</t></si><si><t>1143.198</t></si><si><t>2558.191065</t></si><si><t>10949.82</t></si><si><t>2346</t></si><si><t>2700</t></si><si><t>1560</t></si><si><t>1.87824</t></si><si><t>2.19009</t></si><si><t>2.16657</t></si><si><t>8.10411</t></si><si><t>13.062</t></si><si><t>1779.804116</t></si><si><t>1755.886852</t></si><si><t>2434.74</t></si><si><t>461.28</t></si><si><t>1575.42</t></si><si><t>438.96</t></si><si><t>459.42</t></si><si><t>186</t></si><si><t>305.04</t></si><si><t>329.22</t></si><si><t>613.8</t></si><si><t>1186.68</t></si><si><t>279</t></si><si><t>623.1</t></si><si><t>182.28</t></si><si><t>1454.52</t></si><si><t>6.51</t></si><si><t>8.184</t></si><si><t>446.4</t></si><si><t>286.44</t></si><si><t>392.46</t></si><si><t>736.56</t></si><si><t>1359.66</t></si><si><t>4836</t></si><si><t>25.335</t></si><si><t>1934.4</t></si><si><t>1.4787</t></si><si><t>1.78416</t></si><si><t>2.4312</t></si><si><t>5.70672</t></si><si><t>736.3979691</t></si><si><t>3805.5</t></si><si><t>56.76</t></si><si><t>8988.72</t></si><si><t>1482.437635</t></si><si><t>2151.597471</t></si><si><t>3828</t></si><si><t>1261.5</t></si><si><t>1088.7</t></si><si><t>675</t></si><si><t>1977</t></si><si><t>2550</t></si><si><t>5967</t></si><si><t>14850</t></si><si><t>2034</t></si><si><t>1725</t></si><si><t>2929.62</t></si><si><t>6382.5</t></si><si><t>115.5</t></si><si><t>411</t></si><si><t>936</t></si><si><t>546</t></si><si><t>521.4</t></si><si><t>150.6</t></si><si><t>4.125</t></si><si><t>16.5</t></si><si><t>13.5</t></si><si><t>31.5</t></si><si><t>2.1</t></si><si><t>1.92114</t></si><si><t>3.93</t></si><si><t>2.4</t></si><si><t>177.7427499</t></si><si><t>119.61</t></si><si><t>68.73</t></si><si><t>71.37</t></si><si><t>72.21</t></si><si><t>281.01</t></si><si><t>23.7</t></si><si><t>75.48</t></si><si><t>84.0324</t></si><si><t>403.3551</t></si><si><t>63.06</t></si><si><t>80.94</t></si><si><t>72.72</t></si><si><t>166.89</t></si><si><t>259.77</t></si><si><t>90.15</t></si><si><t>115.2444</t></si><si><t>211.2813</t></si><si><t>559.77</t></si><si><t>37.83</t></si><si><t>273.66</t></si><si><t>2.61</t></si><si><t>720.93</t></si><si><t>1.56618</t></si><si><t>3.01032</t></si><si><t>13.65</t></si><si><t>162.3609</t></si><si><t>17.0001</t></si><si><t>23.58</t></si><si><t>2.1099</t></si><si><t>16.8519</t></si><si><t>4.2159</t></si><si><t>5.7</t></si><si><t>12.3</t></si><si><t>8447.22</t></si><si><t>7437.18</t></si><si><t>389.64</t></si><si><t>151.14</t></si><si><t>280.14</t></si><si><t>3741.525</t></si><si><t>3522.197049</t></si><si><t>3750</t></si><si><t>4236</t></si><si><t>4758</t></si><si><t>4561.74</t></si><si><t>1215</t></si><si><t>3688.5</t></si><si><t>84.03</t></si><si><t>403.353</t></si><si><t>18586.1503</t></si><si><t>2430.083688</t></si><si><t>10590</t></si><si><t>10.92</t></si><si><t>27.3</t></si><si><t>2458.863486</t></si><si><t>579851.94</t></si><si><t>88800</t></si><si><t>130344.42</t></si><si><t>19248</t></si><si><t>5.76</t></si><si><t>27668.5</t></si><si><t>4149.6</t></si><si><t>73110</t></si><si><t>7530.33</t></si><si><t>34972.2</t></si><si><t>12.75</t></si><si><t>122000</t></si><si><t>627.9</t></si><si><t>1077.375</t></si><si><t>58154.85</t></si><si><t>640.0</t></si><si><t>1.98</t></si><si><t>3.96</t></si><si><t>2.9699999999999998</t></si><si><t>993.83258</t></si><si><t>433.71549</t></si><si><t>455.43407</t></si><si><t>97026</t></si><si><t>317.7447</t></si><si><t>100009.91</t></si><si><t>214.88272</t></si><si><t>8349.85671</t></si><si><t>1271.9161</t></si><si><t>675.45855</t></si><si><t>75526.3362</t></si><si><t>217218.76</t></si><si><t>1236</t></si><si><t>38656.93</t></si><si><t>90122.94</t></si><si><t>25356.04045</t></si><si><t>38820.87716</t></si><si><t>88479.59045</t></si><si><t>3127.267975</t></si><si><t>2375.620325</t></si><si><t>2191840</t></si><si><t>1530.24937</t></si><si><t>788.42998</t></si><si><t>51551.5</t></si><si><t>2210.689</t></si><si><t>11414.975</t></si><si><t>16603.6</t></si><si><t>38990.51507</t></si><si><t>24276.07</t></si><si><t>156432.28</t></si><si><t>45320</t></si><si><t>64796.27</t></si><si><t>25956</t></si><si><t>11046.75</t></si><si><t>126175</t></si><si><t>53045</t></si><si><t>12808.565</t></si><si><t>3206.905</t></si><si><t>22299.5</t></si><si><t>9733.5</t></si><si><t>1514.1</t></si><si><t>1964.725</t></si><si><t>4549.2525</t></si><si><t>6510.63</t></si><si><t>15965</t></si><si><t>2090.9</t></si><si><t>3009.4025</t></si><si><t>18231</t></si><si><t>7982.5</t></si><si><t>2919.02</t></si><si><t>7416</t></si><si><t>3581.825</t></si><si><t>22128.78265</t></si><si><t>148892.4879</t></si><si><t>1792622.3</t></si><si><t>63.54894</t></si><si><t>201.994845</t></si><si><t>185.351075</t></si><si><t>341.197285</t></si><si><t>808.735915</t></si><si><t>281.24356</t></si><si><t>731.54926</t></si><si><t>758.41269</t></si><si><t>235.282385</t></si><si><t>824</t></si><si><t>198.23895</t></si><si><t>164.92463</t></si><si><t>106.671435</t></si><si><t>80641.8312</t></si><si><t>28386.8</t></si><si><t>666.1525</t></si><si><t>2740.521</t></si><si><t>1469.5525</t></si><si><t>3682.868</t></si><si><t>1694.35</t></si><si><t>1085.929</t></si><si><t>3766.504</t></si><si><t>159084.53</t></si><si><t>125.58481</t></si><si><t>265.543785</t></si><si><t>400.207015</t></si><si><t>83.975385</t></si><si><t>45504.43695</t></si><si><t>1089.946</t></si><si><t>13288.30295</t></si><si><t>44441.41</t></si><si><t>451.40368</t></si><si><t>132.393625</t></si><si><t>122189.3678</t></si><si><t>43352.25195</t></si><si><t>254827.15</t></si><si><t>54167.25195</t></si><si><t>1703316.15</t></si><si><t>1161.227665</t></si><si><t>134242.99</t></si><si><t>22883.51</t></si><si><t>48674.71</t></si><si><t>2739.8</t></si><si><t>3940.0075</t></si><si><t>11742</t></si><si><t>11161.08</t></si><si><t>11515.4</t></si><si><t>161298</t></si><si><t>97327.5495</t></si><si><t>930811</t></si><si><t>766.33648</t></si><si><t>65.23608</t></si><si><t>930.53805</t></si><si><t>494.54626</t></si><si><t>386.31489</t></si><si><t>861.1109</t></si><si><t>169.30316</t></si><si><t>350.25562</t></si><si><t>132870</t></si><si><t>128.91892</t></si><si><t>314.9328</t></si><si><t>272.59362</t></si><si><t>13950.30455</t></si><si><t>36750</t></si><si><t>7665.775</t></si><si><t>53148</t></si><si><t>20291</t></si><si><t>5594.96</t></si><si><t>971.7123</t></si><si><t>3805.85</t></si><si><t>340163.68</t></si><si><t>189306.4065</t></si><si><t>34473.13695</t></si><si><t>234511.43</t></si><si><t>646.837425</t></si><si><t>65207.20395</t></si><si><t>49712.95</t></si><si><t>33381.27</t></si><si><t>9098.505</t></si><si><t>11391.5425</t></si><si><t>97850</t></si><si><t>42796.5</t></si><si><t>10548.23</t></si><si><t>28994.5</t></si><si><t>1208184.85</t></si><si><t>61142.3862</t></si><si><t>38717.185</t></si><si><t>2096.2045</t></si><si><t>15813.59</t></si><si><t>720611.69</t></si><si><t>86.20482</t></si><si><t>543.52688</t></si><si><t>1262780</t></si><si><t>6695</t></si><si><t>11587.5</t></si><si><t>11556.6</t></si><si><t>6180</t></si><si><t>3502</t></si><si><t>7161.693</t></si><si><t>18424.64</t></si><si><t>3296</t></si><si><t>2678</t></si><si><t>1308.1</t></si><si><t>422.2382</t></si><si><t>175.1</t></si><si><t>4.12</t></si><si><t>15.45</t></si><si><t>168.92</t></si><si><t>973.35</t></si><si><t>315.18</t></si><si><t>40598.4285</t></si><si><t>10975.062</t></si><si><t>11486.6115</t></si><si><t>6975.675</t></si><si><t>15579.0075</t></si><si><t>6045.585</t></si><si><t>8231.2965</t></si><si><t>15346.485</t></si><si><t>29674.3</t></si><si><t>11533.116</t></si><si><t>3022.7925</t></si><si><t>8370.81</t></si><si><t>83708.1</t></si><si><t>31810.64092</t></si><si><t>5859.567</t></si><si><t>39249.798</t></si><si><t>87831.22655</t></si><si><t>375943.82</t></si><si><t>80546</t></si><si><t>92700</t></si><si><t>53560</t></si><si><t>64.48624</t></si><si><t>75.19309</t></si><si><t>74.38557</t></si><si><t>278.24111</t></si><si><t>448.462</t></si><si><t>61106.60798</t></si><si><t>60285.44857</t></si><si><t>83592.74</t></si><si><t>15837.28</t></si><si><t>54089.42</t></si><si><t>15070.96</t></si><si><t>15773.42</t></si><si><t>6386</t></si><si><t>10473.04</t></si><si><t>11303.22</t></si><si><t>21073.8</t></si><si><t>40742.68</t></si><si><t>9579</t></si><si><t>21393.1</t></si><si><t>6258.28</t></si><si><t>49938.52</t></si><si><t>223.51</t></si><si><t>280.984</t></si><si><t>15326.4</t></si><si><t>9834.44</t></si><si><t>13474.46</t></si><si><t>25288.56</t></si><si><t>46681.66</t></si><si><t>166036</t></si><si><t>77250</t></si><si><t>869.835</t></si><si><t>66414.4</t></si><si><t>50.7687</t></si><si><t>61.25616</t></si><si><t>83.4712</t></si><si><t>195.93072</t></si><si><t>25282.99694</t></si><si><t>130655.5</t></si><si><t>1948.76</t></si><si><t>308612.72</t></si><si><t>50897.02548</t></si><si><t>73871.51319</t></si><si><t>131428</t></si><si><t>43311.5</t></si><si><t>37378.7</t></si><si><t>23175</t></si><si><t>67877</t></si><si><t>87550</t></si><si><t>204867</t></si><si><t>509850</t></si><si><t>13596</t></si><si><t>69834</t></si><si><t>59225</t></si><si><t>100583.62</t></si><si><t>16068</t></si><si><t>219132.5</t></si><si><t>3965.5</t></si><si><t>14111</t></si><si><t>32136</t></si><si><t>18746</t></si><si><t>17901.4</t></si><si><t>5170.6</t></si><si><t>141.625</t></si><si><t>566.5</t></si><si><t>463.5</t></si><si><t>1081.5</t></si><si><t>72.1</t></si><si><t>65.95914</t></si><si><t>134.93</t></si><si><t>82.4</t></si><si><t>6102.50108</t></si><si><t>4106.61</t></si><si><t>154500</t></si><si><t>2359.73</t></si><si><t>2450.37</t></si><si><t>2479.21</t></si><si><t>9648.01</t></si><si><t>813.7</t></si><si><t>2591.48</t></si><si><t>2885.1124</t></si><si><t>13848.5251</t></si><si><t>2165.06</t></si><si><t>2778.94</t></si><si><t>2496.72</t></si><si><t>5729.89</t></si><si><t>8918.77</t></si><si><t>3095.15</t></si><si><t>3956.7244</t></si><si><t>7253.9913</t></si><si><t>19218.77</t></si><si><t>1298.83</t></si><si><t>9395.66</t></si><si><t>89.61</t></si><si><t>24751.93</t></si><si><t>53.77218</t></si><si><t>103.35432</t></si><si><t>468.65</t></si><si><t>5574.3909</t></si><si><t>583.6701</t></si><si><t>809.58</t></si><si><t>72.4399</t></si><si><t>578.5819</t></si><si><t>144.7459</t></si><si><t>195.7</t></si><si><t>2060</t></si><si><t>422.3</t></si><si><t>290021.22</t></si><si><t>255343.18</t></si><si><t>185400</t></si><si><t>226600</t></si><si><t>13377.64</t></si><si><t>5189.14</t></si><si><t>9618.14</t></si><si><t>128459.025</t></si><si><t>120928.7653</t></si><si><t>97335</t></si><si><t>128750</t></si><si><t>145436</t></si><si><t>163358</t></si><si><t>156619.74</t></si><si><t>41715</t></si><si><t>123600</t></si><si><t>52015</t></si><si><t>126638.5</t></si><si><t>7725</t></si><si><t>2885.03</t></si><si><t>13848.453</t></si><si><t>638124.4935</t></si><si><t>83432.8733</t></si><si><t>363590</t></si><si><t>374.92</t></si><si><t>937.3</t></si><si><t>2575</t></si><si><t>5150</t></si><si><t>84420.97967</t></si><si><t>19908249.94</t></si><si><t>976800</t></si><si><t>4475158.42</t></si><si><t>404208</t></si><si><t>448800</t></si><si><t>197.76</t></si><si><t>1411093.5</t></si><si><t>211629.6</t></si><si><t>2510110</t></si><si><t>258541.33</t></si><si><t>909277.2</t></si><si><t>780</t></si><si><t>437.75</t></si><si><t>3172000</t></si><si><t>21557.9</t></si><si><t>36989.875</t></si><si><t>1996649.85</t></si><si><t>8.0</t></si><si><t>656.0</t></si><si><t>1530.2493699999998</t></si><si><t>3.3561</t></si><si><t>4.95</t></si><si><t>1.0</t></si><si><t>3.3560999999999996</t></si><si><t>4.4748</t></si><si><t>4.96</t></si><si><t>59629.9548</t></si><si><t>13011.4647</t></si><si><t>18217.3628</t></si><si><t>42895.5345</t></si><si><t>5372.068</t></si><si><t>500991.4026</t></si><si><t>29814.9774</t></si><si><t>114472.449</t></si><si><t>30395.63475</t></si><si><t>27326.0442</t></si><si><t>3177.447</t></si><si><t>13735.64946</t></si><si><t>7970.096225</t></si><si><t>8685.778335</t></si><si><t>19583.66501</t></si><si><t>19789.44253</t></si><si><t>54994.04222</t></si><si><t>12093.47308</t></si><si><t>18873.97091</t></si><si><t>113761.9035</t></si><si><t>6046.73654</t></si><si><t>10117.14255</t></si><si><t>11894.337</t></si><si><t>9239.95696</t></si><si><t>7091.75909</t></si><si><t>8741.00539</t></si><si><t>6720.300405</t></si><si><t>6279.2405</t></si><si><t>25116.962</t></si><si><t>12709.788</t></si><si><t>10621.7514</t></si><si><t>8004.1403</t></si><si><t>12558.481</t></si><si><t>10077.0462</t></si><si><t>3359.0154</t></si><si><t>6059.84535</t></si><si><t>2519.26155</t></si><si><t>3767.5443</t></si><si><t>3971.80875</t></si><si><t>15887.235</t></si><si><t>26554.3785</t></si><si><t>40020.7015</t></si><si><t>16795.077</t></si><si><t>8397.5385</t></si><si><t>10705.72679</t></si><si><t>9823.606975</t></si><si><t>14905.90868</t></si><si><t>31456.61818</t></si><si><t>49932.7896</t></si><si><t>13646.37833</t></si><si><t>10390.25169</t></si><si><t>5653.586055</t></si><si><t>20093.5696</t></si><si><t>40308.1848</t></si><si><t>75350.886</t></si><si><t>13277.18925</t></si><si><t>13333.92937</t></si><si><t>8000.357625</t></si><si><t>11302.6329</t></si><si><t>37675.443</t></si><si><t>19790.9556</t></si><si><t>51912</t></si><si><t>14828.086</t></si><si><t>129397.7464</t></si><si><t>37645.1816</t></si><si><t>3448.1928</t></si><si><t>2155.1205</t></si><si><t>8620.482</t></si><si><t>1724.0964</t></si><si><t>13647.8914</t></si><si><t>27176.344</t></si><si><t>60255</t></si><si><t>670736</t></si><si><t>36849.28</t></si><si><t>180517.8</t></si><si><t>206052.2416</t></si><si><t>13671.808</t></si><si><t>8042.24</t></si><si><t>30158.4</t></si><si><t>206082.4</t></si><si><t>48364.68</t></si><si><t>32925.186</t></si><si><t>153464.85</t></si><si><t>16741.62</t></si><si><t>14323.386</t></si><si><t>25794.496</t></si><si><t>22557.927</t></si><si><t>18596.3925</t></si><si><t>41736.1665</t></si><si><t>44846.2</t></si><si><t>60455.85</t></si><si><t>41156.4825</t></si><si><t>92078.91</t></si><si><t>59348.6</t></si><si><t>18136.755</t></si><si><t>16462.593</t></si><si><t>30692.97</t></si><si><t>262650</t></si><si><t>421465.7</t></si><si><t>38592.04</t></si><si><t>221576.4016</t></si><si><t>86602.4</t></si><si><t>77810.32</t></si><si><t>83889.792</t></si><si><t>51569.01</t></si><si><t>80268.93</t></si><si><t>55815.87167</t></si><si><t>107025.24</t></si><si><t>230625.24</t></si><si><t>122143.58</t></si><si><t>2150.64</t></si><si><t>297023.16</t></si><si><t>270205.2045</t></si><si><t>3617.4012</t></si><si><t>23432.5</t></si><si><t>33446.3454</t></si><si><t>2626.51545</t></si><si><t>4857.48</t></si><si><t>434.6394</t></si><si><t>201346.5012</t></si><si><t>36910.2045</t></si><si><t>248227.94</t></si><si><t>4635</t></si><si><t>10378.28</t></si><si><t>86563.26</t></si><si><t>292005</t></si><si><t>125145</t></si><si><t>156045</t></si><si><t>618000</t></si><si><t>54075</t></si><si><t>250298.6199</t></si><si><t>44093.1876</t></si><si><t>54363.4</t></si><si><t>167231.727</t></si><si><t>19261.1133</t></si><si><t>24287.4</t></si><si><t>2173.197</t></si><si><t>82500</t></si><si><t>2000000</t></si><si><t>275444.88659999997</t></si><si><t>9.9</t></si><si><t>2.0</t></si><si><t>0.3333333333333333</t></si><si><t>0.5</t></si><si><t>0.2979648997348113</t></si><si><t>0.4469473496022168</t></si><si><t>0.40322580645161293</t></si><si><t>Due to Motor &amp; SSR rating increase</t></si><si><t>Due to increase the motor rating</t></si><si><t>Considered in Fire BOQ</t></si><si><t>5 Lakhs for form 3 B and fault current change.</t></si><si><t>None</t></si><si><t>Updated</t></si><si><t>Service_item</t></si><si><t>Selection</t></si><si><t>NVC</t></si><si><t>Remarks</t></si><si><t>1 X Project Manager, 1 X Project engineer for site operation and 1X Safety officer</t></si><si><t>Engineering</t></si><si><t>Installation Supervision</t></si><si><t>Commissioning</t></si><si><t>Safety Security site administration</t></si><si><t>Material Handling</t></si><si><t>Travel/Conveyance/Lodging and boarding</t></si><si><t>Support- AVL-AT</t></si><si><t>Material Transportation</t></si><si><t>Construction power and other utilities</t></si><si><t>Expenses before handover</t></si><si><t>Civil works</t></si><si><t>5524416</t></si><si><t>3313112</t></si><si><t>5087328</t></si><si><t>1560944</t></si><si><t>6386000</t></si><si><t>1541200</t></si><si><t>2338000</t></si><si><t>26251001</t></si><si><t>1 X PM for 8 months.1 X Site engineer for 9 months.1 X Safety officer for 5 months.</t></si><si><t>~ 2500 Hrs + 1 K for stationary</t></si><si><t>Total NVC cost</t></si></sst>
